@@ -1,0 +1,544 @@
+{
+    "new_case_brief": {
+        "parties": "Petitioner v. Respondent No. 3",
+        "subject_area": "service law",
+        "procedural_posture": "Petition under Article 185(3) now 175-F(1)(c) of the Constitution of the Islamic Republic of Pakistan, 1973 seeking leave to appeal against the order of the Islamabad High Court dated 24.10.2023, which dismissed the writ petition and upheld the concurrent findings of the Full Bench NIRC and Single Bench NIRC in favour of respondent No. 3.",
+        "outcome": "Leave to appeal is refused and the petition is dismissed.",
+        "precedential_weight": "reasoned_judgment",
+        "weight_reason": "The court evaluated specific legal questions regarding limitation, continuous cause of action, permanent status, and the distinction between regularization and permanent status under statutory provisions.",
+        "summary_one_paragraph": "The petitioner sought leave to appeal against the dismissal of its writ petition by the Islamabad High Court, which had upheld concurrent findings of the NIRC declaring respondent No. 3 a permanent workman. The Supreme Court held that the delayed filing of the grievance petition did not bar relief because non-conferment of permanent status provides a continuous cause of action, and that respondent No. 3 fulfilled the criteria of a permanent workman under the Standing Orders Ordinance, 1968 after continuous service since 1996. However, the Court also held that the NIRC lacks the power to regularize an employee, noting a distinction between regularization and the conferment of a permanent status. Consequently, leave to appeal was refused.",
+        "key_facts": [
+            {
+                "fact": "Respondent No. 3 was appointed as a daily wager 'Colley' on 01.01.1996 and subsequently as a 'Cable Jointer' on 06.12.2004, continuing without any break.",
+                "paras": [
+                    2,
+                    3
+                ]
+            },
+            {
+                "fact": "Respondent No. 3 issued a grievance notice on 09.06.2010 and approached the Labour Court on 26.07.2010 by filing a Grievance Petition to be declared a permanent workman.",
+                "paras": [
+                    2,
+                    4
+                ]
+            },
+            {
+                "fact": "The Labour Court allowed the petition on 18.05.2011, which was subsequently remanded by the Full Bench NIRC, accepted by the Single Member NIRC on 13.04.2021, and upheld by the Full Bench NIRC on 20.06.2022 and the Islamabad High Court on 24.10.2023.",
+                "paras": [
+                    1,
+                    2
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968",
+                "issue_type": "limitation",
+                "provisions": [
+                    "Standing Orders Ordinance 1968 Standing Order 1(b)"
+                ],
+                "material_facts": [
+                    "Respondent No. 3 was appointed as a daily wager on 01.01.1996 and worked continuously for more than 14 years against a job of a permanent nature without filing a grievance notice immediately due to fear of losing employment.",
+                    "A grievance petition was filed on 26.07.2010."
+                ],
+                "arguments": [
+                    "The petitioner raised the issue of delayed filing of the grievance petition after 14 years."
+                ],
+                "holding": "The delayed filing of the grievance petition does not absolve the employer from complying with the Standing Orders Ordinance, 1968, as non-conferment of the status of a permanent workman provides a continuous cause of action.",
+                "reasoning": "The employer cannot be absolved of its statutory duty to comply with the Standing Orders Ordinance, 1968. The inaction or non-service of a grievance notice initially was a prudent decision by the employee to avoid the employer's wrath and termination. Since the employee worked continuously for more than 14 years against a permanent job without break, it gives rise to a continuous cause of action.",
+                "applies_when": [
+                    "An employee continues to work without breaks against a job of a permanent nature and the employer fails to confer statutory status as a permanent workman."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    3
+                ]
+            },
+            {
+                "question": "Whether an employee continuously engaged since 1996 in work of a permanent nature is entitled to be declared a permanent workman under Standing Order 1(a) of the Standing Orders Ordinance, 1968",
+                "issue_type": "interpretation_of_statute",
+                "provisions": [
+                    "Standing Orders Ordinance 1968 Schedule Standing Order 1(a)",
+                    "Industrial Relations Act 2012 s. 33(1)",
+                    "Punjab Industrial Relations Act 2010 s. 33"
+                ],
+                "material_facts": [
+                    "Respondent No. 3 was appointed as a daily wager on 01.01.1996, working continuously without break for more than 14 years against a job of a permanent nature.",
+                    "A grievance notice was issued on 09.06.2010."
+                ],
+                "arguments": [
+                    "The petitioner challenged the order declaring respondent No. 3 as a regular\/permanent employee."
+                ],
+                "holding": "Respondent No. 3 is entitled to be declared a permanent workman as he was engaged in work of a permanent nature lasting for more than nine months and completed the probationary period.",
+                "reasoning": "Under Standing Order 1(a), a permanent workman is one engaged in work of a permanent nature likely to last more than nine months and who has satisfactorily completed a three-month probationary period. Respondent No. 3 met these conditions having worked continuously since 1996, and having issued a grievance notice under Section 33(1) of the Industrial Relations Act, 2012 and Section 33 of the Punjab Industrial Relations Act, 2010.",
+                "applies_when": [
+                    "An employee is engaged in work of a permanent nature lasting more than nine months and fulfills the conditions of Standing Order 1(a)."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    4
+                ]
+            },
+            {
+                "question": "Whether the National Industrial Relations Commission (NIRC) has the legal authority to regularize an employee of the petitioner",
+                "issue_type": "jurisdiction",
+                "provisions": [],
+                "material_facts": [
+                    "The NIRC and lower forums evaluated the employment status of respondent No. 3."
+                ],
+                "arguments": [],
+                "holding": "The NIRC cannot regularize an employee because there is a legal distinction between regularization and the conferment of a permanent status in service.",
+                "reasoning": "There is a distinct legal difference between regularizing an employee and conferring a permanent status upon them under service law, and the NIRC lacks the power to regularize an employee of the petitioner.",
+                "applies_when": [
+                    "When the NIRC's powers regarding service regularization of an employee are invoked."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    4
+                ]
+            }
+        ],
+        "principles": [
+            {
+                "principle": "Non-conferment of the statutory status of a permanent workman by an employer provides a continuous cause of action to the employee, overcoming objections based on a delayed grievance petition.",
+                "paras": [
+                    3
+                ]
+            },
+            {
+                "principle": "There is a clear distinction in service law between the regularization of an employee and the conferment of a permanent status, and the NIRC has no power to regularize an employee of the petitioner.",
+                "paras": [
+                    4
+                ]
+            }
+        ],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.1569,
+            "text_score": 0.073,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.1309,
+            "text_score": 0.086,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.1233,
+            "text_score": 0.073,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.1025,
+            "text_score": 0.051,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0988,
+            "text_score": 0.049,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0956,
+            "text_score": 0.038,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.0714,
+            "text_score": 0.063,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.0667,
+            "text_score": 0.056,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 1,
+            "label": "applicable_by_analogy",
+            "new_issue": "Whether an employee continuously engaged since 1996 in work of a permanent nature is entitled to be declared a permanent workman under Standing Order 1(a) of the Standing Orders Ordinance, 1968.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process and whose positions were converted to sanctioned regular posts are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "analogous",
+            "provision_match": "related provision regarding regularization and statutory protection of employment status",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Contract employees appointed through a competitive process in employment at promulgation",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Under statutory employment protection laws, continuous service without formal regular status can establish legal entitlement when statutory conditions are fulfilled.",
+                    "paras": [
+                        4
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve employees seeking formal recognition of their regular or permanent employment status based on continuous service."
+            ],
+            "distinctions": [
+                "Candidate 1 interprets the Sindh (Regularization of Adhoc and Contract Employees) Act 2013, whereas the new case involves the Standing Orders Ordinance, 1968."
+            ],
+            "supporting_quote": "Obviously, under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013, there is no requisite period of service of a contractual employee prescribed and it was stipulated in section 3 of the Act ibid that at the time of promulgation of the Act i.e. on 25.03.2013 those who were in employment would be deemed to have been validly appointed on regular basis.",
+            "weight_note": "Reasoned judgment",
+            "explanation": "This case is applicable by analogy because it addresses the legal protection and regularization of long-serving non-permanent workers, supporting the principle that continuous service under statutory frameworks creates employment entitlements.",
+            "paras": [
+                4
+            ],
+            "quote_verified": true,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.1309,
+                "text_score": 0.086,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 1,
+                    "para_no": 4,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether an employee continuously engaged since 1996 in work of a permanent nature is entitled to be declared a permanent workman under Standing Order 1(a) of the Standing Orders Ordinance, 1968.",
+            "precedent_issue": "Whether officers and servants of the establishment of the High Court of Sindh are civil servants subject to the Sindh Civil Servants Act 1973.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "High Court establishment employees governed by rules framed under Article 208",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases relate to service law and employment status."
+            ],
+            "distinctions": [
+                "Candidate 7 deals with judicial and administrative staff governed by civil servant laws and constitutional establishment rules, whereas the new case deals with industrial workmen under the Standing Orders Ordinance, 1968."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment",
+            "explanation": "This candidate precedent is topically related because it discusses service law and public employment, but it concerns judicial officers, staff, and constitutional rules rather than daily wagers claiming permanent workman status under industrial labor laws.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.1569,
+                "text_score": 0.073,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Dispute over land mutation and rejection of plaints under Order VII Rule 11 CPC",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases deal with procedural timing and prior litigation history."
+            ],
+            "distinctions": [
+                "Candidate 3 relates to land revenue mutations and civil procedure rules, whereas the new case involves labor law and limitation periods under the Standing Orders Ordinance, 1968."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment",
+            "explanation": "This precedent is topically related only because it deals with civil procedure and property mutations rather than employment rights, limitation periods for labor grievances, or service law.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.1233,
+                "text_score": 0.073,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether the National Industrial Relations Commission (NIRC) has the legal authority to regularize an employee of the petitioner",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Challenge to election nomination for a reserved seat in Parliament",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases examine whether a specific forum possesses the proper legal jurisdiction to grant the relief sought."
+            ],
+            "distinctions": [
+                "Candidate 11 concerns election law and tribunal jurisdiction over parliamentary reserved seats, whereas the new case concerns the jurisdictional powers of the NIRC to regularize an industrial workman."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment",
+            "explanation": "This candidate precedent is topically related only because it discusses forum jurisdiction, but it applies to election disputes and parliamentary seats rather than labor tribunals or service regularization.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.1025,
+                "text_score": 0.051,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for compensation.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Compulsory land acquisition and delayed payment of compensation awards",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases consider the legal effect of long delays on rights and remedies."
+            ],
+            "distinctions": [
+                "Candidate 2 deals with land acquisition awards and property compensation delays, whereas the new case deals with employment delay and labor grievance notice limitation periods."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment",
+            "explanation": "This precedent is topically related only because it discusses the legal consequences of delay, but it arises in the entirely different context of land acquisition and property valuation.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0988,
+                "text_score": 0.049,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether an employee continuously engaged since 1996 in work of a permanent nature is entitled to be declared a permanent workman under Standing Order 1(a) of the Standing Orders Ordinance, 1968.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Federal agency employees seeking pay scale upgradation based on inter-agency parity",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve government or public sector employees seeking improved employment terms."
+            ],
+            "distinctions": [
+                "Candidate 12 concerns pay scale upgradation policies and inter-agency parity for federal law enforcement officers under constitutional equality provisions, whereas the new case concerns statutory classification as a permanent workman under labor legislation.",
+                "supporting_quote.txt_placeholder_or_empty_string",
+                "supporting_quote_unused",
+                "supporting_quote_check",
+                "unnecessary_field",
+                "supporting_quote_note",
+                "supporting_quote_text",
+                "supporting_quote_value",
+                "supporting_quote"
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment",
+            "explanation": "This candidate is topically related only because it falls within service law, but it addresses executive policy on pay scale upgradation rather than statutory labor rights and daily wage permanence.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0956,
+                "text_score": 0.038,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of a writ petition where a land property decree can be executed.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Execution of a civil court property decree for land recovery",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve procedural steps following prior court litigation."
+            ],
+            "distinctions": [
+                "Candidate 4 deals with the execution of property decrees and land disputes, whereas the new case deals with labor law and limitation periods for grievance notices.",
+                "supporting_quote"
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order",
+            "explanation": "This candidate precedent is topically related only because it involves civil litigation history, but it relates entirely to land decree execution rather than service law or labor grievances.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.0714,
+                "text_score": 0.063,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts in a long-standing land consolidation dispute dating back to 1966.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Protracted litigation challenging concurrent findings on old land consolidation matters",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve long-standing disputes and concurrent findings by lower forums."
+            ],
+            "distinctions": [
+                "Candidate 9 relates to land consolidation matters dating back to 1966, whereas the new case involves industrial labor rights and continuous employment under the Standing Orders Ordinance, 1968."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order",
+            "explanation": "This candidate is topically related only because it discusses long-delayed litigation and concurrent findings, but it concerns historical land consolidation rather than employment rights.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.0667,
+                "text_score": 0.056,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the employer establishment is a commercial or industrial entity governed by the West Pakistan Industrial and Commercial Employment (Standing Orders) Ordinance, 1968.",
+        "Whether the employee performed regular functions of a permanent nature without any legal interruption of service."
+    ],
+    "overall": "Final labels after quote verification - C1: applicable by analogy; C7, C3, C11, C2, C12, C4, C9: topically related only (not a precedent).",
+    "_seconds": 9.4
+}

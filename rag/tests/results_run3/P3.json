@@ -1,0 +1,640 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "election_law",
+        "procedural_posture": "A writ petition was filed in the Islamabad High Court to cancel the notification of a woman returned on a reserved seat for women in the National Assembly.",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The text presents a pending legal question for the court to decide without a final judgment or reasoning yet rendered.",
+        "summary_one_paragraph": "A political party filed a writ petition in the Islamabad High Court to cancel the notification of a woman declared returned on a reserved seat for women, alleging fraudulent substitution of her name on the party's priority list instead of another nominee. In response, the respondent argues that the allegation involves a disputed question of fact which can only be addressed through an election petition before an election tribunal, leaving the court to decide whether it can resolve this matter in its writ jurisdiction.",
+        "key_facts": [
+            {
+                "fact": "A political party submitted a priority list for seats reserved for women in the National Assembly.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "Following the election, the Election Commission notified a woman as returned on one of those reserved seats.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The political party filed a writ petition in the Islamabad High Court to cancel her notification, alleging her name was fraudulently substituted on the list in place of another nominee.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The respondent contended that the allegation of substitution is a disputed question of fact and that the only remedy is an election petition before an election tribunal.",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the High Court can decide the allegation of fraudulent substitution of a candidate's name on a priority list for reserved seats in its writ jurisdiction.",
+                "issue_type": "jurisdiction",
+                "provisions": [],
+                "material_facts": [
+                    "A political party submitted a priority list for seats reserved for women.",
+                    "The Election Commission notified a woman as returned on a reserved seat.",
+                    "The party alleged her name was fraudulently substituted in place of another nominee.",
+                    "The respondent argued the matter involves disputed facts requiring an election petition before an election tribunal."
+                ],
+                "arguments": [
+                    "The petitioner argues that the notification should be canceled due to fraudulent substitution of the name on the priority list.",
+                    "The respondent argues that the allegation of substitution is a disputed question of fact and the sole remedy lies in an election petition before an election tribunal."
+                ],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    4
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.1709,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.1067,
+            "text_score": 0.059,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.0988,
+            "text_score": 0.035,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0833,
+            "text_score": 0.083,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.072,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0.0714,
+            "text_score": 0.064,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.036,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.0556,
+            "text_score": 0.032,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 11,
+            "label": "directly_applicable",
+            "new_issue": "Whether the High Court can decide the allegation of fraudulent substitution of a candidate's name on a priority list for reserved seats in its writ jurisdiction.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "same_legal_question": "identical",
+            "provision_match": "Same provisions: Constitution 1973 Art. 225, Elections Act 2017 s. 104, s. 139",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A political party submitted a priority list for seats reserved for women.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "Respondent No.1 Sadaf Ihsan was notified as elected to a women's reserved seat.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "Petitioners alleged unlawful substitution or improper nomination, which was disputed.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Disputed questions of fact concerning the authenticity and legal effect of nomination documents, membership records, and alleged candidate substitution require evidentiary examination and cannot be resolved summarily in constitutional writ jurisdiction.",
+                    "paras": [
+                        7,
+                        14
+                    ]
+                },
+                {
+                    "principle": "An election to a reserved seat in the National Assembly is an election, and any challenge to its validity, including challenges based on invalid nomination or alleged substitution, must conform to the constitutional and statutory procedure governing election disputes via an election petition before the Election Tribunal under Article 225 of the Constitution.",
+                    "paras": [
+                        5,
+                        8
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve a challenge to the notification of a returned candidate on a National Assembly women's reserved seat.",
+                "Both cases feature allegations by a political party or claimant regarding the fraudulent or improper substitution of names on the priority list.",
+                "Both cases address whether the Islamabad High Court can resolve these disputed facts in its writ jurisdiction under Article 199."
+            ],
+            "distinctions": [
+                "The specific individuals named on the priority lists differ between the two cases."
+            ],
+            "supporting_quote": "The learned High Court rightly declined to resolve disputed electoral claims in constitutional jurisdiction.",
+            "weight_note": "Reasoned judgment of the apex court, establishing a direct ratio on election dispute jurisdiction.",
+            "explanation": "This precedent is directly applicable because it deals with the exact same legal question, interprets the same constitutional and statutory provisions regarding reserved seats and election petitions, and arises from identical material facts involving an alleged improper substitution of names on a party's priority list for women's reserved seats.",
+            "paras": [
+                4,
+                5,
+                6,
+                7,
+                8,
+                14
+            ],
+            "quote_verified": true,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.1709,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 11,
+                    "para_no": 4,
+                    "page": 2
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 5,
+                    "page": 2
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 6,
+                    "page": 3
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 7,
+                    "page": 3
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 8,
+                    "page": 4
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 14,
+                    "page": 6
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 11,
+                "quote_is": "legal_rule_or_holding",
+                "rule_would_decide_new_question": "yes",
+                "shared_only_a_theme": false,
+                "verdict": "keep",
+                "reason": "This earlier case directly answers your question by ruling that courts cannot use their writ jurisdiction (a request asking a High Court to correct an unlawful act) to solve disputed election claims."
+            }
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court can decide the allegation of fraudulent substitution of a candidate's name on a priority list for reserved seats in its writ jurisdiction.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "same_legal_question": "different",
+            "provision_match": "No common provisions; candidate deals with land revenue mutations and civil court jurisdiction under the CPC, while the new case concerns election law and constitutional writ jurisdiction.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Mutation No.422 was executed on 10.08.2002",
+                    "in_new_case": "absent"
+                },
+                {
+                    "precedent_fact": "Plaints of civil suits filed by petitioners were rejected under Order VII Rule 11 CPC",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve a petition seeking leave to appeal before the Supreme Court."
+            ],
+            "distinctions": [
+                "C3 deals with property mutation disputes and civil court jurisdiction, whereas the new case concerns election law and reserved seats in the National Assembly.",
+                "C3 interprets land revenue and civil procedure laws, whereas the new case interprets election laws and constitutional writ jurisdiction."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but on an entirely different area of law.",
+            "explanation": "This case is topically related only because it pertains to land revenue mutations and civil procedure rather than election law or reserved seats. It does not address the legal question of whether election disputes can be resolved in writ jurisdiction.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.1067,
+                "text_score": 0.059,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 3,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 3,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court can decide the allegation of fraudulent substitution of a candidate's name on a priority list for reserved seats in its writ jurisdiction.",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968",
+            "same_legal_question": "different",
+            "provision_match": "No common provisions; candidate deals with service law and industrial relations, while the new case concerns election law.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Respondent No. 3 was appointed as a daily wager on 01.01.1996 and worked continuously for more than 14 years.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve a petition originating from an Islamabad High Court writ judgment."
+            ],
+            "distinctions": [
+                "C6 is a service law case concerning daily wagers and the Standing Orders Ordinance, 1968.",
+                "The new case is an election law matter concerning reserved seats and fraudulent substitution."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in a completely different legal domain.",
+            "explanation": "This candidate is topically related only because it involves service law and labor rights, which share no legal questions or statutory provisions with election law disputes.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.0988,
+                "text_score": 0.035,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 6,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 6,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court can decide the allegation of fraudulent substitution of a candidate's name on a priority list for reserved seats in its writ jurisdiction.",
+            "precedent_issue": "Whether the recommendations of the National Judicial Policy Making Committee (NJPMC) possess statutory binding force and can be enforced through the writ jurisdiction of the High Court.",
+            "same_legal_question": "different",
+            "provision_match": "No common provisions; candidate deals with judicial service allowances and fiscal policy, while the new case concerns election law.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The High Court relied on NJPMC recommendations and the National Judicial Policy 2009 to mandate parity in salaries.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases examine the limits of High Court writ jurisdiction under Article 199."
+            ],
+            "distinctions": [
+                "C7 addresses judicial salaries, administrative policy, and inter-provincial discrimination under service law.",
+                "The new case addresses electoral nominations, reserved seats, and the exclusivity of election tribunals."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in a different field of law.",
+            "explanation": "Although C7 discusses the general limits of writ jurisdiction regarding policy recommendations, its specific rules govern judicial service allowances and pay parity, making it topically related only to an election dispute.",
+            "paras": [
+                23,
+                29
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0833,
+                "text_score": 0.083,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 23,
+                    "page": 14
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 29,
+                    "page": 16
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court can decide the allegation of fraudulent substitution of a candidate's name on a priority list for reserved seats in its writ jurisdiction.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein without lawful modification of the award.",
+            "same_legal_question": "different",
+            "provision_match": "No common provisions; candidate deals with land acquisition and the CDA Ordinance, while the new case concerns election law.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land was acquired under an award dated 02.12.2008 and compensation remained unpaid.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions originating from judgments of the Islamabad High Court."
+            ],
+            "distinctions": [
+                "C2 governs land acquisition, compensation awards, and the CDA Ordinance.",
+                "The new case governs election disputes, priority lists, and reserved seats."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but unrelated subject matter.",
+            "explanation": "This candidate is topically related only because it deals with land acquisition and property compensation under the CDA Ordinance, which has no legal overlap with election nomination disputes.",
+            "paras": [
+                6,
+                16
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.072,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 2,
+                    "para_no": 6,
+                    "page": 4
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 16,
+                    "page": 8
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court can decide the allegation of fraudulent substitution of a candidate's name on a priority list for reserved seats in its writ jurisdiction.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "same_legal_question": "different",
+            "provision_match": "No common provisions; candidate deals with land revenue consolidation, while the new case concerns election law.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The consolidation scheme was approved in 1975 and concurrent findings of fact were rendered by revenue authorities.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases touch upon the general maintainability of writ petitions."
+            ],
+            "distinctions": [
+                "C5 specifically concerns land revenue consolidation proceedings.",
+                "The new case concerns election petitions and reserved seat notifications."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order, limited precedential weight, and different subject area.",
+            "explanation": "C5 is topically related only because it discusses the maintainability of writ petitions in the context of land consolidation, which is legally distinct from election disputes.",
+            "paras": [
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0.0714,
+                "text_score": 0.064,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 5,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court can decide the allegation of fraudulent substitution of a candidate's name on a priority list for reserved seats in its writ jurisdiction.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution when other police and security organizations have been granted such upgradations.",
+            "same_legal_question": "different",
+            "provision_match": "No common provisions; candidate deals with service law and post upgradation, while the new case concerns election law.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "FIA employees sought upgradation of posts based on parity with other police organizations.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve appeals arising from judgments of the Islamabad High Court."
+            ],
+            "distinctions": [
+                "C12 addresses service law, post upgradation, and executive policy discretion.",
+                "The new case addresses electoral laws, reserved seats, and the exclusivity of election tribunals."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in a different field of law.",
+            "explanation": "This candidate is topically related only because it involves service law and executive policy decisions regarding government posts, which shares no legal rules or statutory provisions with election disputes.",
+            "paras": [
+                7,
+                8
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.036,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 12,
+                    "para_no": 7,
+                    "page": 4
+                },
+                {
+                    "case_id": 12,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court can decide the allegation of fraudulent substitution of a candidate's name on a priority list for reserved seats in its writ jurisdiction.",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "same_legal_question": "different",
+            "provision_match": "No common provisions; candidate deals with land consolidation, while the new case concerns election law.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The matter relates to a consolidation order passed on 29.09.1966 involving protracted litigation.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions for leave to appeal before the Supreme Court."
+            ],
+            "distinctions": [
+                "C9 deals with decades-old land consolidation litigation.",
+                "The new case deals with a fresh election dispute regarding a reserved seat notification."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order, different subject area.",
+            "explanation": "C9 is topically related only because it deprecates protracted litigation over land consolidation matters, which has no application to an election dispute regarding reserved parliamentary seats.",
+            "paras": [
+                2,
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.0556,
+                "text_score": 0.032,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 9,
+                    "para_no": 2,
+                    "page": 1
+                },
+                {
+                    "case_id": 9,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the party list submitted to the Election Commission originally contained the name of the candidate who was allegedly substituted.",
+        "Whether an election petition has already been filed before the Election Tribunal under Article 225 of the Constitution."
+    ],
+    "overall": "Final labels after quote verification - C11: directly applicable; C3, C6, C7, C2, C5, C12, C9: topically related only (not a precedent).",
+    "_seconds": 13.9
+}

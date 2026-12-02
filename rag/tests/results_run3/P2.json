@@ -1,0 +1,794 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "tax_fiscal",
+        "procedural_posture": "Undecided",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The dispute is undecided and represents a new case description where the court has not yet adjudicated or issued a reasoned judgment.",
+        "summary_one_paragraph": "The Province of Balochistan enacted an infrastructure fee on imported goods entering through a port and moving into the province, collected by Customs at clearance. An importer of machinery challenged the law as an unconstitutional encroachment on Parliament's legislative powers over imports and inter-provincial trade under the Federal Legislative List, while the province defended the fee as a valid exercise of its taxing power for residuary subjects used for roads.",
+        "key_facts": [
+            {
+                "fact": "The Province of Balochistan enacted a law imposing an infrastructure fee on every consignment of goods brought into Pakistan through a port and then moved into the province.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The fee is assessed as a percentage of the value assessed by Customs and is collected by Customs authorities at the time of clearance before the goods reach the province.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "An importer of machinery challenged the provincial law on the grounds that taxes on imports and inter-provincial trade belong to Parliament under the Federal Legislative List.",
+                "paras": [
+                    3
+                ]
+            },
+            {
+                "fact": "The province argued that it may tax for its residuary subjects and that the collected money is spent on roads used by the goods.",
+                "paras": [
+                    4
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the Province of Balochistan has the legislative competence to impose an infrastructure fee on imported goods brought into Pakistan through a port and moved into the province, or whether such a fee falls under Parliament's legislative power over imports and inter-provincial trade under the Federal Legislative List.",
+                "issue_type": "legislative_competence",
+                "provisions": [
+                    "Federal Legislative List"
+                ],
+                "material_facts": [
+                    "The Province of Balochistan enacted an infrastructure fee on consignments of goods brought into Pakistan through a port and moved into the province.",
+                    "The fee is a percentage of the value assessed by Customs and is collected at the time of clearance before reaching the province.",
+                    "An importer challenges the fee as pertaining to imports and inter-provincial trade reserved for Parliament.",
+                    "The province defends the fee under its residuary taxing power and notes funds are spent on roads used by the goods."
+                ],
+                "arguments": [
+                    "The importer argues that taxes on imports and inter-provincial trade belong to Parliament under the Federal Legislative List and the province lacks power to make such a law.",
+                    "The province argues that it may tax for its residuary subjects and that the money is spent on roads used by the goods."
+                ],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 8,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval_score": 0.1309,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.1233,
+            "text_score": 0.252,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.216,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0714,
+            "text_score": 0.174,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.112,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.073,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0588,
+            "text_score": 0.069,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0.0556,
+            "text_score": 0.059,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 8,
+            "label": "topically_related_only",
+            "new_issue": "Whether the Province of Balochistan has the legislative competence to impose an infrastructure fee on imported goods brought into Pakistan through a port and moved into the province, or whether such a fee falls under Parliament's legislative power over imports and inter-provincial trade under the Federal Legislative List.",
+            "precedent_issue": "Whether provincial infrastructure development cesses imposed on goods entering or leaving a province from or for outside Pakistan fall within provincial legislative competence or encroach upon Parliament's exclusive authority over imports, exports, and interprovincial trade.",
+            "same_legal_question": "identical",
+            "provision_match": "Same provisions: Federal Legislative List, Entry 27, Entry 43, Article 142(a) and 142(c).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Provincial statutes imposed a charge on goods entering or leaving the province from or for outside Pakistan.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "The charge was calculated ad valorem using customs-assessed values and collected through the customs clearance system.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Legislative competence must be determined through the doctrine of pith and substance by examining the enactment as a whole, including its title, charging provisions, persons liable, conditions attracting liability, and collection mechanism, rather than being determined by the stated purpose of expenditure.",
+                    "paras": [
+                        9,
+                        30
+                    ]
+                },
+                {
+                    "principle": "A provincial levy does not fall within provincial legislative competence merely because its proceeds are applied to fund provincial infrastructure or public services.",
+                    "paras": [
+                        6,
+                        9,
+                        16,
+                        30
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve a province imposing an infrastructure fee on goods entering the province from outside Pakistan via a port.",
+                "Both levies are calculated using customs-assessed values and collected through the customs clearance mechanism."
+            ],
+            "distinctions": [
+                "The specific provincial legislation enacted is the Balochistan law rather than the Sindh or Khyber Pakhtunkhwa enactments considered in the precedent."
+            ],
+            "supporting_quote": "A provincial levy does not become invalid merely because it imported goods; equally, a charge which is, in substance, a customs impost does not fall within provincial competence merely because its proceeds finance provincial infrastructure.",
+            "weight_note": "Reasoned judgment by the apex court, establishing the primary ratio on provincial infrastructure cesses.",
+            "explanation": "This judgment directly decides the constitutionality and legislative competence regarding provincial infrastructure cesses on imported goods. The legal questions, statutory provisions, and material facts are identical.",
+            "paras": [
+                1,
+                3,
+                5,
+                6,
+                9,
+                10,
+                11,
+                12,
+                13
+            ],
+            "quote_verified": false,
+            "original_label": "directly_applicable",
+            "adjusted_reason": "Changed automatically: the AI could not quote words from the cited paragraphs that support this match.",
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval": {
+                "case_id": 8,
+                "title": "C.A. No. 80 of 2020 etc.",
+                "retrieval_score": 0.1309,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 8,
+                    "para_no": 1,
+                    "page": 48
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 3,
+                    "page": 48
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 5,
+                    "page": 49
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 6,
+                    "page": 49
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 9,
+                    "page": 50
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 10,
+                    "page": 51
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 11,
+                    "page": 51
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 12,
+                    "page": 52
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 13,
+                    "page": 52
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 30,
+                    "page": 58
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 16,
+                    "page": 54
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether the Province of Balochistan has the legislative competence to impose an infrastructure fee on imported goods.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as plant, capital goods, or capital equipment under fiscal notifications.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; Customs Act and Special Economic Zones Act versus Federal Legislative List.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Import of prefabricated structures for industrial units and rejection of tax concessions.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve matters of taxation and fiscal law concerning imported items."
+            ],
+            "distinctions": [
+                "C10 deals with statutory tax concessions and tariff classifications for industrial structures, whereas the new case concerns provincial legislative competence to levy an infrastructure cess on imports."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but on an entirely different legal issue.",
+            "explanation": "Although both cases touch upon customs values or imports broadly, C10 addresses tax exemptions for machinery and plant structures, whereas the new case involves the constitutional division of legislative powers over taxation. It is topically related only.",
+            "paras": [
+                4,
+                5,
+                6,
+                9,
+                14
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.1233,
+                "text_score": 0.252,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 10,
+                    "para_no": 4,
+                    "page": 2
+                },
+                {
+                    "case_id": 10,
+                    "para_no": 5,
+                    "page": 3
+                },
+                {
+                    "case_id": 10,
+                    "para_no": 6,
+                    "page": 3
+                },
+                {
+                    "case_id": 10,
+                    "para_no": 9,
+                    "page": 5
+                },
+                {
+                    "case_id": 10,
+                    "para_no": 14,
+                    "page": 7
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether the Province of Balochistan has the legislative competence to impose an infrastructure fee on imported goods.",
+            "precedent_issue": "Whether disputes concerning reserved seat nominations can be resolved in writ jurisdiction or require an election petition under Article 225.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; Elections Act 2017 and Article 225 versus Federal Legislative List and provincial taxing powers.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Dispute over nomination and election to a reserved seat in the National Assembly.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve constitutional interpretation by the apex court."
+            ],
+            "distinctions": [
+                "C11 relates strictly to election law, tribunal jurisdiction, and reserved seats, whereas the new case deals with fiscal powers and provincial legislative competence over trade."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but completely unrelated subject matter.",
+            "explanation": "C11 is an election law case concerning the exclusive jurisdiction of Election Tribunals and has no legal or factual overlap with provincial taxation or legislative competence.",
+            "paras": [
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                12,
+                14
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.216,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 11,
+                    "para_no": 4,
+                    "page": 2
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 5,
+                    "page": 2
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 6,
+                    "page": 3
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 7,
+                    "page": 3
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 8,
+                    "page": 4
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 9,
+                    "page": 4
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 12,
+                    "page": 5
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 14,
+                    "page": 6
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether the Province of Balochistan has the legislative competence to impose an infrastructure fee on imported goods.",
+            "precedent_issue": "Whether judicial officers and staff are civil servants and whether NJPMC recommendations are binding.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; Sindh Civil Servants Act and service rules versus Federal Legislative List.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Subordinate judiciary staff claiming special judicial allowances and parity.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve constitutional questions regarding provincial matters and financial claims."
+            ],
+            "distinctions": [
+                "C7 addresses service law, judicial independence, and civil servant pay scales, whereas the new case concerns provincial legislative competence to impose a fee on imported goods under the Federal Legislative List."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in a completely different area of law.",
+            "explanation": "C7 pertains to service law and the remuneration of judicial staff, offering no legal rule applicable to the taxation of imports or provincial legislative competence.",
+            "paras": [
+                23,
+                24,
+                29,
+                32,
+                33,
+                34,
+                35
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0714,
+                "text_score": 0.174,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 23,
+                    "page": 14
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 24,
+                    "page": 14
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 29,
+                    "page": 16
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 32,
+                    "page": 17
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 33,
+                    "page": 17
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 34,
+                    "page": 17
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 35,
+                    "page": 18
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether the Province of Balochistan has the legislative competence to impose an infrastructure fee on imported goods.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process are entitled to regularization under the Sindh Regularization Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; Sindh Regularization of Adhoc and Contract Employees Act 2013 versus Federal Legislative List.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Contract employees seeking regularization of service in the Board of Revenue.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve provincial government actions."
+            ],
+            "distinctions": [
+                "C1 deals exclusively with service regularization of contract employees under a provincial statute, whereas the new case involves legislative competence to tax international trade."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but irrelevant to tax and legislative competence issues.",
+            "explanation": "C1 is a service law case concerning employment regularization and shares no legal questions with the taxation of imported goods.",
+            "paras": [
+                1,
+                2,
+                3,
+                4,
+                5
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.112,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 1,
+                    "para_no": 1,
+                    "page": 1
+                },
+                {
+                    "case_id": 1,
+                    "para_no": 2,
+                    "page": 2
+                },
+                {
+                    "case_id": 1,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 1,
+                    "para_no": 4,
+                    "page": 3
+                },
+                {
+                    "case_id": 1,
+                    "para_no": 5,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether the Province of Balochistan has the legislative competence to impose an infrastructure fee on imported goods.",
+            "precedent_issue": "Whether delay in satisfying a land acquisition award permits market revaluation of property.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; CDA Ordinance 1960 versus Federal Legislative List.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land acquired by the Capital Development Authority under an award with delayed payment.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve challenges to state or statutory authority actions."
+            ],
+            "distinctions": [
+                "C2 concerns land acquisition, valuation dates, and built-up property awards under the CDA Ordinance, whereas the new case concerns provincial taxation powers over goods brought into the country."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in a different field of law.",
+            "explanation": "C2 deals with land acquisition compensation and valuation rules under municipal development laws, which has no bearing on legislative competence over import duties or cesses.",
+            "paras": [
+                6,
+                8,
+                10,
+                11,
+                14,
+                15,
+                16
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.073,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 2,
+                    "para_no": 6,
+                    "page": 4
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 8,
+                    "page": 5
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 10,
+                    "page": 6
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 11,
+                    "page": 6
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 14,
+                    "page": 7
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 15,
+                    "page": 8
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 16,
+                    "page": 8
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether the Province of Balochistan has the legislative competence to impose an infrastructure fee on imported goods.",
+            "precedent_issue": "Whether FIA employees can claim post upgradation based on parity with other police organizations under Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; Federal Investigation Agency Act 1974 versus Federal Legislative List.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "FIA employees seeking pay scale upgradation based on non-discrimination.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve constitutional arguments regarding powers of government bodies."
+            ],
+            "distinctions": [
+                "C12 concerns service law, pay scale upgradation, and executive policy discretion, whereas the new case involves constitutional distribution of legislative powers regarding taxation of imports."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but entirely different subject area.",
+            "explanation": "C12 is a service law matter concerning government employee pay scales and executive policy, offering no precedent for determining provincial legislative competence over taxation.",
+            "paras": [
+                7,
+                8,
+                9
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0588,
+                "text_score": 0.069,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 12,
+                    "para_no": 7,
+                    "page": 4
+                },
+                {
+                    "case_id": 12,
+                    "para_no": 8,
+                    "page": 4
+                },
+                {
+                    "case_id": 12,
+                    "para_no": 9,
+                    "page": 5
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether the Province of Balochistan has the legislative competence to impose an infrastructure fee on imported goods.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact in revenue consolidation matters.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; revenue consolidation laws versus Federal Legislative List.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Challenge to concurrent findings of fact in a land consolidation scheme.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve revenue or property matters broadly."
+            ],
+            "distinctions": [
+                "C5 deals with land revenue consolidation proceedings and the maintainability of writ petitions against concurrent findings of fact, whereas the new case concerns constitutional division of legislative powers over taxes on imports."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order, concerning procedural maintainability in land consolidation.",
+            "explanation": "C5 is a brief order concerning land consolidation disputes and writ maintainability, which is completely unrelated to the legislative competence of a province to impose taxes on imports.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0.0556,
+                "text_score": 0.059,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 5,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 5,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C8, C10, C11, C7, C1, C2, C12, C5: topically related only (not a precedent).",
+    "_seconds": 11.6
+}

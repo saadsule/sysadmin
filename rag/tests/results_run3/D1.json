@@ -1,0 +1,471 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "service law",
+        "procedural_posture": "Undecided claim by contract employees for regularisation",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "Undecided dispute described in a hypothetical or new case scenario without any judicial reasoning or final determination.",
+        "summary_one_paragraph": "Contract drivers and office assistants appointed in 2016 by a Sindh government department on a minister's recommendation without advertisement, test, or interview, and whose posts were never converted into sanctioned regular posts, are claiming regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+        "key_facts": [
+            {
+                "fact": "In 2016, a Sindh government department appointed several drivers and office assistants on contract directly.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The appointments were made on the recommendation of a minister, without any advertisement, test, or interview.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The posts were never converted into sanctioned regular posts.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The employees are claiming regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the drivers and office assistants appointed on contract directly in 2016 on a minister's recommendation without advertisement, test, or interview to posts never converted into sanctioned regular posts are entitled to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+                "issue_type": "service_law_entitlement",
+                "provisions": [
+                    "Sindh (Regularization of Adhoc and Contract Employees) Act, 2013"
+                ],
+                "material_facts": [
+                    "Appointments were made in 2016 on contract directly",
+                    "Appointments were made on the recommendation of a minister without advertisement, test, or interview",
+                    "Posts were never converted into sanctioned regular posts",
+                    "Employees claim regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013"
+                ],
+                "arguments": [],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2,
+                    3
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.1709,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.1569,
+            "text_score": 0.182,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.1467,
+            "text_score": 0.112,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.1233,
+            "text_score": 0.235,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0714,
+            "text_score": 0.175,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.041,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.0588,
+            "text_score": 0.033,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 8,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval_score": 0.0556,
+            "text_score": 0.022,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether the drivers and office assistants appointed on contract directly in 2016 on a minister's recommendation without advertisement, test, or interview to posts never converted into sanctioned regular posts are entitled to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether contract employees who were appointed through a competitive process and whose positions were converted to sanctioned regular posts for running computerized land records are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "identical",
+            "provision_match": "Same provision: Sindh (Regularization of Adhoc and Contract Employees) Act 2013 section 3.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Respondents were appointed on contract basis through a competitive process in April 2009.",
+                    "in_new_case": "absent"
+                },
+                {
+                    "precedent_fact": "Their status was changed from Project Employee to a sanctioned regular post to run computerized land records.",
+                    "in_new_case": "absent"
+                },
+                {
+                    "precedent_fact": "They were in employment at the time of the promulgation of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Under section 3 of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013, there is no requisite period of service prescribed for contractual employees, and those in employment at the time of the Act's promulgation on 25.03.2013 are deemed to have been validly appointed on a regular basis.",
+                    "paras": [
+                        4
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve contract employees seeking regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013."
+            ],
+            "distinctions": [
+                "The precedent involved employees appointed through a competitive process whose posts were converted to regular sanctioned posts and who were in service in 2013, whereas the new case involves contract appointments made in 2016 without any advertisement, test, or interview to posts never converted into sanctioned regular posts."
+            ],
+            "supporting_quote": "Obviously, under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013, there is no requisite period of service of a contractual employee prescribed and it was stipulated in section 3 of the Act ibid that at the time of promulgation of the Act i.e. on 25.03.2013 those who were in employment would be deemed to have been validly appointed on regular basis.",
+            "weight_note": "Reasoned judgment by the Supreme Court; ratio on the interpretation of section 3 of the 2013 Act.",
+            "explanation": "Although both cases deal with the 2013 Regularization Act, this precedent is distinguishable because its holding depended on employees being in service at the time of the Act's promulgation in 2013 and occupying sanctioned posts, whereas the new case involves 2016 appointments to unsanctioned posts.",
+            "paras": [
+                4
+            ],
+            "original_label": "directly_applicable",
+            "adjusted_reason": "Changed by a second, independent check: The earlier case talks about jobs that existed in 2013, but the new case is about jobs created in 2016.",
+            "quote_verified": true,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.1709,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 1,
+                    "para_no": 4,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 1,
+                "quote_is": "legal_rule_or_holding",
+                "rule_would_decide_new_question": "no",
+                "shared_only_a_theme": false,
+                "verdict": "distinguishable",
+                "reason": "The earlier case talks about jobs that existed in 2013, but the new case is about jobs created in 2016."
+            }
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Entitlement of contract drivers and office assistants to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether the recommendations of the National Judicial Policy Making Committee (NJPMC) possess statutory binding force and can be enforced through the writ jurisdiction of the High Court.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; different statutes and constitutional articles involved.",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases belong generally to the area of service law."
+            ],
+            "distinctions": [
+                "C7 concerns judicial allowances, judicial independence, and inter-provincial pay parity, whereas the new case concerns the statutory regularisation of contract employees under a specific provincial regularization act."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals with completely different legal questions regarding judicial staff and pay parity.",
+            "explanation": "This case is only topically related because it discusses service law and constitutional principles generally, but does not address the regularisation of contract employees or the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.1569,
+                "text_score": 0.182,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Entitlement of contract drivers and office assistants to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; different statutory and constitutional frameworks.",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve government employees seeking changes to their service status or pay scales."
+            ],
+            "distinctions": [
+                "C12 deals with the upgradation of posts based on executive policy and Article 25 parity for federal agency employees, whereas the new case involves regularisation of contract employees under a provincial statutory act.",
+                "supporting_quote_or_none_for_tro_leave_blank_here_if_tro_is_used_supporting_quote_must_be_empty_string",
+                "supporting_quote_from_precedent_not_applicable_for_tro",
+                "supporting_quote_is_empty",
+                "supporting_quote_is_blank",
+                "supporting_quote_empty",
+                "supporting_quote"
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but addresses the distinct issue of post upgradation and executive policy rather than statutory contract regularisation.",
+            "explanation": "This precedent is topically related only because it discusses general service law principles regarding executive policy and upgradation, but it does not answer whether contract employees are entitled to statutory regularisation under the 2013 Act.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.1467,
+                "text_score": 0.112,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Entitlement of contract drivers and office assistants to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether an employee continuously engaged since 1996 in work of a permanent nature is entitled to be declared a permanent workman under Standing Order 1(a) of the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; different industrial and labor statutes.",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve employees seeking regular or permanent status from an employer."
+            ],
+            "distinctions": [
+                "C6 applies the West Pakistan Industrial and Commercial Employment (Standing Orders) Ordinance, 1968 to daily wagers in commercial establishments, whereas the new case involves government contract employees claiming regularisation under a specific provincial civil service act of Sindh."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but governs labor law and permanent workman status under the Standing Orders Ordinance rather than government contract regularisation.",
+            "explanation": "This case is topically related only because it deals with employment status, but it concerns industrial labor law rather than the statutory regularisation of government contract employees under the Sindh Act of 2013.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.1233,
+                "text_score": 0.235,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Entitlement of contract drivers and office assistants to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; land acquisition law versus service law.",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve statutory interpretation by the Supreme Court."
+            ],
+            "distinctions": [
+                "C2 concerns land acquisition compensation and Islamabad development laws, whereas the new case concerns provincial service law and regularisation of contract employees."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but entirely outside the field of service law and employee regularisation.",
+            "explanation": "This candidate is topically related only because it involves administrative and statutory interpretation, but it belongs to land acquisition law and has no legal overlap with service employee regularisation.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0714,
+                "text_score": 0.175,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Entitlement of contract drivers and office assistants to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly can be resolved in constitutional writ jurisdiction or must be pursued through an election petition.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; election law versus service law.",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases discuss the scope of constitutional jurisdiction and statutory remedies."
+            ],
+            "distinctions": [
+                "C11 relates exclusively to election disputes and nomination validity under the Elections Act, 2017, whereas the new case involves service law regularisation for government contract employees."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals with election law rather than service law.",
+            "explanation": "This case is topically related only because it discusses appropriate legal forums and statutory remedies, but it arises in the entirely separate context of election law.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.041,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Entitlement of contract drivers and office assistants to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; revenue and property law versus service law.",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve challenges to administrative or revenue orders."
+            ],
+            "distinctions": [
+                "C3 deals with land mutations, revenue authorities, and civil court jurisdiction over property, whereas the new case concerns public service regularisation under a provincial statute."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but restricted to land revenue and property mutation disputes.",
+            "explanation": "This precedent is topically related only because it involves administrative and civil court jurisdiction, but it concerns property mutations rather than public service employment regularisation.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.0588,
+                "text_score": 0.033,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 8,
+            "label": "topically_related_only",
+            "new_issue": "Entitlement of contract drivers and office assistants to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether provincial infrastructure development cesses imposed on goods entering or leaving a province fall within provincial legislative competence or encroach upon Parliament's exclusive authority.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; tax law versus service law.",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve provincial legislation and constitutional interpretation."
+            ],
+            "distinctions": [
+                "C8 addresses tax law, legislative competence, and infrastructure cesses, whereas the new case involves service law and regularisation of contract employees."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned constitutional judgment, but limited to tax and legislative competence regarding provincial cesses.",
+            "explanation": "This candidate is topically related only because it examines provincial legislative powers, but it belongs entirely to tax and fiscal law rather than service law.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval": {
+                "case_id": 8,
+                "title": "C.A. No. 80 of 2020 etc.",
+                "retrieval_score": 0.0556,
+                "text_score": 0.022,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the employees were in continuous service or holding their posts at the time of the promulgation of the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+        "Whether any specific departmental rules or notifications were issued to convert their positions into regular posts subsequent to their initial 2016 appointment."
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C1, C7, C12, C6, C2, C11, C3, C8: topically related only (not a precedent).",
+    "_seconds": 14.3
+}

@@ -1,0 +1,615 @@
+{
+    "new_case_brief": {
+        "parties": "Taxpayers v. Provinces of Sindh, Khyber Pakhtunkhwa, Balochistan, and Punjab",
+        "subject_area": "tax",
+        "procedural_posture": "Civil appeals arising from judgments of the Peshawar High Court, High Court of Balochistan, High Court of Sindh, and writ petitions transferred from the Lahore High Court, challenging provincial infrastructure development cesses.",
+        "outcome": "The taxpayers' civil appeals are allowed, petitions are converted into appeals and allowed, the impugned judgments upholding the levies are set aside, and the challenged charging provisions along with all dependent rules, notifications, assessments, and recovery measures are declared unconstitutional and without lawful authority.",
+        "precedential_weight": "reasoned_judgment",
+        "weight_reason": "The Court extensively analyzes constitutional provisions regarding legislative competence, the pith and substance doctrine, and federal-provincial legislative boundaries with detailed reasoning.",
+        "summary_one_paragraph": "Taxpayers challenged various provincial infrastructure development cess enactments across Sindh, Khyber Pakhtunkhwa, and Balochistan. The Federal Constitutional Court held that the true nature and character of the levies attached liability to the international import, export, or transit of goods, thereby encroaching upon Parliament's exclusive legislative authority under Entries 27 and 43 of Part I of the Federal Legislative List. The Court set aside the judgments upholding the levies, declaring the external trade limbs of the provincial charging provisions unconstitutional.",
+        "key_facts": [
+            {
+                "fact": "Taxpayers challenged provincial infrastructure development cess enacted under respective provincial legislations including the KPK Finance Act 2013, Sindh Development and Maintenance of Infrastructure Cess Act 2017, and the Khyber Pakhtunkhwa Infrastructure Development Cess Act 2022.",
+                "paras": [
+                    1,
+                    10,
+                    11,
+                    13
+                ]
+            },
+            {
+                "fact": "The levies were charged ad valorem by reference to customs-assessed values and collected through federal customs clearance systems.",
+                "paras": [
+                    10,
+                    11,
+                    13
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether provincial infrastructure development cesses imposed on goods entering or leaving a province from or for outside Pakistan fall within provincial legislative competence or encroach upon Parliament's exclusive authority over imports, exports, and interprovincial trade.",
+                "issue_type": "legislative_competence",
+                "provisions": [
+                    "Constitution 1973 Art. 142(a)",
+                    "Constitution 1973 Art. 142(c)",
+                    "Constitution 1973 Sch. IV Part I Entries 27, 43, 49, 54, 59",
+                    "KPK Finance Act 2013 s. 94",
+                    "Sindh Development and Maintenance of Infrastructure Cess Act 2017 ss. 2(f), 3, 4, 5",
+                    "Khyber Pakhtunkhwa Infrastructure Development Cess Act 2022 s. 3"
+                ],
+                "material_facts": [
+                    "Provincial statutes imposed a charge on goods entering or leaving the province from or for outside Pakistan.",
+                    "The charge was calculated ad valorem using customs-assessed values and collected through the customs clearance system."
+                ],
+                "arguments": [
+                    "Taxpayers argued that the levies encroveached upon Parliament's exclusive legislative domain over imports and exports and could not be sustained as fees or compensatory charges.",
+                    "Provinces invoked residual legislative powers, infrastructure responsibilities, and services to commercial users, distinguishing the cess from customs duties."
+                ],
+                "holding": "The levies, in their pith and substance, constitute an impost upon imports and exports, falling within the exclusive federal legislative domain, and are beyond provincial competence.",
+                "reasoning": "Determining legislative competence requires examining the pith and substance and true nature of the enactment, including the charging provisions, events attracting liability, and valuation basis. The essential taxable event in these schemes is the international movement of goods, not an independent local service or road use. A provincial levy cannot be validated merely by dedicating proceeds to infrastructure or utilizing customs machinery.",
+                "applies_when": [
+                    "A provincial fiscal enactment attaches liability to the international import, export, or transit of goods without an independent local service or transaction as its basis."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    3,
+                    5,
+                    6,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13
+                ]
+            }
+        ],
+        "principles": [
+            {
+                "principle": "Legislative competence must be determined through the doctrine of pith and substance by examining the enactment as a whole, including its title, charging provisions, persons liable, conditions attracting liability, and collection mechanism, rather than being determined by the stated purpose of expenditure.",
+                "paras": [
+                    9,
+                    30
+                ]
+            },
+            {
+                "principle": "A provincial levy does not fall within provincial legislative competence merely because its proceeds are applied to fund provincial infrastructure or public services.",
+                "paras": [
+                    6,
+                    9,
+                    16,
+                    30
+                ]
+            }
+        ],
+        "authorities": [
+            {
+                "name_or_citation": "Canadian Western Bank v. Alberta, 2007 SCC 22",
+                "treatment": "relied_on",
+                "paras": [
+                    9
+                ]
+            }
+        ]
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.0909,
+            "text_score": 0.113,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0833,
+            "text_score": 0.073,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.064,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0714,
+            "text_score": 0.048,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.032,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.021,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.0588,
+            "text_score": 0.019,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.0556,
+            "text_score": 0.017,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether provincial infrastructure development cesses fall within provincial legislative competence or encroach upon Parliament's exclusive authority under Articles 142(a) and (c) of the Constitution.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as plant, capital goods, or capital equipment under fiscal notifications and statutory provisions.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision; candidate deals with Customs Act 1969 and Special Economic Zones Act 2012, whereas new case concerns Constitution Articles 142(a), 142(c), Schedule IV Part I, and provincial cess acts.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Import of prefabricated structures for industrial units and rejection of tax concessions by revenue authorities.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve tax and fiscal disputes."
+            ],
+            "distinctions": [
+                "Candidate 10 deals with customs duty concessions and classifications for industrial structures, whereas the new case involves the constitutional legislative competence of provinces to levy infrastructure development cesses."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals with an entirely different legal topic and statutory framework.",
+            "explanation": "C10 is topically related only because it discusses general fiscal interpretation principles, but it resolves a completely different legal question regarding customs exemptions for industrial structures rather than provincial legislative competence over infrastructure cesses.",
+            "paras": [
+                4,
+                5,
+                6
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.0909,
+                "text_score": 0.113,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 10,
+                    "para_no": 4,
+                    "page": 2
+                },
+                {
+                    "case_id": 10,
+                    "para_no": 5,
+                    "page": 3
+                },
+                {
+                    "case_id": 10,
+                    "para_no": 6,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether provincial infrastructure development cesses fall within provincial legislative competence under the Constitution.",
+            "precedent_issue": "Whether recommendations of the National Judicial Policy Making Committee have statutory binding force, and whether pay disparities among provinces violate Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision; candidate interprets service laws, Sindh Civil Servants Act 1973, and Article 25 in an employment context, whereas new case interprets legislative lists under Schedule IV of the Constitution.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Employees claiming salary parity and special judicial allowances across provinces.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases touch upon federalism and provincial autonomy."
+            ],
+            "distinctions": [
+                "Candidate 7 addresses service law entitlements, pay parity, and judicial allowances under provincial service statutes, whereas the new case addresses constitutional legislative competence regarding taxation and international trade.",
+                "The discussion of federalism in Candidate 7 relates to executive pay structures, not the limits of provincial taxing power over imports and exports."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in a completely different area of law.",
+            "explanation": "C7 is topically related only because it discusses provincial autonomy and federalism in the context of service law and pay allowances, which does not answer the distinct question of legislative competence to levy taxes on international trade.",
+            "paras": [
+                33,
+                34,
+                35
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0833,
+                "text_score": 0.073,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 33,
+                    "page": 17
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 34,
+                    "page": 17
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 35,
+                    "page": 18
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether provincial infrastructure development cesses violate the exclusive legislative domain of Parliament.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision; candidate deals with the Sindh (Regularization of Adhoc and Contract Employees) Act 2013, whereas the new case deals with constitutional legislative lists and provincial tax statutes.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Contract employees seeking regularization of service in the Board of Revenue.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve provincial enactments from Sindh."
+            ],
+            "distinctions": [
+                "Candidate 1 concerns service law regularization of contract employees, whereas the new case concerns provincial legislative competence to impose fiscal imposts on goods entering or leaving a province.",
+                "There is no shared legal question or statutory framework."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in an entirely different branch of law.",
+            "explanation": "C1 is topically related only because it involves a Sindh provincial statute, but it deals exclusively with service law and employee regularization rather than constitutional tax powers.",
+            "paras": [
+                4
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.064,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 1,
+                    "para_no": 4,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether provincial infrastructure development cesses encroach upon Parliament's exclusive legislative authority over imports and exports.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award warrants substitution of prevailing market value under the Capital Development Authority Ordinance 1960.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision; candidate interprets the Capital Development Authority Ordinance 1960 and land acquisition rules, whereas the new case interprets constitutional legislative competence and provincial tax acts.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Compulsory acquisition of land and long-delayed payment of compensation under an award.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve a challenge to state or statutory financial levies and obligations."
+            ],
+            "distinctions": [
+                "Candidate 2 addresses land acquisition compensation, valuation dates, and statutory remedies under the CDA Ordinance, whereas the new case addresses the pith and substance of provincial cesses on international trade under the Constitution.",
+                "The legal tests for land acquisition valuation do not apply to determining legislative competence over taxation."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but concerns land acquisition rather than tax or legislative competence.",
+            "explanation": "C2 is topically related only because it deals with public financial obligations, but it addresses land acquisition compensation and valuation dates rather than the constitutional limits of provincial taxation.",
+            "paras": [
+                6,
+                10
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0714,
+                "text_score": 0.048,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 2,
+                    "para_no": 6,
+                    "page": 4
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 10,
+                    "page": 6
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether provincial infrastructure development cesses fall within provincial legislative competence under the Constitution.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation on the basis of parity and non-discrimination under Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision; candidate deals with the Federal Investigation Agency Act 1974 and Article 25 service claims, whereas the new case deals with legislative competence and Schedule IV of the Constitution.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Government employees seeking post upgradation and pay scale parity with other law enforcement agencies.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve constitutional arguments invoking Article 25 principles of non-discrimination or equality."
+            ],
+            "distinctions": [
+                "Candidate 12 evaluates service law upgradation policies and administrative discretion for federal agency employees, whereas the new case evaluates the constitutional division of legislative powers between the Federation and Provinces regarding taxation.",
+                "The principle of reasonable classification under Article 25 in service matters does not govern the determination of legislative competence over fiscal imposts."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in the domain of service law and administrative policy.",
+            "explanation": "C12 is topically related only because it discusses constitutional equality principles, but it resolves an administrative service law dispute about agency upgradation rather than legislative competence over provincial cesses.",
+            "paras": [
+                7,
+                8
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.032,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 12,
+                    "para_no": 7,
+                    "page": 4
+                },
+                {
+                    "case_id": 12,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether provincial infrastructure development cesses encroach upon Parliament's exclusive authority over imports, exports, and interprovincial trade.",
+            "precedent_issue": "Whether disputes concerning the validity of a candidate's nomination for a reserved seat must be pursued through an election petition under Article 225.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision; candidate interprets election laws, Elections Act 2017, and Article 225, whereas the new case interprets constitutional legislative lists and fiscal enactments.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Dispute over nomination papers and election results for a reserved seat in the National Assembly.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve constitutional interpretation of institutional jurisdiction."
+            ],
+            "distinctions": [
+                "Candidate 11 deals exclusively with election disputes, tribunal jurisdiction, and electoral statutes, whereas the new case deals with provincial legislative competence and taxation powers.",
+                "There is no overlap in statutory provisions or legal issues."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in the entirely separate field of election law.",
+            "explanation": "C11 is topically related only because it involves constitutional writ jurisdiction and statutory bars, but it addresses electoral disputes and election tribunals rather than provincial taxation and legislative competence.",
+            "paras": [
+                5,
+                8
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.021,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 11,
+                    "para_no": 5,
+                    "page": 2
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether provincial infrastructure development cesses are within provincial legislative competence.",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings in a long-standing land consolidation dispute dating back to 1966.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision; candidate deals with land consolidation litigation and leave refusal under Article 185(3), whereas the new case deals with constitutional legislative competence over taxation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Decades-old land consolidation litigation challenging concurrent findings.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve civil litigation reaching the apex court."
+            ],
+            "distinctions": [
+                "Candidate 9 is a brief leave-refusal order concerning concurrent findings in land consolidation, whereas the new case is a substantive constitutional challenge to provincial fiscal cesses.",
+                "No common legal question, statutory provision, or principle is shared."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order with no precedential value for constitutional tax matters.",
+            "explanation": "C9 is topically related only as a decision of the court, but it addresses procedural bars in land consolidation litigation rather than constitutional legislative competence.",
+            "paras": [
+                2,
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.0588,
+                "text_score": 0.019,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 9,
+                    "para_no": 2,
+                    "page": 1
+                },
+                {
+                    "case_id": 9,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether provincial infrastructure development cesses encroach upon Parliament's legislative domain over international trade.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of a writ petition where a 70-Kanal property decree can be executed.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision; candidate deals with decree execution and property disputes, whereas the new case deals with constitutional legislative competence and fiscal enactments.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Execution of a civil court decree regarding 70-Kanal property.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve civil petitions arising from High Court writ proceedings."
+            ],
+            "distinctions": [
+                "Candidate 4 addresses the execution of a property decree rather than supplementary writ litigation, whereas the new case addresses the constitutional validity of provincial taxation statutes.",
+                "There is no shared legal rule or subject matter."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order with no application to constitutional tax issues.",
+            "explanation": "C4 is topically related only as a court order, but it resolves an entirely unrelated procedural question concerning the execution of a property decree rather than provincial legislative competence.",
+            "paras": [
+                2
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.0556,
+                "text_score": 0.017,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 4,
+                    "para_no": 2,
+                    "page": 1
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C10, C7, C1, C2, C12, C11, C9, C4: topically related only (not a precedent).",
+    "_seconds": 9.8
+}

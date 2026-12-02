@@ -1,0 +1,394 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "tax",
+        "procedural_posture": "Not stated",
+        "outcome": "Not stated",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The text only mentions a tax case with no reasoning.",
+        "summary_one_paragraph": "A tax case.",
+        "key_facts": [],
+        "issues": [
+            {
+                "question": "Whether the tax case is valid",
+                "issue_type": "tax_fiscal",
+                "provisions": [],
+                "material_facts": [],
+                "arguments": [],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.1233,
+            "text_score": 0.663,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0909,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.04,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case is valid",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as 'plant', 'capital goods' or 'capital equipment' under fiscal notifications",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases relate to tax and fiscal matters."
+            ],
+            "distinctions": [
+                "The new case lacks any specified facts, provisions, or legal questions, whereas Candidate 10 deals with specific customs and tax concessions for prefabricated structures."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but entirely inapplicable due to a total lack of facts and legal issues in the new case.",
+            "explanation": "The new case is completely blank regarding its facts, provisions, and specific legal questions, making it impossible to establish a genuine legal precedent connection with C10 beyond the broad subject area of tax.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.1233,
+                "text_score": 0.663,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case is valid",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat can be resolved in constitutional writ jurisdiction or must be pursued through an election petition",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both files involve legal proceedings."
+            ],
+            "distinctions": [
+                "Candidate 11 deals with election law and nomination disputes, whereas the new case is a tax matter."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but topically unrelated.",
+            "explanation": "C11 addresses election petitions and constitutional writ jurisdiction for political reserved seats, which has no legal overlap with a tax dispute.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0909,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case is valid",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve fiscal or financial determinations."
+            ],
+            "distinctions": [
+                "Candidate 2 concerns land acquisition and development compensation, whereas the new case is an unspecified tax matter."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but topically unrelated.",
+            "explanation": "Land acquisition compensation rules under the Capital Development Authority Ordinance do not govern general tax assessment disputes.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.04,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case is valid",
+            "precedent_issue": "Whether contract employees appointed through a competitive process are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both are legal disputes originating from official actions."
+            ],
+            "distinctions": [
+                "Candidate 1 is strictly a service law case concerning employee regularization, whereas the new case involves tax issues."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but topically unrelated.",
+            "explanation": "Service law rules on employee regularization have no direct or analogous application to tax cases.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case is valid",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled a property mutation",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve adjudicative proceedings."
+            ],
+            "distinctions": [
+                "Candidate 3 deals with land revenue mutations and civil court jurisdiction, whereas the new case involves tax matters."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but topically unrelated.",
+            "explanation": "Property mutations and civil court jurisdiction over land do not provide legal rules for tax validity issues.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case is valid",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of a writ petition where a property decree can be executed",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both are appellate review matters."
+            ],
+            "distinctions": [
+                "Candidate 4 concerns execution of property decrees and land revenue, whereas the new case involves tax matters."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order, topically unrelated.",
+            "explanation": "Rules regarding the execution of property decrees are entirely separate from tax fiscal disputes.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case is valid",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve court petitions."
+            ],
+            "distinctions": [
+                "Candidate 5 relates to land revenue consolidation proceedings, whereas the new case involves tax questions."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order, topically unrelated.",
+            "explanation": "Consolidation and land revenue rules cannot be used as precedents for assessing tax case validity.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case is valid",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking permanent status under the Standing Orders Ordinance, 1968",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve statutory interpretation in broader economic contexts."
+            ],
+            "distinctions": [
+                "Candidate 6 is a service and labor law matter concerning permanent workmen, whereas the new case is a tax matter."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but topically unrelated.",
+            "explanation": "Labor and industrial employment statutes do not share legal issues with tax assessment validity.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "The specific statutory provisions or tax laws being challenged in the new case",
+        "The material facts and nature of the tax dispute in the new case",
+        "The procedural posture and specific legal questions at issue in the new case"
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C10, C11, C2, C1, C3, C4, C5, C6: topically related only (not a precedent).",
+    "_seconds": 8.7
+}

@@ -1,0 +1,478 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "service law",
+        "procedural_posture": "The dispute concerns the dismissal of a government school teacher from service for alleged absence from duty.",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The case is described as an undecided dispute with no judgment rendered yet.",
+        "summary_one_paragraph": "A government school teacher was dismissed from service for alleged absence from duty without any show-cause notice or inquiry. The teacher challenges the dismissal as void for lack of hearing and violation of efficiency and discipline rules, while the department contends that no inquiry was needed because the absence was admitted.",
+        "key_facts": [
+            {
+                "fact": "A government school teacher was dismissed from service for alleged absence from duty.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "No show-cause notice was issued and no inquiry was held, and the dismissal order was passed the same day the complaint was received.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The teacher asserts that the dismissal is void because he was never heard and efficiency and discipline rules require an inquiry.",
+                "paras": [
+                    3
+                ]
+            },
+            {
+                "fact": "The department argues that no inquiry was needed because the absence was admitted.",
+                "paras": [
+                    4
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the dismissal of a government school teacher for absence from duty without issuing a show-cause notice, holding an inquiry, or providing a hearing violates the efficiency and discipline rules and fundamental principles of natural justice.",
+                "issue_type": "service_law_entitlement",
+                "provisions": [
+                    "Efficiency and Discipline Rules"
+                ],
+                "material_facts": [
+                    "A government school teacher was dismissed from service for alleged absence from duty.",
+                    "No show-cause notice was issued and no inquiry was held.",
+                    "The dismissal order was passed on the same day the complaint was received.",
+                    "The department claims the absence was admitted."
+                ],
+                "arguments": [
+                    "The teacher contends that the dismissal is void because he was never heard and the efficiency and discipline rules require an inquiry.",
+                    "The department contends that no inquiry was needed as the absence was admitted."
+                ],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [
+                    "When a government employee is dismissed without an inquiry or show-cause notice based on alleged absence."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.1633,
+            "text_score": 0.978,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.1467,
+            "text_score": 0.72,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.1309,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.13,
+            "text_score": 0.185,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.0769,
+            "text_score": 0.963,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0714,
+            "text_score": 0.736,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.716,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.0588,
+            "text_score": 0.539,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether the dismissal of a government school teacher for absence from duty without issuing a show-cause notice, holding an inquiry, or providing a hearing violates the efficiency and discipline rules and fundamental principles of natural justice.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution when other police and security organizations have been granted such upgradations.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "FIA employees sought upgradation from BPS-5 to BPS-7, BPS-7 to BPS-9, and BPS-9 to BPS-11.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve government service law disputes."
+            ],
+            "distinctions": [
+                "Candidate 12 deals with policy matters regarding the upgradation of posts in a federal agency, whereas the new case involves the dismissal of a school teacher for absence without an inquiry."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals with a completely different legal issue in service law (upgradation versus disciplinary dismissal).",
+            "explanation": "This case is topically related because it deals with service law, but the legal question is entirely different as it concerns pay upgradation policies rather than disciplinary dismissal without an inquiry.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.1633,
+                "text_score": 0.978,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether the dismissal of a government school teacher for absence from duty without issuing a show-cause notice, holding an inquiry, or providing a hearing violates the efficiency and discipline rules and fundamental principles of natural justice.",
+            "precedent_issue": "Whether disparities in pay and allowances of judicial officers and staff between different provinces constitute unconstitutional discrimination under Article 25 of the Constitution.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Judicial officers and staff of the subordinate judiciary sought special judicial allowances and salary parity.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases touch upon the rights of public sector employees under service law."
+            ],
+            "distinctions": [
+                "Candidate 7 concerns judicial allowances and pay parity across provinces, whereas the new case concerns disciplinary removal without a show-cause notice or inquiry.",
+                "Candidate 7 interprets judicial independence and provincial autonomy regarding pay, whereas the new case concerns natural justice and efficiency rules in disciplinary matters."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but entirely different subject matter within service law.",
+            "explanation": "Although both cases fall under service law, C7 addresses judicial pay allowances and provincial financial autonomy, which has no legal overlap with the disciplinary dismissal of a teacher without an inquiry.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.1467,
+                "text_score": 0.72,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether the dismissal of a government school teacher for absence from duty without issuing a show-cause notice, holding an inquiry, or providing a hearing violates the efficiency and discipline rules and fundamental principles of natural justice.",
+            "precedent_issue": "Whether an employee continuously engaged since 1996 in work of a permanent nature is entitled to be declared a permanent workman under Standing Order 1(a) of the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A daily-wage worker sought regular status and declaration as a permanent workman under the Standing Orders Ordinance, 1968.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases relate to employment rights and employee status."
+            ],
+            "distinctions": [
+                "Candidate 6 concerns daily wagers seeking permanent workman status under labor legislation (Standing Orders Ordinance, 1968), whereas the new case concerns a government school teacher dismissed for alleged absence under efficiency and discipline rules.",
+                "Candidate 6 addresses limitation and continuous cause of action for non-conferment of permanent status, whereas the new case addresses the right to a hearing and an inquiry before dismissal."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals with industrial labor law and permanent workman status rather than government disciplinary proceedings.",
+            "explanation": "This case is topically related as it concerns employment disputes, but it addresses labor rights under the Standing Orders Ordinance rather than government disciplinary dismissals, making it an incorrect precedent.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.1309,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether the dismissal of a government school teacher for absence from duty without issuing a show-cause notice, holding an inquiry, or providing a hearing violates the efficiency and discipline rules and fundamental principles of natural justice.",
+            "precedent_issue": "Whether contract employees who were appointed through a competitive process and whose positions were converted to sanctioned regular posts for running computerized land records are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Contract employees sought regularization of their services under a specific provincial regularization statute.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve public sector employment."
+            ],
+            "distinctions": [
+                "Candidate 1 deals with the statutory regularization of contract and ad-hoc employees under a specific provincial act, whereas the new case deals with the termination of a regular government teacher for alleged absence without holding an inquiry.",
+                "Candidate 1 does not address disciplinary proceedings, show-cause notices, or natural justice."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but entirely focused on statutory regularization of contract employees.",
+            "explanation": "C1 is restricted to the regularization of contract employees under a specific provincial statute and shares no legal overlap with the disciplinary dismissal issue in the new case.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.13,
+                "text_score": 0.185,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether the dismissal of a government school teacher for absence from duty without issuing a show-cause notice, holding an inquiry, or providing a hearing violates the efficiency and discipline rules and fundamental principles of natural justice.",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The matter relates to a land consolidation order passed in 1966 and decades of subsequent litigation challenging concurrent findings.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve petitions for leave to appeal before the Supreme Court."
+            ],
+            "distinctions": [
+                "Candidate 9 is a brief order concerning land revenue consolidation and concurrent findings of fact, whereas the new case involves service law and the legality of a dismissal without an inquiry."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order regarding land consolidation; irrelevant to service law disciplinary matters.",
+            "explanation": "C9 deals with land consolidation and property litigation, which has no subject-matter or legal connection to a teacher's service dismissal dispute.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.0769,
+                "text_score": 0.963,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether the dismissal of a government school teacher for absence from duty without issuing a show-cause notice, holding an inquiry, or providing a hearing violates the efficiency and discipline rules and fundamental principles of natural justice.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein without lawful modification of the award.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land was acquired under an award pursuant to the Capital Development Authority Ordinance, 1960, and compensation remained unpaid.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve constitutional petitions or appeals raising due process or fairness concerns."
+            ],
+            "distinctions": [
+                "Candidate 2 pertains to land acquisition, compensation valuation dates, and statutory awards under the Capital Development Authority Ordinance, 1960, whereas the new case pertains to the service law dismissal of a government teacher without a show-cause notice or inquiry."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but strictly confined to land acquisition, development, and fiscal compensation law.",
+            "explanation": "C2 is a land acquisition case concerning compensation valuation and statutory awards, bearing no legal or factual relation to service law disciplinary dismissals.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0714,
+                "text_score": 0.736,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether the dismissal of a government school teacher for absence from duty without issuing a show-cause notice, holding an inquiry, or providing a hearing violates the efficiency and discipline rules and fundamental principles of natural justice.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Dispute concerning parliamentary election nominations and reserved seats under the Elections Act, 2017.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both discuss the appropriate forum or procedural limitations for resolving grievances."
+            ],
+            "distinctions": [
+                "Candidate 11 addresses election law, parliamentary reserved seats, and the exclusivity of election tribunals under Article 225, whereas the new case concerns service law, disciplinary inquiries, and the dismissal of a government employee.",
+                "Candidate 11 does not interpret efficiency and discipline rules or natural justice in employment contexts."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but strictly limited to election law and electoral disputes.",
+            "explanation": "C11 governs electoral disputes and election tribunals, which is entirely distinct from the service law and disciplinary inquiry issues presented in the new case.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.716,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether the dismissal of a government school teacher for absence from duty without issuing a show-cause notice, holding an inquiry, or providing a hearing violates the efficiency and discipline rules and fundamental principles of natural justice.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of the petitioners' writ petition where the 70-Kanal property decree can be executed and the remaining property has been dealt with in accordance with law.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Litigants sought execution of a civil court decree regarding a 70-Kanal property dispute.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve petitions seeking leave to appeal from an order dismissing a writ petition."
+            ],
+            "distinctions": [
+                "Candidate 4 is a brief order concerning the execution of a property decree and land disputes, whereas the new case concerns the termination of a government employee without an inquiry or notice.",
+                "Candidate 4 contains no holdings or principles regarding service law or natural justice."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order concerning property execution; completely unrelated to service law.",
+            "explanation": "C4 deals with property decree execution and land disputes, lacking any legal or factual connection to the dismissal of a government teacher.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.0588,
+                "text_score": 0.539,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the efficiency and discipline rules applicable to the teacher explicitly mandate an inquiry in all cases of alleged absence, or if there is any statutory exception for admitted absence.",
+        "Whether any departmental inquiry or opportunity of explanation was extended prior to the issuance of the same-day dismissal order."
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C12, C7, C6, C1, C9, C2, C11, C4: topically related only (not a precedent).",
+    "_seconds": 12.3
+}

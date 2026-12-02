@@ -1,0 +1,595 @@
+{
+    "new_case_brief": {
+        "parties": "Petitioner v. Member Board of Revenue",
+        "subject_area": "land revenue property",
+        "procedural_posture": "Civil Petition for Leave to Appeal under Article 185(3) now 175-F(1)(C) of the Constitution of the Islamic Republic of Pakistan, 1973, seeking leave against the impugned order dated 22.09.2021 passed by the Lahore High Court which dismissed the writ petition against the Member Board of Revenue.",
+        "outcome": "The petition is found meritless, dismissed, and leave is refused.",
+        "precedential_weight": "brief_order",
+        "weight_reason": "It is a short leave-refusal order with minimal reasoning based on concurrent findings and delayed litigation.",
+        "summary_one_paragraph": "The petitioners sought leave to appeal against an order of the Lahore High Court dismissing their writ petition against the Member Board of Revenue regarding a consolidation order passed decades prior. The Supreme Court dismissed the petition as meritless and refused leave, noting that the matter involved concurrent findings and protracted litigation stretching back to 1966.",
+        "key_facts": [
+            {
+                "fact": "The consolidation order underlying the dispute was passed on 29.09.1966.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The petitioners challenged the concurrent findings recorded by the courts below through a writ petition dismissed by the Lahore High Court on 22.09.2021.",
+                "paras": [
+                    1,
+                    2
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+                "issue_type": "land_revenue_property",
+                "provisions": [
+                    "Constitution 1973 Art. 185(3)",
+                    "Constitution 1973 Art. 175-F(1)(C)"
+                ],
+                "material_facts": [
+                    "The matter relates to a consolidation order passed on 29.09.1966.",
+                    "The petitioners have been in litigation with their adversary and the Consolidation Department ever since.",
+                    "The petition is directed against concurrent findings recorded by the courts below."
+                ],
+                "arguments": [
+                    "No reasons given in the judgment"
+                ],
+                "holding": "Leave to appeal is refused and the petition is dismissed.",
+                "reasoning": "The matter relates to an old consolidation order from 1966, the petitioners have been locked in litigation for decades, and the petition challenges concurrent findings. Such protracted litigation over concurrent findings has been deprecated by the Court.",
+                "applies_when": [
+                    "When a petition challenges concurrent findings in a protracted land consolidation litigation."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    2,
+                    3
+                ]
+            }
+        ],
+        "principles": [
+            {
+                "principle": "Extended and protracted litigation challenging concurrent findings on old land consolidation matters is deprecated and meritless.",
+                "paras": [
+                    2,
+                    3
+                ]
+            }
+        ],
+        "authorities": [
+            {
+                "name_or_citation": "CPLA No.5323 of 2024",
+                "treatment": "relied_on",
+                "paras": [
+                    2
+                ]
+            }
+        ]
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.205,
+            "text_score": 0.168,
+            "provision_score": 1,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art185(3)",
+                "constitution1973art175-f(1)(c)"
+            ]
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0.1666,
+            "text_score": 0.215,
+            "provision_score": 0.396,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art185(3)"
+            ]
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.1355,
+            "text_score": 0.029,
+            "provision_score": 1,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art185(3)",
+                "constitution1973art175-f(1)(c)"
+            ]
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.1067,
+            "text_score": 0.076,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.0973,
+            "text_score": 0.063,
+            "provision_score": 0.396,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": [
+                "constitution1973art185(3)"
+            ]
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.087,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.0714,
+            "text_score": 0.076,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.068,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 5,
+            "label": "directly_applicable",
+            "new_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "same_legal_question": "identical",
+            "provision_match": "Same constitutional provisions (Constitution 1973 Art. 185(3) and Art. 175F(1)(C)) and same subject area of revenue consolidation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The consolidation scheme was approved in 1975.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "Concurrent findings of fact were rendered by the revenue authorities and upheld by the High Court.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Writ petitions against concurrent findings of fact in consolidation matters are not maintainable.",
+                    "paras": [
+                        3
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve challenges to concurrent findings of fact in old land revenue consolidation proceedings.",
+                "Both cases involve petitions for leave to appeal under Article 185(3) \/ 175F(1)(C)."
+            ],
+            "distinctions": [
+                "The consolidation scheme in the precedent dates to 1975, whereas the consolidation order in the new case dates to 1966."
+            ],
+            "supporting_quote": "It is trite law that writ petitions in such-like cases against consolidation was not maintainable, that too against the concurrent finding of fact as recently held in order dated 26.10.2026 passed in CPLA No.5323 of 2024 titled “Khaliq us Zaman and another Vs. Deputy District Officer (Consolidation) Tehsil Jhelum at Attock and others”.",
+            "weight_note": "Brief leave-refusal order (low weight), but directly on point.",
+            "explanation": "This case is directly applicable because it affirms that writ petitions against concurrent findings of fact in long-standing land consolidation matters are not maintainable, which directly addresses the issue in the new case.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": true,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0.1666,
+                "text_score": 0.215,
+                "provision_score": 0.396,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art185(3)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 5,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 5,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 5,
+                "quote_is": "legal_rule_or_holding",
+                "rule_would_decide_new_question": "yes",
+                "shared_only_a_theme": false,
+                "verdict": "keep",
+                "reason": "This earlier decision directly rules that legal challenges against concurrent findings in land consolidation matters are not allowed."
+            }
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of the petitioners' writ petition where the 70-Kanal property decree can be executed and the remaining property has been dealt with in accordance with law.",
+            "same_legal_question": "different",
+            "provision_match": "Same constitutional provisions (Articles 185(3) and 175-F(1)(c)), but different property dispute context",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The 70-Kanal property shown in Mark-C was already declared as belonging to the petitioners by the Supreme Court upholding the civil court findings.",
+                    "in_new_case": "absent"
+                },
+                {
+                    "precedent_fact": "The petitioners accepted that barring 70-Kanal out of 200-Kanal, the rest of the property was dealt with in accordance with law.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "A decreed property already upheld in favour of a party should be pursued through execution before the executing court rather than supplementary writ litigation when no other issues remain and the rest of the property has been dealt with in accordance with law.",
+                    "paras": [
+                        2
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve petitions for leave to appeal arising from property disputes handled under the Constitution."
+            ],
+            "distinctions": [
+                "The precedent dealt with executing an existing Supreme Court decree for a 70-kanal portion where the rest of the land was undisputed, whereas the new case involves challenging concurrent findings in decades-old land consolidation litigation."
+            ],
+            "supporting_quote": "As regards 70-Kanal property, the findings given by the civil court were upheld by the Supreme Court in favour of the petitioners. It means that 70-Kanal shown in “Mark-C” was already declared as of the petitioners, therefore, the said decree may be executed from the executing court for the recovery of said land.",
+            "weight_note": "Brief leave-refusal order with low precedential weight.",
+            "explanation": "This case is distinguishable because its holding relies on the availability of executing a pre-existing Supreme Court decree for a specific portion of land, which is not the factual situation in the new land consolidation case.",
+            "paras": [
+                2
+            ],
+            "original_label": "distinguishable",
+            "adjusted_reason": "Changed automatically: the AI itself found that the legal question is different.",
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.205,
+                "text_score": 0.168,
+                "provision_score": 1,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art185(3)",
+                    "constitution1973art175-f(1)(c)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 4,
+                    "para_no": 2,
+                    "page": 1
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "same_legal_question": "analogous",
+            "provision_match": "Same constitutional provisions (Article 185(3) \/ 175-F(1)(c)), but different specific administrative context (revenue mutation versus land consolidation).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The petitioners had approached courts multiple times without result.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "The dispute involved revenue authorities interfering with property matters after long-running litigation.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "The civil court possesses the ultimate jurisdiction to determine matters of property entitlement.",
+                    "paras": [
+                        4
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases deal with attempts by parties to prolong property litigation through revenue forums after multiple rounds of disputes.",
+                "Both involve petitions for leave to appeal against High Court orders regarding revenue authority decisions."
+            ],
+            "distinctions": [
+                "The precedent concerns the cancellation of a mutation and the rejection of plaints under Order VII Rule 11 CPC, whereas the new case involves challenging concurrent findings in land consolidation."
+            ],
+            "supporting_quote": "We also noticed the trick playing conduct of the petitioners, when they had approached the courts for five time without any result, which may have wasted the precious time of the court.",
+            "weight_note": "Reasoned judgment of the Supreme Court.",
+            "explanation": "This precedent is applicable by analogy because its reasoning strongly discourages repeated, protracted litigation over property entitlements and supports dismissing meritless petitions that waste the court's time.",
+            "paras": [
+                4,
+                5,
+                6
+            ],
+            "quote_verified": true,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.1355,
+                "text_score": 0.029,
+                "provision_score": 1,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art185(3)",
+                    "constitution1973art175-f(1)(c)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 3,
+                    "para_no": 4,
+                    "page": 2
+                },
+                {
+                    "case_id": 3,
+                    "para_no": 5,
+                    "page": 3
+                },
+                {
+                    "case_id": 3,
+                    "para_no": 6,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 3,
+                "quote_is": "remark_on_conduct",
+                "rule_would_decide_new_question": "no",
+                "shared_only_a_theme": true,
+                "verdict": "topically_related_only",
+                "reason": "The quote only criticizes the parties for wasting the court's time and does not provide a legal rule to decide the land dispute."
+            },
+            "original_label": "applicable_by_analogy",
+            "adjusted_reason": "Changed by a second, independent check: The quote only criticizes the parties for wasting the court's time and does not provide a legal rule to decide the land dispute."
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein without lawful modification of the award.",
+            "same_legal_question": "different",
+            "provision_match": "Different statutory framework (Capital Development Authority Ordinance, 1960)",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land was acquired under an award dated 02.12.2008 by the CDA.",
+                    "in_new_case": "absent"
+                },
+                {
+                    "precedent_fact": "Compensation remained unpaid leading to High Court reassessment based on delay.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve property and land matters."
+            ],
+            "distinctions": [
+                "The precedent deals with land acquisition compensation, valuation dates, and CDA Ordinance rules, whereas the new case involves concurrent findings in land revenue consolidation proceedings dating from 1966."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but on a completely different area of property law (land acquisition).",
+            "explanation": "This is topically related only because it concerns land acquisition compensation under the CDA Ordinance and does not address the legal rules governing land consolidation or challenges to concurrent findings.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.1067,
+                "text_score": 0.076,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "Different subject area and statute (Service law and Sindh Act 2013)",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Respondents were contract employees seeking regularization under the 2013 Act.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve orders originating from the Board of Revenue."
+            ],
+            "distinctions": [
+                "The precedent deals with service law and the regularization of contract employees under a provincial statute, whereas the new case involves land revenue consolidation and property rights."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but belongs to service law.",
+            "explanation": "This is topically related only because it deals with service law and employee regularization, which has no legal overlap with land revenue consolidation disputes.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.0973,
+                "text_score": 0.063,
+                "provision_score": 0.396,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": [
+                    "constitution1973art185(3)"
+                ]
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "same_legal_question": "different",
+            "provision_match": "Different legal framework (Service law, FIA Act 1974, and Article 25)",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "FIA employees sought upgradation of posts based on administrative policy guidelines.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions for leave to appeal before the Supreme Court."
+            ],
+            "distinctions": [
+                "The precedent addresses service law, executive policy on post upgradation, and Article 25 equality claims, whereas the new case concerns land consolidation and concurrent findings of revenue authorities."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in service law.",
+            "explanation": "This is topically related only because it pertains to service law and post upgradation policies, which are entirely unrelated to land revenue consolidation.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.087,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking permanent status under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "Different subject area and statutory provisions (Labour law and Standing Orders Ordinance 1968)",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A daily wager sought permanent workman status under the Standing Orders Ordinance 1968.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve long time periods (over 14 years) before courts."
+            ],
+            "distinctions": [
+                "The precedent governs labour law and the rights of daily wagers under the Standing Orders Ordinance, whereas the new case involves property rights and land consolidation."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in labour law.",
+            "explanation": "This is topically related only because it addresses labour and industrial relations law, which shares no legal rules or provisions with land revenue consolidation.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.0714,
+                "text_score": 0.076,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat can be resolved in writ jurisdiction or must be pursued through an election petition under Article 225.",
+            "same_legal_question": "different",
+            "provision_match": "Different subject area (Election law, Elections Act 2017, and Article 225)",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The dispute involved a political party's candidate nomination for a women's reserved seat in the National Assembly.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases discuss the proper forum for resolving disputes and the limits of writ jurisdiction."
+            ],
+            "distinctions": [
+                "The precedent deals strictly with electoral law, nomination papers, and election tribunals under Article 225, whereas the new case involves land revenue consolidation and property rights."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in election law.",
+            "explanation": "This is topically related only because it concerns election disputes and constitutional writ jurisdiction principles, which do not translate to land consolidation matters.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.068,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the concurrent findings of the lower courts and administrative authorities contained any patent illegality or material irregularity."
+    ],
+    "overall": "Final labels after quote verification - C5: directly applicable; C4, C3, C2, C1, C12, C6, C11: topically related only (not a precedent).",
+    "_seconds": 12.3
+}

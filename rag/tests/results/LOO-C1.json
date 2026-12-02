@@ -1,0 +1,619 @@
+{
+    "new_case_brief": {
+        "parties": "Board of Revenue Sindh v. Naib Qasid and Driver (F.C.P.L.A. No. 977-K of 2025)",
+        "subject_area": "service law",
+        "procedural_posture": "Petition under Article 185(3) now 175F(1(C) of the Constitution of Islamic Republic of Pakistan, 1973 seeking leave to appeal against the order of the High Court of Sindh at Karachi which disposed of writ petitions by directing the petitioner to consider and proceed further for regularization of the respondents.",
+        "outcome": "Petitions dismissed and leave refused.",
+        "precedential_weight": "reasoned_judgment",
+        "weight_reason": "The court gave legal reasoning regarding the application of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013 and found the petitions meritless.",
+        "summary_one_paragraph": "The Supreme Court dismissed the petitions for leave to appeal filed against the High Court's order directing the regularization of contract employees (Naib Qasid and Driver) in the Board of Revenue Sindh, holding that the employees were appointed through a competitive process, their status was changed to sanctioned regular posts to run computerized land records, and under section 3 of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013, those in employment at the time of its promulgation are deemed validly appointed on a regular basis without any prescribed minimum contractual service period.",
+        "key_facts": [
+            {
+                "fact": "The respondents were appointed on contract basis as Naib Qasid and Driver through a competitive process in April 2009 and joined after completing medical formalities.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "Their contracts were extended periodically (including for 89 days from 01.07.2012 and annually from 2012 to 2017), and they worked in the department until the High Court's decision.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The status of the respondents was changed from Project Employee to a sanctioned regular post to run the computerized land record facility across Sindh Province, endorsed in a summary sent by the Senior Member Board of Revenue on 09.12.2021.",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether contract employees who were appointed through a competitive process and whose positions were converted to sanctioned regular posts for running computerized land records are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+                "issue_type": "service_law_entitlement",
+                "provisions": [
+                    "Constitution of Islamic Republic of Pakistan 1973 Art. 185(3)",
+                    "Constitution of Islamic Republic of Pakistan 1973 Art. 175F(1)(C)",
+                    "Sindh (Regularization of Adhoc and Contract Employees) Act 2013 s. 3"
+                ],
+                "material_facts": [
+                    "Respondents were appointed on contract basis through a competitive process in April 2009.",
+                    "Their status was changed from Project Employee to a sanctioned regular post to run computerized land records.",
+                    "They were in employment at the time of the promulgation of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013."
+                ],
+                "arguments": [
+                    "Petitioners argued against the judgment of the High Court but failed to point out any illegality or exceptional ground to interfere with the impugned judgment."
+                ],
+                "holding": "Yes, the respondents' service is to be considered for regularization as they were appointed through a competitive process and fall within the protection of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+                "reasoning": "Under section 3 of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013, no requisite period of service of a contractual employee is prescribed, and those who were in employment at the time of the promulgation of the Act on 25.03.2013 are deemed to have been validly appointed on a regular basis. Furthermore, the status of the respondents had been changed from project employee to a sanctioned regular post.",
+                "applies_when": [
+                    "Contract employees are appointed through a competitive process and are in employment at the time of the promulgation of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013 on 25.03.2013."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ]
+            }
+        ],
+        "principles": [
+            {
+                "principle": "Under section 3 of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013, there is no requisite period of service prescribed for contractual employees, and those in employment at the time of the Act's promulgation on 25.03.2013 are deemed to have been validly appointed on a regular basis.",
+                "paras": [
+                    4
+                ]
+            }
+        ],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.1514,
+            "text_score": 0.074,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.1467,
+            "text_score": 0.069,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.1309,
+            "text_score": 0.172,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0.101,
+            "text_score": 0.016,
+            "provision_score": 0.501,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": [
+                "constitution1973art185(3)",
+                "constitution1973art175f(1)(c)"
+            ]
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.0958,
+            "text_score": 0.044,
+            "provision_score": 0.199,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": [
+                "constitution1973art185(3)"
+            ]
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.0911,
+            "text_score": 0.013,
+            "provision_score": 0.199,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": [
+                "constitution1973art185(3)"
+            ]
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.0857,
+            "text_score": 0.012,
+            "provision_score": 0.199,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": [
+                "constitution1973art185(3)"
+            ]
+        },
+        {
+            "case_id": 8,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval_score": 0.0833,
+            "text_score": 0.091,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether contract employees appointed through a competitive process whose positions were converted to regular posts are entitled to regularization under the Sindh Act of 2013.",
+            "precedent_issue": "Whether judicial officers and staff of the subordinate judiciary in Sindh are civil servants whose pay and allowances are governed by the Sindh Civil Servants Act 1973.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Judicial officers and staff seeking judicial allowances and service benefits.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases arise in the province of Sindh and relate to service law matters concerning public sector employees."
+            ],
+            "distinctions": [
+                "The new case deals with regularization of contract employees under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+                "C7 deals with judicial allowances, constitutional separation of powers, and the status of judicial staff under the Sindh Civil Servants Act 1973."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals with a completely different statutory framework and legal issue regarding judicial allowances and civil servant status.",
+            "explanation": "This case is only topically related because it discusses service law and provincial laws in Sindh, but it addresses the completely different legal question of judicial allowances and the status of judicial staff rather than the regularization of contract employees under the 2013 Act.",
+            "paras": [
+                39,
+                44,
+                61,
+                62
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.1514,
+                "text_score": 0.074,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 39,
+                    "page": 20
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 44,
+                    "page": 22
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 61,
+                    "page": 30
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 62,
+                    "page": 31
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether contract employees appointed through a competitive process whose positions were converted to regular posts are entitled to regularization under the Sindh Act of 2013.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution when other police and security organizations have been granted such upgradations.",
+            "same_legal_question": "analogous",
+            "provision_match": "related provision concerning executive policy and service matters",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Government employees seeking a change in service status based on policy guidelines.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Upgradation of government posts is strictly a policy matter falling within the exclusive domain of the executive authority, involving administrative judgment and resource evaluation, and courts do not interfere unless there is manifest illegality, infringement of fundamental rights, or unconstitutional discrimination.",
+                    "paras": [
+                        7
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve government employees seeking superior service status or financial benefits from the state.",
+                "Both involve the extent to which courts can interfere in matters of employment structure and administrative policy."
+            ],
+            "distinctions": [
+                "The new case specifically interprets the Sindh (Regularization of Adhoc and Contract Employees) Act 2013 for contractual staff.",
+                "C12 deals with upgradation policies and claims of inter-departmental parity under Article 25 for federal agency employees."
+            ],
+            "supporting_quote": "Upgradation, however, can be looked into by the High Court1 which does not attract the bar of Article 212 of the Constitution, 1973, but it being strictly a policy matter falling within the exclusive domain of the executive authority, the courts do not interfere in the policy decisions.",
+            "weight_note": "Reasoned judgment by the Supreme Court.",
+            "explanation": "This case is applicable by analogy because it discusses the limits of judicial interference in executive policy and administrative decisions regarding employee status and benefits. Its reasoning regarding executive domain over service structures provides helpful context, even though it concerns federal upgradation policies rather than the Sindh Regularization Act.",
+            "paras": [
+                7
+            ],
+            "quote_verified": true,
+            "quote_as_given_by_ai": "Upgradation, however, can be looked into by the High Court which does not attract the bar of Article 212 of the Constitution, 1973, but it being strictly a policy matter falling within the exclusive domain of the executive authority, the courts do not interfere in the policy decisions.",
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.1467,
+                "text_score": 0.069,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 12,
+                    "para_no": 7,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 12,
+                "quote_is": "legal_rule_or_holding",
+                "rule_would_decide_new_question": "no",
+                "shared_only_a_theme": true,
+                "verdict": "topically_related_only",
+                "reason": "This quote only talks about general government policy and courts staying out of it, which does not help decide if these specific contract workers have a right to be made permanent under the Sindh Regularization Act."
+            },
+            "weaker_link": false,
+            "original_label": "applicable_by_analogy",
+            "adjusted_reason": "Changed by a second, independent check: This quote only talks about general government policy and courts staying out of it, which does not help decide if these specific contract workers have a right to be made permanent under the Sindh Regularization Act."
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether contract employees appointed through a competitive process whose positions were converted to regular posts are entitled to regularization under the Sindh Act of 2013.",
+            "precedent_issue": "Whether an employee continuously engaged since 1996 in work of a permanent nature is entitled to be declared a permanent workman under Standing Order 1(a) of the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "analogous",
+            "provision_match": "related provision on statutory employment rights and regularization",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "An employee working continuously against a job of a permanent nature seeking secure legal status.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "There is a clear distinction in service law between the regularization of an employee and the conferment of a permanent status, and the NIRC has no power to regularize an employee of the petitioner.",
+                    "paras": [
+                        4
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve employees seeking formal recognition of their continuous service into a secure, regular, or permanent employment status.",
+                "Both address statutory protections granted to workers who have served over extended periods."
+            ],
+            "distinctions": [
+                "The new case is governed by the specialized Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+                "C6 is governed by the West Pakistan Industrial and Commercial Employment (Standing Orders) Ordinance, 1968 and industrial labor laws."
+            ],
+            "supporting_quote": "There is a distinct legal difference between regularizing an employee and conferring a permanent status upon them under service law, and the NIRC lacks the power to regularize an employee of the petitioner.",
+            "weight_note": "Reasoned judgment by the Supreme Court.",
+            "explanation": "This case is applicable by analogy because it explores the legal concepts surrounding the acquisition of regular or permanent service status by long-serving employees. Although it arises under labor standing orders rather than provincial civil contract acts, its discussion on statutory employment rights is instructive.",
+            "paras": [
+                4
+            ],
+            "quote_verified": false,
+            "original_label": "applicable_by_analogy",
+            "adjusted_reason": "Changed automatically: the AI could not quote words from the cited paragraphs that support this match.",
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.1309,
+                "text_score": 0.172,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 6,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether contract employees appointed through a competitive process whose positions were converted to regular posts are entitled to regularization under the Sindh Act of 2013.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land owners disputing revenue consolidation schemes.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions originating from orders or matters handled by revenue or administrative authorities."
+            ],
+            "distinctions": [
+                "The new case concerns service law and the regularization of contract employees under a specific provincial statute.",
+                "C5 concerns land revenue consolidation and the maintainability of writ petitions against concurrent findings of fact in property disputes."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order regarding land consolidation.",
+            "explanation": "This case is only topically related because it deals with land revenue and consolidation disputes rather than employment or service law rights.",
+            "paras": [
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0.101,
+                "text_score": 0.016,
+                "provision_score": 0.501,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": [
+                    "constitution1973art185(3)",
+                    "constitution1973art175f(1)(c)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 5,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether contract employees appointed through a competitive process whose positions were converted to regular posts are entitled to regularization under the Sindh Act of 2013.",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Decades-old land consolidation litigation.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve administrative or departmental board decisions being challenged in superior forums."
+            ],
+            "distinctions": [
+                "The new case involves the statutory regularization of contractual government employees.",
+                "C9 involves land consolidation and property rights dating back to 1966."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order concerning land consolidation.",
+            "explanation": "This case is only topically related because it pertains to historical land consolidation disputes rather than service law or employee regularization.",
+            "paras": [
+                2
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.0958,
+                "text_score": 0.044,
+                "provision_score": 0.199,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": [
+                    "constitution1973art185(3)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 9,
+                    "para_no": 2,
+                    "page": 1
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether contract employees appointed through a competitive process whose positions were converted to regular posts are entitled to regularization under the Sindh Act of 2013.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Property mutation disputes and rejection of civil plaints under Order VII Rule 11 CPC.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve decisions or actions originating from the Board of Revenue or revenue authorities."
+            ],
+            "distinctions": [
+                "The new case deals with the statutory rights of contract employees to be regularized under a provincial employment act.",
+                "C3 deals with property mutation cancellations and the jurisdiction of civil courts over land titles."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment dealing exclusively with land mutation and civil procedure.",
+            "explanation": "This case is only topically related because it involves the Board of Revenue in the context of land mutations and civil suits rather than employment service law.",
+            "paras": [
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.0911,
+                "text_score": 0.013,
+                "provision_score": 0.199,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": [
+                    "constitution1973art185(3)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 3,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether contract employees appointed through a competitive process whose positions were converted to regular posts are entitled to regularization under the Sindh Act of 2013.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of the petitioners' writ petition where a property decree can be executed.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Execution of a civil court decree regarding a 70-Kanal property.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions seeking leave to appeal against High Court orders."
+            ],
+            "distinctions": [
+                "The new case concerns the employment regularization of contract workers.",
+                "C4 concerns the execution of property decrees and land compensation awards."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order concerning property execution.",
+            "explanation": "This case is only topically related because it addresses property execution and land awards rather than service law or employee regularization.",
+            "paras": [
+                2
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.0857,
+                "text_score": 0.012,
+                "provision_score": 0.199,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": [
+                    "constitution1973art185(3)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 4,
+                    "para_no": 2,
+                    "page": 1
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 8,
+            "label": "topically_related_only",
+            "new_issue": "Whether contract employees appointed through a competitive process whose positions were converted to regular posts are entitled to regularization under the Sindh Act of 2013.",
+            "precedent_issue": "Whether provincial infrastructure development cesses imposed on goods entering or leaving a province fall within provincial legislative competence or encroach upon Parliament's exclusive authority over imports and exports.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Taxpayers challenging provincial infrastructure cesses on imports and exports.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve the interpretation of provincial enactments passed by provincial legislatures."
+            ],
+            "distinctions": [
+                "The new case deals with employee regularization under provincial service legislation.",
+                "C8 deals with constitutional division of legislative powers and taxation regarding infrastructure development cesses on international trade."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment by the Chief Justice on constitutional tax matters.",
+            "explanation": "This case is only topically related because it concerns constitutional questions of legislative competence over taxation and trade, which has no legal overlap with the service law question of employee regularization.",
+            "paras": [
+                5,
+                9
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval": {
+                "case_id": 8,
+                "title": "C.A. No. 80 of 2020 etc.",
+                "retrieval_score": 0.0833,
+                "text_score": 0.091,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 8,
+                    "para_no": 5,
+                    "page": 49
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 9,
+                    "page": 50
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the respondents' initial contracts were against sanctioned posts or project posts at the exact time of appointment.",
+        "Whether any formal rules or departmental notifications explicitly excluded Naib Qasids and Drivers from the purview of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013."
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C7, C12, C6, C5, C9, C3, C4, C8: topically related only (not a precedent).",
+    "_seconds": 11.7
+}

@@ -1,0 +1,491 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "service law",
+        "procedural_posture": "A writ petition was filed in the Balochistan High Court by civil judges and district court staff claiming entitlement to a special judicial allowance.",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "No reasons given in the judgment",
+        "summary_one_paragraph": "Civil judges and district court staff in Balochistan filed a writ petition in the Balochistan High Court claiming discrimination under Article 25 of the Constitution because they do not receive the special judicial allowance paid to judicial officers in Punjab and Islamabad, relying on a recommendation of the National Judicial Policy Making Committee. The Province contends that under the 18th Amendment, pay and allowances are a provincial matter and the Committee's recommendations are not binding.",
+        "key_facts": [
+            {
+                "fact": "Civil judges and district court staff in Balochistan do not receive a special judicial allowance that is received by judicial officers in Punjab and Islamabad.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "Petitioners filed a writ petition in the Balochistan High Court claiming discrimination under Article 25 and seeking the payment of the allowance based on a recommendation of the National Judicial Policy Making Committee.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The Province argued that pay and allowances are its own decision following the 18th Amendment and that the Committee's recommendations are not binding.",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the denial of a special judicial allowance to civil judges and district court staff in Balochistan, while it is paid in Punjab and Islamabad, constitutes unconstitutional discrimination under Constitution 1973 Art. 25.",
+                "issue_type": "service_law_entitlement",
+                "provisions": [
+                    "Constitution 1973 Art. 25"
+                ],
+                "material_facts": [
+                    "Judicial officers in Punjab and Islamabad receive a special judicial allowance.",
+                    "Civil judges and district court staff in Balochistan do not receive the special judicial allowance."
+                ],
+                "arguments": [
+                    "Petitioners argue that the disparity is discrimination under Article 25.",
+                    "The Province argues that pay and allowances are its own decision after the 18th Amendment and recommendations of the National Judicial Policy Making Committee are not binding."
+                ],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [
+                    "Undecided"
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2,
+                    3
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.2164,
+            "text_score": 1,
+            "provision_score": 1,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art25"
+            ]
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.205,
+            "text_score": 0.491,
+            "provision_score": 1,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art25"
+            ]
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.08,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.154,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.0714,
+            "text_score": 0.093,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.056,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.053,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.0588,
+            "text_score": 0.053,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 7,
+            "label": "directly_applicable",
+            "new_issue": "Whether the denial of a special judicial allowance to civil judges and district court staff in Balochistan, while it is paid in Punjab and Islamabad, constitutes unconstitutional discrimination under Constitution 1973 Art. 25.",
+            "precedent_issue": "Whether disparities in pay and allowances of judicial officers and staff between different provinces constitute unconstitutional discrimination under Article 25 of the Constitution.",
+            "same_legal_question": "identical",
+            "provision_match": "Same provision: Constitution 1973 Art. 25",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The Government of Punjab independently notified a special judicial allowance for its judicial officers leading employees in another province to claim parity under Article 25.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "Subordinate judiciary staff remain civil servants under provincial civil servants acts for pay and allowances until distinct statutory regimes are enacted.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "A decision by one province to grant higher pay or allowances to its judicial officers or staff does not bind other provinces or create unconstitutional inter-provincial discrimination under Article 25, as each province exercises independent fiscal powers under the constitutional framework of provincial autonomy.",
+                    "paras": [
+                        33,
+                        34,
+                        35
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve judicial officers and staff seeking a special judicial allowance by comparing themselves to Punjab and Islamabad.",
+                "Both cases raise the exact same constitutional question under Article 25 regarding inter-provincial pay disparity."
+            ],
+            "distinctions": [
+                "The precedent involved the Province of Sindh, whereas the new case involves the Province of Balochistan."
+            ],
+            "supporting_quote": "A decision by one Province regarding any matter cannot be cited as ground for discrimination if another Province does not take the same decision. To hold otherwise would be an intrusion into the provincial economy\/autonomy to the Provinces.",
+            "weight_note": "Reasoned judgment by the Supreme Court containing direct ratio decidendi on inter-provincial judicial allowance disparities.",
+            "explanation": "This judgment directly decides the exact same legal question regarding inter-provincial discrimination under Article 25 for judicial allowances. Its reasoning on provincial autonomy and fiscal independence applies directly to the Balochistan case.",
+            "paras": [
+                33,
+                34,
+                35
+            ],
+            "quote_verified": true,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.2164,
+                "text_score": 1,
+                "provision_score": 1,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art25"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 33,
+                    "page": 17
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 34,
+                    "page": 17
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 35,
+                    "page": 18
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "applicable_by_analogy",
+            "new_issue": "Whether civil judges and district court staff in Balochistan can claim a special judicial allowance based on parity and non-discrimination under Article 25 with Punjab and Islamabad.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution when other police and security organizations have been granted such upgradations.",
+            "same_legal_question": "analogous",
+            "provision_match": "Related provision: Constitution 1973 Art. 25",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Employees sought service benefits by drawing parity with counterparts in other jurisdictions.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "An assumption of parity between distinct government organizations governed by separate statutory foundations, institutional objectives, and legal frameworks cannot be sustained to defend the principle of reasonable classification under Article 25 of the Constitution for service benefits or upgradation.",
+                    "paras": [
+                        8
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve public employees seeking financial or service benefits by claiming parity under Article 25 with employees in other jurisdictions or departments.",
+                "Both cases address the limits of claiming inter-organizational equality."
+            ],
+            "distinctions": [
+                "The precedent dealt with federal agency upgradations, whereas the new case deals with judicial allowances across different provincial and federal territories."
+            ],
+            "supporting_quote": "An assumption of parity between two organizations is misconceived and legally flawed.",
+            "weight_note": "Reasoned judgment of the Supreme Court, acting as strong persuasive analogy.",
+            "explanation": "Although the precedent deals with federal agency upgradations rather than judicial allowances, its reasoning on why cross-departmental or cross-jurisdictional parity cannot be forced under Article 25 carries over by analogy.",
+            "paras": [
+                8
+            ],
+            "quote_verified": true,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.205,
+                "text_score": 0.491,
+                "provision_score": 1,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art25"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 12,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether civil judges and district court staff in Balochistan are entitled to a special judicial allowance under Article 25.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process for computerized land records are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases fall under the broad subject area of service law."
+            ],
+            "distinctions": [
+                "The precedent deals with statutory regularization of contract employees under a specific Sindh statute, whereas the new case deals with constitutional entitlement to a special judicial allowance based on Article 25 discrimination."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but entirely different legal issue.",
+            "explanation": "This case is only topically related because it deals with service law, but the actual legal question involves regularization of contract employees under a provincial statute rather than salary parity or judicial allowances.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.08,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether civil judges and district court staff in Balochistan are entitled to a special judicial allowance under Article 25.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases touch upon constitutional principles like Article 4 and fair treatment."
+            ],
+            "distinctions": [
+                "The precedent relates to land acquisition and compensation valuation under the Capital Development Authority Ordinance, whereas the new case relates to service law and judicial allowances."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment in a completely different area of law.",
+            "explanation": "This case is topically related only because it deals with constitutional property and compensation rights under land acquisition, which has no legal overlap with judicial service allowances.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.154,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether civil judges and district court staff in Balochistan are entitled to a special judicial allowance under Article 25.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside an order of the Member Board of Revenue cancelling a land mutation and directing parties to the civil court.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both originate from petitions seeking leave to appeal before the Supreme Court."
+            ],
+            "distinctions": [
+                "The precedent deals with land revenue mutations and civil court jurisdiction, whereas the new case deals with service law and judicial allowances."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on land revenue matters.",
+            "explanation": "This case is topically related only because it involves property mutations and revenue authorities, which is entirely unrelated to service law entitlements or judicial allowances.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.0714,
+                "text_score": 0.093,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether civil judges and district court staff in Balochistan are entitled to a special judicial allowance under Article 25.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat and alleged substitution can be resolved in writ jurisdiction or requires an election petition under Article 225.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve constitutional writ petitions filed in a High Court subsequently reaching the Supreme Court."
+            ],
+            "distinctions": [
+                "The precedent deals strictly with election law, reserved seats, and the application of Article 225, whereas the new case deals with service law and salary discrimination under Article 25."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on election disputes.",
+            "explanation": "This case is topically related only because it discusses the limits of constitutional writ jurisdiction, but the legal issue is election law rather than service law or judicial allowances.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.056,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether civil judges and district court staff in Balochistan are entitled to a special judicial allowance under Article 25.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as plant or capital goods under fiscal notifications and customs laws.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve statutory interpretation and administrative instructions."
+            ],
+            "distinctions": [
+                "The precedent deals with tax, fiscal, and customs exemptions for industrial structures, whereas the new case deals with service law and judicial pay allowances."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment in tax and customs law.",
+            "explanation": "This case is topically related only because it involves statutory interpretation of government notifications, but it belongs entirely to tax and customs law rather than service law.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.053,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether civil judges and district court staff in Balochistan are entitled to a special judicial allowance under Article 25.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of a writ petition where a land decree can be executed.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve High Court writ petitions."
+            ],
+            "distinctions": [
+                "The precedent deals with land revenue property execution, whereas the new case deals with service law and judicial allowances."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order on property execution.",
+            "explanation": "This case is topically related only because it involves a writ petition, but the underlying subject matter is land revenue and decree execution rather than service law.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.0588,
+                "text_score": 0.053,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the Balochistan government has enacted a distinct statutory regime for the judicial service separate from the Balochistan Civil Servants Act 1974."
+    ],
+    "overall": "Final labels after quote verification - C7: directly applicable; C12: applicable by analogy; C1, C2, C3, C11, C10, C4: topically related only (not a precedent).",
+    "_seconds": 11.9
+}

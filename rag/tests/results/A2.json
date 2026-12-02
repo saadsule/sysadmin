@@ -1,0 +1,459 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "tax",
+        "procedural_posture": "Not stated",
+        "outcome": "Not stated",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The judgment provides no reasoning and consists only of a short statement.",
+        "summary_one_paragraph": "The case is a tax matter.",
+        "key_facts": [
+            {
+                "fact": "The case is a tax matter.",
+                "paras": [
+                    1
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the tax case has merit.",
+                "issue_type": "tax_fiscal",
+                "provisions": [],
+                "material_facts": [
+                    "The case is a tax matter."
+                ],
+                "arguments": [],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment.",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.1309,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.04,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case has merit.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as 'plant', 'capital goods' or 'capital equipment' under S.R.O. 575(I)\/2006, the Special Economic Zones Act, 2012, and related fiscal notifications.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Import of prefabricated structures for industrial units (steel rolling mill and ceramic manufacturing unit).",
+                    "in_new_case": "unknown"
+                },
+                {
+                    "precedent_fact": "Rejection of tax concession\/exemption applications by the Revenue authorities and FBR based on lack of mechanical linkage or classification outside machinery chapters.",
+                    "in_new_case": "unknown"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve tax or fiscal matters."
+            ],
+            "distinctions": [
+                "The new case contains no specified legal issue or facts beyond being a tax matter, whereas the precedent addresses specific customs exemptions and plant classifications."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals with an entirely different statutory and factual context regarding customs exemptions.",
+            "explanation": "Although both cases relate to tax, the new case lacks any specific legal issue or facts to establish a common legal question. Therefore, it is only topically related.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.1309,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case has merit.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein without lawful modification of the award.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land was acquired under an award dated 02.12.2008.",
+                    "in_new_case": "unknown"
+                },
+                {
+                    "precedent_fact": "Compensation remained unpaid or undeposited over a long period, leading the High Court to direct market reassessment based on delay.",
+                    "in_new_case": "unknown"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [],
+            "distinctions": [
+                "The new case is a tax matter, while the precedent concerns land acquisition and compensation under the Capital Development Authority Ordinance, 1960."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in a completely different area of law.",
+            "explanation": "This precedent deals with land acquisition and property compensation, which has no legal overlap with an unspecified tax dispute.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.04,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case has merit.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process whose positions were converted to sanctioned regular posts for running computerized land records are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Respondents were appointed on contract basis through a competitive process in April 2009.",
+                    "in_new_case": "unknown"
+                },
+                {
+                    "precedent_fact": "Their status was changed from Project Employee to a sanctioned regular post to run computerized land records.",
+                    "in_new_case": "unknown"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [],
+            "distinctions": [
+                "The new case is a tax matter, whereas the precedent is a service law case concerning the regularization of contract employees."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but unrelated subject area.",
+            "explanation": "Service law and tax law are entirely different legal domains with no shared legal questions.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case has merit.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Mutation No.422 was executed on 10.08.2002.",
+                    "in_new_case": "unknown"
+                },
+                {
+                    "precedent_fact": "Plaints of civil suits filed by petitioners were rejected under Order VII Rule 11 CPC and attained finality.",
+                    "in_new_case": "unknown"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [],
+            "distinctions": [
+                "The new case is a tax matter, while the precedent involves land revenue mutations and civil court jurisdiction over property titles."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in a different legal field.",
+            "explanation": "Property mutations and civil procedure are completely unrelated to a tax dispute.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case has merit.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of the petitioners' writ petition where the 70-Kanal property decree can be executed and the remaining property has been dealt with in accordance with law.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The description of the land was found correct after the award in terms of the meeting dated 10.12.2011.",
+                    "in_new_case": "unknown"
+                },
+                {
+                    "precedent_fact": "The 70-Kanal property shown in Mark-C was already declared as belonging to the petitioners by the Supreme Court upholding the civil court findings.",
+                    "in_new_case": "unknown"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [],
+            "distinctions": [
+                "The new case is a tax matter, whereas the precedent relates to property decree execution and land revenue awards."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order on land execution, unrelated to tax law.",
+            "explanation": "The precedent concerns land property execution and has no bearing on tax matters.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case has merit.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The consolidation scheme was approved in 1975.",
+                    "in_new_case": "unknown"
+                },
+                {
+                    "precedent_fact": "Concurrent findings of fact were rendered by the revenue authorities and upheld by the High Court.",
+                    "in_new_case": "unknown"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [],
+            "distinctions": [
+                "The new case is a tax matter, while the precedent deals with land consolidation proceedings."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order regarding revenue consolidation, inapplicable to tax disputes.",
+            "explanation": "Land consolidation and revenue mutation procedures are distinct from tax law.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case has merit.",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Respondent No. 3 was appointed as a daily wager on 01.01.1996 and worked continuously for more than 14 years against a job of a permanent nature without filing a grievance notice immediately due to fear of losing employment.",
+                    "in_new_case": "unknown"
+                },
+                {
+                    "precedent_fact": "A grievance petition was filed on 26.07.2010.",
+                    "in_new_case": "unknown"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [],
+            "distinctions": [
+                "The new case is a tax matter, whereas the precedent is a service law dispute under the Standing Orders Ordinance, 1968."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in the field of service and labour law.",
+            "explanation": "Labour and service law principles regarding permanent workmen do not apply to tax law disputes.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether the tax case has merit.",
+            "precedent_issue": "Whether the recommendations of the National Judicial Policy Making Committee (NJPMC) possess statutory binding force and can be enforced through the writ jurisdiction of the High Court.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The High Court relied on NJPMC recommendations and the National Judicial Policy 2009 to mandate parity in salaries and allowances for judicial officers across provinces.",
+                    "in_new_case": "unknown"
+                },
+                {
+                    "precedent_fact": "The Government of Punjab independently notified a special judicial allowance equal to three times substantive pay for its judicial officers, leading Sindh employees to claim parity to avoid inter-provincial discrimination.",
+                    "in_new_case": "unknown"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [],
+            "distinctions": [
+                "The new case is a tax matter, whereas the precedent concerns judicial allowances, service conditions, and judicial independence."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but concerns service conditions of judicial staff and judicial allowances rather than tax law.",
+            "explanation": "Judicial service benefits and allowances are entirely separate from tax fiscal matters.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Specific facts regarding the nature of the tax dispute, the statutory provisions involved, and the taxpayer's arguments."
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C10, C2, C1, C3, C4, C5, C6, C7: topically related only (not a precedent).",
+    "_seconds": 10.1
+}

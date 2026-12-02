@@ -1,0 +1,478 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "tax",
+        "procedural_posture": "A pensioner is requesting a refund of extra withholding tax deducted by a bank.",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The case describes an undecided dispute.",
+        "summary_one_paragraph": "A bank deducted withholding tax at 20% on profit paid to a pensioner's savings account under the Income Tax Ordinance, 2001, but the pensioner claims senior citizens are entitled to a reduced rate under a later notification, while the tax department contends the notification does not apply to profit on savings accounts.",
+        "key_facts": [
+            {
+                "fact": "A bank deducted withholding tax at 20% on profit paid to a pensioner's savings account under the Income Tax Ordinance, 2001.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The pensioner claims senior citizens are entitled to a reduced rate under a later notification.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The tax department maintains that the notification does not apply to profit on savings accounts.",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether a later notification providing a reduced tax rate for senior citizens applies to profit paid on a pensioner's savings account under the Income Tax Ordinance, 2001.",
+                "issue_type": "tax_fiscal",
+                "provisions": [
+                    "Income Tax Ordinance 2001"
+                ],
+                "material_facts": [
+                    "A bank deducted withholding tax at 20% on profit paid to a pensioner's savings account.",
+                    "A later notification allegedly provides a reduced rate for senior citizens."
+                ],
+                "arguments": [
+                    "The pensioner argues entitlement to a reduced rate under a later notification and asks for a refund.",
+                    "The tax department argues the notification does not apply to profit on savings accounts."
+                ],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2,
+                    3
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.1169,
+            "text_score": 0.535,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.1114,
+            "text_score": 0.462,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0909,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.0833,
+            "text_score": 0.571,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.288,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether a later notification providing a reduced tax rate for senior citizens applies to profit paid on a pensioner's savings account under the Income Tax Ordinance, 2001.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as 'plant', 'capital goods' or 'capital equipment' under S.R.O. 575(I)\/2006, the Special Economic Zones Act, 2012, and related fiscal notifications, and whether mechanical integration with production machinery can be required without statutory authority.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C10 interprets Customs Act and S.R.O.s regarding industrial capital goods, whereas the new case involves income tax deductions on bank profits for senior citizens.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Import of prefabricated structures for industrial units",
+                    "in_new_case": "absent"
+                },
+                {
+                    "precedent_fact": "Rejection of tax concession applications by revenue authorities based on lack of mechanical linkage",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve tax or fiscal matters concerning the interpretation of concessions or notifications."
+            ],
+            "distinctions": [
+                "C10 deals with customs duties and industrial capital goods under specific S.R.O.s and the Customs Act, while the new case concerns income tax withholding on bank savings profit for senior citizens.",
+                "The legal question in C10 is about the functional scope of 'plant' and 'capital goods', whereas the new case is about whether a senior citizen tax reduction notification covers bank profit."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals with a completely different statutory framework and legal question.",
+            "explanation": "Although both cases relate to tax law, they interpret entirely different statutes and address completely different legal questions regarding tax exemptions and concessions. Therefore, C10 is only topically related.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.1169,
+                "text_score": 0.535,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether a later notification providing a reduced tax rate for senior citizens applies to profit paid on a pensioner's savings account under the Income Tax Ordinance, 2001.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein without lawful modification of the award.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C2 interprets the Capital Development Authority Ordinance, 1960 and land acquisition rules.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land acquired under an award with prolonged delay in payment",
+                    "in_new_case": "absent"
+                },
+                {
+                    "precedent_fact": "Claimants seeking market reassessment due to delay",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve a claim for financial relief against a public authority."
+            ],
+            "distinctions": [
+                "C2 concerns land acquisition compensation and valuation dates under the CDA Ordinance, whereas the new case concerns tax withholding deductions under the Income Tax Ordinance, 2001.",
+                "The legal rules and statutory provisions governing land acquisition are entirely unrelated to income tax concessions."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in an entirely different area of law (land acquisition).",
+            "explanation": "C2 deals with land acquisition compensation and delay under the CDA Ordinance, which has no legal overlap with an income tax withholding dispute. It is merely topically related.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.1114,
+                "text_score": 0.462,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether a later notification providing a reduced tax rate for senior citizens applies to profit paid on a pensioner's savings account under the Income Tax Ordinance, 2001.",
+            "precedent_issue": "Whether the recommendations of the National Judicial Policy Making Committee (NJPMC) possess statutory binding force and can be enforced through the writ jurisdiction of the High Court.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C7 deals with service law, judicial allowances, and provincial civil servant acts.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Litigants seeking judicial allowances and pay parity across provinces",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve the interpretation of government notifications or policy documents."
+            ],
+            "distinctions": [
+                "C7 addresses service law, judicial independence, and special allowances for government employees, whereas the new case involves income tax deductions on bank profits.",
+                "The legal tests for statutory interpretation of tax exemptions differ entirely from service law and inter-provincial pay discrimination."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in service law.",
+            "explanation": "C7 is concerned with service law, judicial allowances, and civil servant regulations, making it entirely distinct from a tax withholding dispute.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0909,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether a later notification providing a reduced tax rate for senior citizens applies to profit paid on a pensioner's savings account under the Income Tax Ordinance, 2001.",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C6 interprets the Standing Orders Ordinance, 1968 and labour laws.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Daily wager working continuously for 14 years seeking permanent workman status",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve statutory rights claimed by an individual against an institution."
+            ],
+            "distinctions": [
+                "C6 deals with labour law, permanent workman status, and limitation periods for grievance petitions, whereas the new case involves tax deductions on bank profit.",
+                "Labour protections and industrial employment statutes share no legal rules with tax fiscal provisions."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in labour and service law.",
+            "explanation": "C6 relates to labour law and the status of workmen, which bears no legal relevance to a tax withholding dispute.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.0833,
+                "text_score": 0.571,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether a later notification providing a reduced tax rate for senior citizens applies to profit paid on a pensioner's savings account under the Income Tax Ordinance, 2001.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C11 interprets the Elections Act, 2017 and election dispute procedures.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Dispute over nomination and election to a women's reserved seat in the National Assembly",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve individuals seeking relief against official or administrative decisions."
+            ],
+            "distinctions": [
+                "C11 deals strictly with election law, reserved seats, and the exclusive jurisdiction of Election Tribunals under Article 225, whereas the new case involves tax refunds and statutory tax rates.",
+                "Election dispute procedures and jurisdictional bars have no application to tax withholding disputes."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in election law.",
+            "explanation": "C11 addresses election petitions and electoral jurisdiction, which is completely unrelated to tax law.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.288,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether a later notification providing a reduced tax rate for senior citizens applies to profit paid on a pensioner's savings account under the Income Tax Ordinance, 2001.",
+            "precedent_issue": "Whether contract employees who were appointed through a competitive process and whose positions were converted to sanctioned regular posts for running computerized land records are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C1 interprets the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Contract employees seeking regularization under provincial regularization law",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve statutory interpretation of government enactments."
+            ],
+            "distinctions": [
+                "C1 concerns service regularization of contract employees under a specific provincial statute, whereas the new case concerns tax deductions on bank savings for pensioners under the federal Income Tax Ordinance.",
+                "Service regularization rules share no legal principles with tax exemptions."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in service law regularization.",
+            "explanation": "C1 deals with employment regularization under provincial service law, making it topically related only to the tax dispute.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether a later notification providing a reduced tax rate for senior citizens applies to profit paid on a pensioner's savings account under the Income Tax Ordinance, 2001.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C3 deals with land revenue mutations and civil court jurisdiction.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Dispute over land mutation and rejection of plaints under Order VII Rule 11 CPC",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve a party challenging an administrative or official entry."
+            ],
+            "distinctions": [
+                "C3 concerns property mutations, land revenue records, and civil suit jurisdiction, whereas the new case involves income tax withholding deductions by a bank.",
+                "Property mutation rules and civil procedure bars do not apply to tax refund claims."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in land revenue and civil procedure.",
+            "explanation": "C3 relates to land mutations and civil court jurisdiction over property, which has no connection to tax fiscal disputes.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether a later notification providing a reduced tax rate for senior citizens applicability to profit paid on a pensioner's savings account under the Income Tax Ordinance, 2001.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of the petitioners' writ petition where the 70-Kanal property decree can be executed and the remaining property has been dealt with in accordance with law.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C4 deals with property decree execution in land revenue matters.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Execution of a decreed 70-Kanal property ownership",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve court proceedings initiated by a private party."
+            ],
+            "distinctions": [
+                "C4 addresses the execution of a property decree and land ownership, whereas the new case involves tax withholding rates on bank profits.",
+                "Decree execution principles are entirely unrelated to tax interpretation."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order regarding property execution.",
+            "explanation": "C4 concerns property decree execution and land ownership, making it entirely unrelated to the tax issue in the new case.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "The exact text and date of the later notification relied upon by the pensioner for the reduced tax rate.",
+        "The relevant provisions of the Income Tax Ordinance, 2001 governing withholding tax on profit on debt for savings accounts."
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C10, C2, C7, C6, C11, C1, C3, C4: topically related only (not a precedent).",
+    "_seconds": 12.4
+}

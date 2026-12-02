@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FCCP Judgments Assistant</title>
+<style>
+  :root { --bg:#f6f7f9; --panel:#fff; --ink:#1d2430; --muted:#667085; --line:#e4e7ec; --accent:#1f5f8b;
+          --green:#1e7b4c; --teal:#14707a; --amber:#a15c07; --red:#b42318; --grey:#667085; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); display:flex; height:100vh; }
+  aside { width:340px; background:var(--panel); border-right:1px solid var(--line); overflow:auto; flex-shrink:0; }
+  aside h1 { font-size:16px; margin:0; padding:16px 16px 10px; }
+  aside h1 small { display:block; font-weight:400; color:var(--muted); font-size:12px; margin-top:2px; }
+  .addbox { padding:0 16px 12px; border-bottom:1px solid var(--line); }
+  .addbox button { width:100%; background:#fff; color:var(--accent); border:1px dashed var(--accent); }
+  .addbox .note { margin-top:4px; }
+  .case { padding:10px 16px 10px 13px; border-bottom:1px solid var(--line); border-left:4px solid transparent; cursor:pointer; }
+  .case:hover { background:#f3f7fb; }
+  .case.sel { background:#d9eafb; border-left-color:var(--accent); box-shadow: inset 0 0 0 1px #9ec5e8; }
+  .case.sel b::after { content:"  ✓ SELECTED"; color:var(--accent); font-size:11px; font-weight:700; letter-spacing:.03em; }
+  .case b { font-size:13.5px; }
+  .case .meta { color:var(--muted); font-size:12px; }
+  main { flex:1; display:flex; flex-direction:column; min-width:0; }
+  .tabs { display:flex; gap:4px; padding:10px 16px 0; background:var(--panel); border-bottom:1px solid var(--line); }
+  .tab { padding:8px 14px; border:1px solid transparent; border-bottom:none; border-radius:8px 8px 0 0; cursor:pointer; color:var(--muted); }
+  .tab.on { background:var(--bg); border-color:var(--line); color:var(--ink); font-weight:600; }
+  #log { flex:1; overflow:auto; padding:20px; }
+  .msg { max-width:920px; margin:0 auto 16px; padding:14px 16px; border-radius:10px; background:var(--panel); border:1px solid var(--line); }
+  .msg.user { background:#e8f0f7; border-color:#cfe0ee; }
+  .msg h2 { margin:14px 0 6px; font-size:16px; }
+  .msg h3 { margin:0 0 6px; font-size:15px; }
+  .msg ul { margin:6px 0; padding-left:20px; }
+  .cite { color:var(--accent); text-decoration:none; background:#e8f0f7; border-radius:4px; padding:0 3px; font-size:13px; white-space:nowrap; }
+  .cite.bad { color:var(--red); background:#fde8e7; }
+  abbr.g { text-decoration:underline dotted var(--accent); text-underline-offset:3px; cursor:help; }
+  .warn { color:var(--red); font-size:13px; margin-top:8px; }
+  .note { color:var(--muted); font-size:13px; }
+  .scope { font-size:13px; color:var(--muted); margin-top:10px; border-top:1px dashed var(--line); padding-top:6px; }
+  .label { display:inline-block; padding:2px 9px; border-radius:20px; color:#fff; font-size:12px; font-weight:600; }
+  .directly_applicable{background:var(--green)} .applicable_by_analogy{background:var(--teal)} .distinguishable{background:var(--amber)}
+  .potentially_conflicting{background:var(--red)} .topically_related_only{background:var(--grey)}
+  .meaning { color:var(--muted); font-size:12.5px; margin-left:4px; }
+  .prec { border:1px solid var(--line); border-radius:8px; padding:12px; margin:10px 0; background:#fff; }
+  .prec.top { border-color:#9fd1b5; background:#f6fbf8; }
+  .none { border:1px solid #f1c27d; background:#fff8ec; border-radius:8px; padding:12px; margin:10px 0; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .quote { border-left:3px solid var(--accent); padding:2px 10px; margin:8px 0; color:#34404f; }
+  details.others > summary, details.row > summary { cursor:pointer; color:var(--accent); font-size:14px; padding:4px 0; }
+  details.row { border:1px solid var(--line); border-radius:8px; padding:6px 12px; margin:8px 0; background:#fff; }
+  details.row > summary { color:var(--ink); }
+  table.scores { border-collapse:collapse; font-size:13px; margin:6px 0; }
+  table.scores td, table.scores th { border:1px solid var(--line); padding:3px 8px; text-align:left; }
+  #sel { padding:8px 16px; font-size:14px; border-top:1px solid var(--line); background:#eaf3fb; color:#16456a; display:flex; justify-content:space-between; gap:10px; align-items:center; }
+  #sel.warn-state { background:#fff3dc; color:#7a4a00; }
+  #sel button { padding:3px 10px; font-size:12px; background:#fff; color:var(--accent); }
+  form { display:flex; gap:8px; padding:12px 16px; background:var(--panel); border-top:1px solid var(--line); align-items:flex-end; flex-wrap:wrap; }
+  .filebox { display:flex; flex-direction:column; font-size:12px; color:var(--muted); }
+  textarea { flex:1; min-width:260px; resize:vertical; min-height:44px; max-height:260px; padding:10px; border:1px solid var(--line); border-radius:8px; font:inherit; }
+  select, button, input[type=file] { font:inherit; padding:9px 12px; border-radius:8px; border:1px solid var(--line); background:#fff; }
+  button { background:var(--accent); color:#fff; border-color:var(--accent); cursor:pointer; }
+  button:disabled { opacity:.5; cursor:wait; }
+  .hint { max-width:920px; margin:0 auto 16px; color:var(--muted); }
+</style>
+</head>
+<body>
+<aside>
+  <h1>FCCP Judgments Assistant<small>Federal Constitutional Court of Pakistan · <span id="count"></span></small></h1>
+  <div class="addbox">
+    <button type="button" id="addbtn">+ Add a judgment PDF to the collection</button>
+    <input type="file" id="addfile" accept="application/pdf" hidden>
+    <div class="note">Adds it permanently, so it can be searched and used as a precedent.</div>
+  </div>
+  <div id="cases"></div>
+</aside>
+<main>
+  <div class="tabs" id="tabs">
+    <div class="tab on" data-mode="ask">Ask a question</div>
+    <div class="tab" data-mode="summarise">Summarise a judgment</div>
+    <div class="tab" data-mode="precedents">Precedents for a stored case</div>
+    <div class="tab" data-mode="analyse">Analyse a new case</div>
+  </div>
+  <div id="log"><div class="hint" id="hint"></div></div>
+  <div id="sel"></div>
+  <form id="f">
+    <select id="length" hidden><option value="one">1 paragraph</option><option value="two">2 paragraphs</option><option value="detailed">Detailed</option></select>
+    <textarea id="q" placeholder="Ask about the judgments..."></textarea>
+    <div class="filebox" id="filebox" hidden><span id="filelabel"></span><input type="file" id="file" accept="application/pdf"></div>
+    <button id="go">Send</button>
+  </form>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+let mode = 'ask', cases = [], selected = null;
+
+const HINTS = {
+  ask: 'Ask a question about the judgments. With no case selected, ALL judgments are searched. Select a case on the left to search only that one. Answers use only the judgments and point to the paragraph and page.',
+  summarise: 'Select a case on the left, or choose a PDF that is not in the collection. Then pick a length and press Send.',
+  precedents: 'Select a case on the left. It is treated as a "new" case and compared with all the other judgments to find earlier decisions that matter for it.',
+  analyse: 'Paste the facts and legal questions of a new case, or choose a judgment PDF. The system finds which stored judgments are really relevant, and why.',
+};
+
+// label name + plain meaning (the legal term stays visible so you can learn it)
+const LABELS = {
+  directly_applicable:     ['Directly relevant', 'Same legal question, same law and same key facts. The old decision should guide the new one.'],
+  applicable_by_analogy:   ['Relevant by comparison', '(“applicable by analogy”) Different law or setting, but the same line of reasoning would carry over.'],
+  distinguishable:         ['Similar, but differs in an important way', '(“distinguishable”) Looks alike, but a key fact or rule is different, so the result may be different.'],
+  potentially_conflicting: ['May point the other way', 'The old decision’s reasoning could lead to the opposite result.'],
+  topically_related_only:  ['Same subject only — not relevant', 'Both are about the same general topic, but they ask different legal questions, so one cannot guide the other.'],
+};
+
+// plain-English hover explanations for legal terms
+const GLOSSARY = {
+  'leave to appeal': 'Permission to appeal. If the court refuses leave, the appeal ends there.',
+  'leave is refused': 'The court refused permission to appeal, so the lower court’s decision stays.',
+  'impugned': 'Being challenged in court.',
+  'writ petition': 'A request asking a High Court to correct an unlawful act by a government body.',
+  'petitioner': 'The person who asked the court for something.',
+  'respondent': 'The person or body the petition is against.',
+  'appellant': 'The person who appealed to a higher court.',
+  'ratio': 'The main reasoning a decision depends on.',
+  'obiter': 'A side remark by a judge that the decision did not depend on.',
+  'precedent': 'An earlier court decision that should guide a later, similar case.',
+  'distinguishable': 'Looks similar, but an important fact or rule differs, so the earlier result may not apply.',
+  'distinguish': 'To explain why an earlier case does not apply because of an important difference.',
+  'by analogy': 'Not the same situation, but the same reasoning would logically apply.',
+  'in limine': 'Dismissed right at the start, without a full hearing.',
+  'ultra vires': 'Beyond the legal power of the body that acted.',
+  'res judicata': 'A matter already decided by a court cannot be argued again.',
+  'locus standi': 'The right to bring a case to court.',
+  'jurisdiction': 'A court’s legal power to hear a particular kind of case.',
+  'maintainable': 'Allowed to be heard (not blocked on technical grounds).',
+  'infructuous': 'No longer serves any purpose.',
+  'concurrent findings': 'The same conclusion on the facts reached by more than one lower court.',
+  'legislative competence': 'Whether a government has the legal power to make a particular law.',
+  'cess': 'A special tax or levy.',
+  'regularisation': 'Making a temporary, contract or daily-wage job permanent.',
+  'regularization': 'Making a temporary, contract or daily-wage job permanent.',
+  'mutation': 'An entry in the land records that changes who owns a piece of land.',
+  'consolidation': 'A government process that regroups scattered farm plots into compact blocks.',
+  'resumption': 'The government taking back land above the allowed limit under land-reform law.',
+  'declarant': 'The landowner who declared his holdings under the land-reform law.',
+  'back benefits': 'Pay and benefits owed for a period when someone was wrongly kept out of service.',
+  'cadre': 'A defined group of posts in a government service, with its own ranking and promotion rules.',
+  'upgradation': 'Moving a post to a higher pay grade.',
+  'ordinance': 'A law made by the executive (or an older law with this name), not by parliament in the usual way.',
+  'bench': 'The judges who heard the case.',
+  'leave': 'Permission (here, permission to appeal).',
+  'writ': 'A court order or a request for one.',
+};
+const GLOSS_RE = new RegExp('\\b(' + Object.keys(GLOSSARY).sort((a, b) => b.length - a.length).map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')\\b', 'gi');
+const gl = html => String(html).replace(GLOSS_RE, m => `<abbr class="g" title="${GLOSSARY[m.toLowerCase()].replace(/"/g, '&quot;')}">${m}</abbr>`);
+
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const human = s => String(s || '').replace(/_/g, ' ');
+const titleOf = id => id === 0 ? 'Uploaded file' : ((cases.find(c => c.id == id) || {}).title || ('Case ' + id));
+
+function pdfLink(id, page, text, bad, baseUrl) {
+  if (bad) return `<span class="cite bad" title="This paragraph does not exist - citation rejected">${text}</span>`;
+  const href = baseUrl ? `${baseUrl}#page=${page}` : `api.php?action=pdf&id=${id}#page=${page}`;
+  return `<a class="cite" target="_blank" href="${href}" title="${esc(titleOf(id))}, page ${page}">${text}</a>`;
+}
+
+// Render model text: light markdown, glossary hovers, and clickable, verified citations.
+function render(text, citations, defaultCase, baseUrl) {
+  const map = {}; (citations || []).forEach(c => map[c.case_id + ':' + c.para_no] = c);
+  let h = gl(esc(text))
+    .replace(/^#{1,4}\s*(.+)$/gm, '<h3>$1</h3>')
+    .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+    .replace(/^\s*[-*]\s+(.+)$/gm, '<li>$1</li>')
+    .replace(/(<li>.*<\/li>\n?)+/g, m => '<ul>' + m + '</ul>')
+    .replace(/\n{2,}/g, '<br><br>').replace(/\n/g, '<br>');
+  return h.replace(/\[([^\]]*¶[^\]]*)\]/g, (all, inner) => {
+    let cs = defaultCase;
+    return inner.split(/[,;]\s*/).map(part => {
+      const m = part.match(/C(\d+)/); if (m) cs = +m[1];
+      return part.replace(/¶\s*(\d+)/g, (x, n) => {
+        const c = map[cs + ':' + n];
+        const name = cs === 0 ? '¶' + n : 'C' + cs + ' ¶' + n;
+        return pdfLink(cs, c ? c.page : 1, name, !c || !c.valid, cs === 0 ? baseUrl : null);
+      });
+    }).join(' ');
+  });
+}
+
+function add(html, cls = '') { const d = document.createElement('div'); d.className = 'msg ' + cls; d.innerHTML = html; $('#log').appendChild(d); d.scrollIntoView({behavior:'smooth', block:'start'}); return d; }
+
+async function api(action, body, isForm) {
+  const r = await fetch('api.php?action=' + action, { method: 'POST', body: isForm ? body : JSON.stringify(body),
+    headers: isForm ? {} : {'Content-Type': 'application/json'} });
+  const j = await r.json(); if (j.error) throw new Error(j.error); return j;
+}
+
+// ---------- case list and selection ----------
+function select(id) {
+  selected = id;
+  document.querySelectorAll('.case').forEach(x => x.classList.toggle('sel', +x.dataset.id === id));
+  updateBanner();
+}
+
+async function loadCases(selectId) {
+  cases = await (await fetch('api.php?action=cases')).json();
+  $('#count').textContent = cases.length + ' judgments';
+  $('#cases').innerHTML = cases.map(c => `<div class="case" data-id="${c.id}" title="Click to select / click again to un-select"><b>C${c.id} · ${esc(c.title)}</b>
+    <div class="meta">${esc(c.parties || '')}</div>
+    <div class="meta">${esc(c.subject_area || '')}${c.subject_area ? ' · ' : ''}${esc(c.outcome_label)} · ${esc(c.decision_date || '')}
+    · ${c.reported == 1 ? 'reported' : c.reported == 0 ? 'not reported' : ''}${c.has_brief ? '' : ' · <span style="color:#b42318">no brief</span>'}</div></div>`).join('');
+  document.querySelectorAll('.case').forEach(el => el.onclick = () => select(selected === +el.dataset.id ? null : +el.dataset.id));
+  select(selectId ?? (cases.some(c => c.id === selected) ? selected : null));
+}
+
+function updateBanner() {
+  const el = $('#sel'), file = $('#file').files[0], c = cases.find(x => x.id === selected);
+  const clear = selected ? `<button type="button" onclick="select(null)">Un-select</button>` : '';
+  let text, warn = false;
+  if (mode === 'ask') text = c ? `<b>This question will search ONLY:</b> C${c.id} · ${esc(c.title)}` : `<b>No case selected.</b> Your question will search <b>all ${cases.length} judgments</b>.`;
+  else if (mode === 'summarise') {
+    if (file) text = `<b>Will summarise the uploaded file:</b> ${esc(file.name)} <span class="note">(not added to the collection)</span>`;
+    else if (c) text = `<b>Will summarise:</b> C${c.id} · ${esc(c.title)}`;
+    else { text = '<b>Nothing selected.</b> Click a case on the left, or choose a PDF file below.'; warn = true; }
+  } else if (mode === 'precedents') {
+    if (c) text = `<b>Will compare</b> C${c.id} · ${esc(c.title)} <b>with the other ${cases.length - 1} judgments.</b>`;
+    else { text = '<b>Nothing selected.</b> Click a case on the left first.'; warn = true; }
+  } else text = `<b>Your text or PDF</b> will be compared with <b>all ${cases.length} stored judgments.</b>`;
+  el.className = warn ? 'warn-state' : '';
+  el.innerHTML = `<span>${text}</span>${mode === 'analyse' ? '' : clear}`;
+}
+
+function setMode(m) {
+  mode = m;
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.dataset.mode === m));
+  $('#hint').textContent = HINTS[m];
+  $('#length').hidden = m !== 'summarise';
+  $('#filebox').hidden = !(m === 'summarise' || m === 'analyse');
+  $('#filelabel').textContent = m === 'summarise' ? 'or summarise a PDF not in the collection:' : 'or upload a judgment PDF:';
+  $('#q').hidden = m === 'summarise' || m === 'precedents';
+  $('#q').placeholder = m === 'analyse' ? 'Paste the facts, the laws involved and the legal questions of the new case...' : 'Ask about the judgments...';
+  updateBanner();
+}
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => setMode(t.dataset.mode));
+$('#file').onchange = updateBanner;
+
+// ---------- add a PDF to the collection ----------
+$('#addbtn').onclick = () => $('#addfile').click();
+$('#addfile').onchange = async () => {
+  const f = $('#addfile').files[0]; if (!f) return;
+  const fd = new FormData(); fd.append('file', f);
+  $('#addbtn').disabled = true;
+  const wait = add(`<span class="note">Adding <b>${esc(f.name)}</b>: reading the PDF and building its case brief (about 15-30 seconds)...</span>`);
+  try {
+    const r = await api('add_case', fd, true);
+    if (r.status === 'exists') wait.innerHTML = `This judgment is already in the collection as <b>C${r.case_id} · ${esc(r.title)}</b>. I selected it for you.`;
+    else wait.innerHTML = `Added <b>C${r.case_id} · ${esc(r.title)}</b> (${r.pages} pages, ${r.paragraphs} paragraphs, ${r.issues} legal issue(s) found). It is now selected and will be used when searching and finding precedents.`
+      + (r.warnings && r.warnings.length ? `<div class="warn">${r.warnings.length} warning(s) while building the brief: ${esc(r.warnings.join('; '))}</div>` : '');
+    await loadCases(r.case_id);
+  } catch (err) { wait.innerHTML = `<div class="warn">Could not add the file: ${esc(err.message)}</div>`; }
+  finally { $('#addbtn').disabled = false; $('#addfile').value = ''; }
+};
+
+// ---------- precedents view ----------
+function card(a, top) {
+  const L = LABELS[a.label] || [a.label, ''];
+  const cites = a.citations.map(c => pdfLink(c.case_id, c.page, 'C' + c.case_id + ' ¶' + c.para_no)).join(' ');
+  return `<div class="prec ${top ? 'top' : ''}">
+    <span class="label ${a.label}">${L[0]}</span><span class="meaning">${gl(esc(L[1]))}</span>
+    <h3 style="margin-top:8px">C${a.candidate_id} · ${esc(a.title)}</h3>
+    <p>${gl(esc(a.explanation))}</p>
+    ${a.supporting_quote ? `<div class="quote"><i>“${esc(a.supporting_quote)}”</i><br><span class="note">— the court’s own words ${a.quote_verified ? '(✓ checked: these words appear in the judgment)' : ''}</span></div>` : ''}
+    ${a.original_label ? `<div class="warn">The AI first rated this “${esc((LABELS[a.original_label] || [a.original_label])[0])}”. ${esc(a.adjusted_reason || 'It could not support that with the court’s own words, so it was lowered.')}</div>` : ''}
+    ${a.review && !a.review.error && a.label !== 'topically_related_only' ? `<div class="note">✓ Passed a second, independent check: ${gl(esc(a.review.reason))}</div>` : ''}
+    ${a.review && a.review.error ? `<div class="warn">${esc(a.review.error)} Treat this rating with extra care.</div>` : ''}
+    <div>${cites ? '<span class="note">Read it in the PDF: </span>' + cites : ''}</div>
+    <details style="margin-top:8px"><summary>Full comparison (issues, facts, similarities, differences)</summary>
+      <div class="grid" style="margin-top:8px"><div><b>Question in the new case</b><br>${gl(esc(a.new_issue))}</div><div><b>Question the old case decided</b><br>${gl(esc(a.precedent_issue))}</div></div>
+      <p><b>Same legal question?</b> ${esc(human(a.same_legal_question))} · <b>Same law?</b> ${gl(esc(a.provision_match))}</p>
+      ${a.material_facts_check.length ? `<b>Key facts the old decision depended on</b><ul>${a.material_facts_check.map(f => `<li>${gl(esc(f.precedent_fact))} — <i>${esc(human(f.in_new_case))} in the new case</i></li>`).join('')}</ul>` : ''}
+      ${a.applicable_principles.length ? `<b>Rules that may carry over</b><ul>${a.applicable_principles.map(p => `<li>${gl(esc(p.principle))} ${p.paras.map(n => { const c = a.citations.find(x => x.para_no == n); return pdfLink(a.candidate_id, c ? c.page : 1, '¶' + n, !c); }).join(' ')}</li>`).join('')}</ul>` : ''}
+      ${a.similarities.length ? `<b>What they have in common</b><ul>${a.similarities.map(s => `<li>${gl(esc(s))}</li>`).join('')}</ul>` : ''}
+      ${a.distinctions.length ? `<b>How they differ</b><ul>${a.distinctions.map(s => `<li>${gl(esc(s))}</li>`).join('')}</ul>` : ''}
+      <p class="note"><b>How much weight does this old decision carry?</b> ${gl(esc(a.weight_note))}</p>
+      ${a.invalid_paras.length ? `<div class="warn">Rejected non-existent paragraph citations: ${a.invalid_paras.join(', ')}</div>` : ''}
+    </details></div>`;
+}
+
+function renderPrecedents(r) {
+  const nb = r.new_case_brief || {};
+  // how close a case is, for ordering: real precedents first, then weaker links, then cases the AI first rated higher, then shortlist score
+  const order = {directly_applicable: 0, applicable_by_analogy: 1, distinguishable: 2, potentially_conflicting: 3, topically_related_only: 4};
+  const sameQ = {identical: 0, narrower: 1, broader: 1, analogous: 2, different: 3};
+  const closeness = a => [order[a.label] ?? 9, a.weaker_link ? 0 : 1, a.not_assessed ? 9 : (order[a.original_label] ?? 5),
+    sameQ[a.same_legal_question] ?? 4, (a.retrieval || {}).same_area ? 0 : 1, -((a.retrieval || {}).retrieval_score || 0)];
+  const sorted = [...r.assessments].sort((x, y) => { const p = closeness(x), q = closeness(y); for (let i = 0; i < p.length; i++) if (p[i] !== q[i]) return p[i] - q[i]; return 0; });
+  const rel = sorted.filter(a => a.label !== 'topically_related_only');
+  const row = (a, tag, cls) => `<details class="row"><summary><span class="label ${cls}">${tag}</span> <b>C${a.candidate_id} · ${esc(a.title)}</b>
+      <span class="note"> — ${gl(esc(((a.weaker_link && a.review && a.review.reason) || a.explanation || '').split(/(?<=[.!?])\s/)[0]))}</span></summary>${card(a, false)}</details>`;
+  let h = '';
+  if (nb.issues) h += `<h3>Legal questions found in the new case</h3><ul>${nb.issues.map(i => `<li>${gl(esc(i.question))}</li>`).join('')}</ul>`;
+
+  const best = sorted[0];
+  // a "closest" case is only worth showing if something real links it to the new case
+  const related = a => a && (a.weaker_link || a.original_label || (a.retrieval || {}).same_area || !['different', ''].includes(a.same_legal_question || ''));
+  if (rel.length) {
+    h += '<h2>Most relevant case</h2>' + card(best, true);
+    if (rel.length > 1) h += `<h3 style="margin-top:14px">Also relevant (${rel.length - 1})</h3>`
+      + rel.slice(1).map(a => row(a, (LABELS[a.label] || [a.label])[0], a.label)).join('');
+  } else if (related(best)) {
+    h += `<div class="none"><b>No earlier judgment in the collection is a real precedent for this case.</b>
+      ${r.assessments.length} judgments were checked; none answers the same legal question. This is normal with a small collection, and better than forcing a weak match.</div>
+      <h2>Closest judgment found <span class="note" style="font-weight:400">(shown for reference — not a precedent)</span></h2>` + card(best, false);
+  }
+  else h += `<div class="none"><b>No earlier judgment in the collection is a real precedent for this case</b>, and none is even about the same area of law.
+      ${r.assessments.length} judgments were checked. This is normal with a small collection, and better than forcing a weak match.</div>`;
+  const shown = rel.length || related(best) ? best : null;
+  const rest = sorted.filter(a => a.label === 'topically_related_only' && a !== shown);
+  if (rest.length) {
+    h += `<details class="others" style="margin-top:12px"><summary>Show the other ${rest.length} judgments I checked and how relevant each one is</summary>
+      ${rest.map(a => a.weaker_link ? row(a, 'Weaker link — check yourself', 'distinguishable') : row(a, a.not_assessed ? 'Not assessed' : 'Not relevant', 'topically_related_only')).join('')}
+    </details>`;
+  }
+  if (r.facts_needed && r.facts_needed.length) h += `<h3 style="margin-top:14px">Facts that could change this result</h3><ul>${r.facts_needed.map(f => `<li>${gl(esc(f))}</li>`).join('')}</ul>`;
+  const auth = (nb.authorities || []).map(a => a.name_or_citation).filter(Boolean);
+  if (auth.length) h += `<p class="note"><b>Older cases the new judgment itself relies on (not in this collection, so I could not check them):</b> ${auth.map(esc).join('; ')}</p>`;
+  h += `<details style="margin-top:10px"><summary>How the shortlist was chosen (technical)</summary>
+    <table class="scores"><tr><th>Case</th><th>Score</th><th>Same type of question</th><th>Same area</th><th>Shared specific laws</th></tr>
+    ${r.candidates.map(c => `<tr><td>C${c.case_id} ${esc(c.title)}</td><td>${c.retrieval_score}</td><td>${c.same_issue_type ? 'yes' : 'no'}</td><td>${c.same_area ? 'yes' : 'no'}</td><td>${esc((c.shared_provisions || []).join(', ') || '—')}</td></tr>`).join('')}</table>
+    <div class="note">Step 1 only picks cases worth a closer look (by keywords and shared laws). Step 2, which gave the ratings above, decides real relevance.</div></details>`;
+  return h;
+}
+
+// ---------- "case at a glance" + fact-check warning ----------
+function glance(r, baseUrl) {
+  const g = r.at_a_glance; if (!g) return '';
+  const c = g.copied_from_document, ai = g.ai_written, id = r.case_id;
+  const row = (k, v) => (v === null || v === undefined || v === '' || (Array.isArray(v) && !v.length)) ? '' : `<tr><td class="note" style="padding-right:12px;white-space:nowrap;vertical-align:top">${k}</td><td>${v}</td></tr>`;
+  const cites = list => (list || []).map(x => pdfLink(id, x.page, (id === 0 ? '' : 'C' + id + ' ') + '¶' + x.para_no, false, baseUrl)).join(' ');
+  let h = `<div class="prec" style="background:#fafbfc"><h3>Case at a glance</h3>
+    <div class="note"><b>Copied straight from the document by the program (not written by AI):</b></div>
+    <table style="font-size:14px;margin:4px 0 10px">
+      ${row('Deciding court', esc(c.deciding_court))}
+      ${row('Title block (as printed)', c.heading_block ? '<span style="white-space:pre-line">' + esc(c.heading_block) + '</span>' : '')}
+      ${row('Case number(s)', esc((c.case_numbers || []).join('; ')))}
+      ${row('Judges', esc((c.bench || []).join('; ')))}
+      ${row('Judgment written by', esc(c.judgment_written_by))}
+      ${row('Decision being challenged', c.court_below ? esc(c.court_below) + (c.decision_challenged_dated ? ', dated ' + esc(c.decision_challenged_dated) : '') : '')}
+      ${row('Hearing date', esc(c.hearing_date))}
+      ${row('Decision date', esc(c.decision_date))}
+      ${row('Approved for reporting', c.approved_for_reporting === null ? '' : (c.approved_for_reporting ? 'Yes' : 'No'))}
+      ${row('Pages', esc(c.pages))}
+      ${c.final_order ? row('Final order of the court', `<i>“${esc(c.final_order.text)}”</i> ${pdfLink(id, c.final_order.page, (id === 0 ? '' : 'C' + id + ' ') + '¶' + c.final_order.para_no, false, baseUrl)}`) : ''}
+    </table>`;
+  if (ai) {
+    h += `<div class="note"><b>Key facts (written by AI; each point links to the paragraph it comes from):</b></div>
+      <table style="font-size:14px;margin:4px 0">${c.parties ? '' : row('Parties (AI, unverified)', gl(esc(ai.parties)))}${row('Area of law', esc(ai.subject_area))}</table>`;
+    if (ai.key_facts && ai.key_facts.length) h += `<ul>${ai.key_facts.map(f => `<li>${gl(esc(f.fact))} ${cites(f.cites)}</li>`).join('')}</ul>`;
+    if (ai.legal_questions && ai.legal_questions.length) h += `<b>What the court had to decide</b><ul>${ai.legal_questions.map(q => `<li>${gl(esc(q))}</li>`).join('')}</ul>`;
+  }
+  return h + '</div>';
+}
+const factWarn = r => (r.unverified_details && r.unverified_details.length)
+  ? `<div class="warn"><b>Check these before relying on them:</b> the text above mentions details that could not be found in the document itself: ${r.unverified_details.map(esc).join('; ')}.</div>`
+  : `<div class="note">✓ Fact check: every date, law number, amount and court named above was found in the document.</div>`;
+
+// ---------- send ----------
+$('#f').onsubmit = async e => {
+  e.preventDefault();
+  const q = $('#q').value.trim(), btn = $('#go'), file = $('#file').files[0];
+  try {
+    let wait;
+    if (mode === 'ask') {
+      if (!q) return;
+      add(esc(q) + `<div class="note">${selected ? 'searching only C' + selected : 'searching all judgments'}</div>`, 'user');
+      wait = add('<span class="note">Searching judgments and drafting an answer...</span>'); btn.disabled = true;
+      const r = await api('ask', { question: q, id: selected });
+      wait.innerHTML = render(r.answer, r.citations) + factWarn(r) + (r.invalid.length ? `<div class="warn">${r.invalid.length} citation(s) did not match a retrieved paragraph and were marked invalid.</div>` : '')
+        + `<div class="scope">${esc(r.scope.label)}</div>`;
+      $('#q').value = '';
+    } else if (mode === 'summarise') {
+      const len = $('#length').value, lenText = $('#length').selectedOptions[0].text;
+      if (file) {
+        add(`Summarise uploaded file <b>${esc(file.name)}</b> (${lenText})`, 'user');
+        wait = add('<span class="note">Reading the whole file...</span>'); btn.disabled = true;
+        const fd = new FormData(); fd.append('file', file); fd.append('length', len);
+        const url = URL.createObjectURL(file);
+        const r = await api('summarise_upload', fd, true);
+        wait.innerHTML = `<div class="note">${esc(r.title)} — this file is <b>not</b> in the collection</div>` + glance(r, url) + '<h3>Summary</h3>' + render(r.answer, r.citations, 0, url) + factWarn(r)
+          + (r.approximate_paragraphs ? '<div class="note">Note: this PDF has an unusual layout, so the ¶ numbers are page blocks, not the court’s own paragraph numbers. The page numbers are correct.</div>' : '')
+          + (r.invalid.length ? `<div class="warn">${r.invalid.length} citation(s) refer to paragraphs that do not exist.</div>` : '');
+        $('#file').value = ''; updateBanner();
+      } else {
+        if (!selected) return alert('Click a case on the left, or choose a PDF file first.');
+        add(`Summarise <b>C${selected} · ${esc(titleOf(selected))}</b> (${lenText})`, 'user');
+        wait = add('<span class="note">Reading the whole judgment...</span>'); btn.disabled = true;
+        const r = await api('summarise', { id: selected, length: len });
+        wait.innerHTML = glance(r) + '<h3>Summary</h3>' + render(r.answer, r.citations, selected) + factWarn(r) + (r.invalid.length ? `<div class="warn">${r.invalid.length} citation(s) refer to paragraphs that do not exist.</div>` : '') + (r.cached ? '<div class="note">(saved earlier, shown instantly)</div>' : '');
+      }
+    } else if (mode === 'precedents') {
+      if (!selected) return alert('Click a case on the left first.');
+      add(`Find precedents for <b>C${selected} · ${esc(titleOf(selected))}</b> among the other judgments`, 'user');
+      wait = add('<span class="note">Comparing legal questions with candidate precedents (about 30-60 seconds)...</span>'); btn.disabled = true;
+      wait.innerHTML = renderPrecedents(await api('precedents', { id: selected }));
+    } else {
+      if (!q && !file) return;
+      const fd = new FormData(); if (q) fd.append('text', q); if (file) fd.append('file', file);
+      add(q ? esc(q).slice(0, 600) + (q.length > 600 ? '…' : '') : 'Uploaded: ' + esc(file.name), 'user');
+      wait = add('<span class="note">Finding the legal questions, then comparing with stored judgments (about 1 minute)...</span>'); btn.disabled = true;
+      wait.innerHTML = renderPrecedents(await api('analyse', fd, true));
+      $('#q').value = ''; $('#file').value = ''; updateBanner();
+    }
+  } catch (err) { add(`<div class="warn">Error: ${esc(err.message)}</div>`); }
+  finally { btn.disabled = false; }
+};
+$('#q').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && mode === 'ask') { e.preventDefault(); $('#f').requestSubmit(); } });
+
+setMode('ask'); loadCases();
+</script>
+</body>
+</html>

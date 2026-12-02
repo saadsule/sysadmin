@@ -1,0 +1,600 @@
+{
+    "new_case_brief": {
+        "parties": "Petitioners v. Respondents (C.P.L.A. No. 2148 of 2024)",
+        "subject_area": "land revenue property",
+        "procedural_posture": "Petition for leave to appeal under Article 185(3) now 175-F(1)(c) of the Constitution of the Islamic Republic of Pakistan, 1973, seeking to challenge an order dated 16.04.2024 of the Peshawar High Court which dismissed the petitioners' Writ Petition in limine.",
+        "outcome": "Leave is refused and the petition is dismissed.",
+        "precedential_weight": "brief_order",
+        "weight_reason": "This is a short leave-refusal order containing brief reasoning regarding the execution of a decree and accepted property matters.",
+        "summary_one_paragraph": "The petitioners sought leave to appeal against the dismissal of their writ petition by the Peshawar High Court. The Supreme Court observed that the correct land description was determined after the award, the 70-Kanal property (Mark-C) was already upheld in favor of the petitioners by the Supreme Court and can be executed through the executing court, and the petitioners accepted that the remaining property barring the 70-Kanal out of 200-Kanal was dealt with according to law, leading to the refusal of leave.",
+        "key_facts": [
+            {
+                "fact": "A committee was notified for determination of the ownership and assessment of the compensation amount, which held a meeting on 10.12.2011 where the description of the land was found correct in terms of the meeting after the issuance of the award.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "Regarding the 70-Kanal property, findings given by the civil court were upheld by the Supreme Court in favour of the petitioners as 'Mark-C'.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The petitioners accepted that barring 70-Kanal out of 200-Kanal, the rest of the property was dealt with in accordance with law.",
+                "paras": [
+                    2
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether leave to appeal should be granted against the dismissal in limine of the petitioners' writ petition where the 70-Kanal property decree can be executed and the remaining property has been dealt with in accordance with law.",
+                "issue_type": "land_revenue_property",
+                "provisions": [
+                    "Constitution 1973 Art. 185(3)",
+                    "Constitution 1973 Art. 175-F(1)(c)"
+                ],
+                "material_facts": [
+                    "The description of the land was found correct after the award in terms of the meeting dated 10.12.2011.",
+                    "The 70-Kanal property shown in Mark-C was already declared as belonging to the petitioners by the Supreme Court upholding the civil court findings.",
+                    "The petitioners accepted that barring 70-Kanal out of 200-Kanal, the rest of the property was dealt with in accordance with law."
+                ],
+                "arguments": [],
+                "holding": "Leave is refused and the petition is dismissed.",
+                "reasoning": "The 70-Kanal property can be recovered by executing the existing decree from the executing court, and since the petitioners admitted that the rest of the 200-Kanal property (barring the 70-Kanal) was dealt with in accordance with law, no other issue remains.",
+                "applies_when": [
+                    "Where property ownership and compensation have been determined and established by prior court findings and decree execution is available."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    2,
+                    3
+                ]
+            }
+        ],
+        "principles": [
+            {
+                "principle": "A decreed property already upheld in favour of a party should be pursued through execution before the executing court rather than supplementary writ litigation when no other issues remain and the rest of the property has been dealt with in accordance with law.",
+                "paras": [
+                    2
+                ]
+            }
+        ],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.2126,
+            "text_score": 0.159,
+            "provision_score": 1,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art185(3)",
+                "constitution1973art175-f(1)(c)"
+            ]
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.1569,
+            "text_score": 0.071,
+            "provision_score": 1,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art185(3)",
+                "constitution1973art175-f(1)(c)"
+            ]
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0.1382,
+            "text_score": 0.061,
+            "provision_score": 0.396,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art185(3)"
+            ]
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.1233,
+            "text_score": 0.135,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.0885,
+            "text_score": 0.016,
+            "provision_score": 0.396,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": [
+                "constitution1973art185(3)"
+            ]
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.126,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.063,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.0588,
+            "text_score": 0.06,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against dismissal in limine of a writ petition where a 70-Kanal property decree can be executed and the rest of the property was lawfully dealt with.",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a land consolidation dispute dating back to 1966.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The matter relates to a consolidation order passed on 29.09.1966.",
+                    "in_new_case": "absent"
+                },
+                {
+                    "precedent_fact": "The petition is directed against concurrent findings recorded by courts below.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve civil petitions for leave to appeal concerning land matters."
+            ],
+            "distinctions": [
+                "The precedent deals with old consolidation proceedings and concurrent factual findings, whereas the new case involves the execution of a specific civil court decree and admitted lawful settlement of the remainder of the property."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order; deals with general deprecation of protracted consolidation litigation.",
+            "explanation": "Although both cases deal with land property disputes and originate from petitions under Article 185(3), the legal questions are entirely different. The precedent concerns challenging concurrent findings in decades-old consolidation matters, whereas the new case involves decree execution and admitted lawful settlement of the remaining land.",
+            "paras": [
+                2,
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.2126,
+                "text_score": 0.159,
+                "provision_score": 1,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art185(3)",
+                    "constitution1973art175-f(1)(c)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 9,
+                    "para_no": 2,
+                    "page": 1
+                },
+                {
+                    "case_id": 9,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against dismissal in limine where a property decree is executable and the rest of the land was lawfully dealt with.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the Member Board of Revenue's order cancelling mutation No.422 and directing parties to the civil court.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Mutation No.422 was challenged through multiple revenue rounds and civil suits resulting in rejection of plaints under Order VII Rule 11 CPC.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve land property disputes and revenue authorities."
+            ],
+            "distinctions": [
+                "The precedent addresses the finality of civil court plaints rejected under Order VII Rule 11 CPC and revenue interference with mutations, whereas the new case concerns the execution of an existing civil decree for a 70-Kanal portion."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment; addresses civil court jurisdiction versus revenue mutation cancellations.",
+            "explanation": "This case is only topically related because it discusses property disputes and revenue orders, but it focuses on the distinct issue of mutation cancellation after the rejection of plaints under Order VII Rule 11 CPC, which does not match the execution issue of the new case.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.1569,
+                "text_score": 0.071,
+                "provision_score": 1,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art185(3)",
+                    "constitution1973art175-f(1)(c)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 3,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 3,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against dismissal in limine where a property decree is executable.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in revenue consolidation matters.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The consolidation scheme was approved in 1975 with concurrent findings by revenue authorities.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions under Article 185(3) concerning land property and revenue matters."
+            ],
+            "distinctions": [
+                "The precedent specifically addresses the maintainability of writ petitions against concurrent findings of fact in long-standing consolidation schemes, which is absent in the new case."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order; deals with maintainability against concurrent findings in consolidation.",
+            "explanation": "The candidate precedent is limited to the maintainability of writ petitions against concurrent findings in land consolidation schemes. It does not address the legal questions surrounding the execution of a civil court decree for specific property.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0.1382,
+                "text_score": 0.061,
+                "provision_score": 0.396,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art185(3)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 5,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 5,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against dismissal in limine where a property decree can be executed.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the CDA Ordinance warrants substitution of prevailing market value.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land was acquired under an acquisition award with unpaid compensation leading to market reassessment claims.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve real estate and property disputes."
+            ],
+            "distinctions": [
+                "The precedent governs compulsory land acquisition, statutory valuation dates, and built-up property awards under the CDA Ordinance, whereas the new case involves a private or general property dispute where a civil decree already exists for 70-Kanals."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment; establishes principles on land acquisition compensation and valuation dates.",
+            "explanation": "While both cases touch upon property and land, the precedent deals with statutory land acquisition by the Capital Development Authority and compensation valuation rules, making it topically related only to the general subject of land.",
+            "paras": [
+                6,
+                8
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.1233,
+                "text_score": 0.135,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 2,
+                    "para_no": 6,
+                    "page": 4
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 8,
+                    "page": 5
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against dismissal in limine where a property decree can be executed.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process are entitled to regularization under the Sindh Regularization Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Respondents were contract employees seeking regularization under the Sindh Regularization Act 2013.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases originate from petitions for leave to appeal originating from Sindh or handled by the same bench."
+            ],
+            "distinctions": [
+                "The precedent relates exclusively to service law and the statutory regularization of contract employees, which bears no relation to land property ownership and decree execution.",
+                "The legal frameworks and subject matter are completely distinct."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment; interprets statutory regularization for government contract employees.",
+            "explanation": "This candidate precedent is a service law case concerning the regularization of contract employees under a specific provincial statute. It shares no legal issues or provisions with the property decree execution issue in the new case.",
+            "paras": [
+                4
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.0885,
+                "text_score": 0.016,
+                "provision_score": 0.396,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": [
+                    "constitution1973art185(3)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 1,
+                    "para_no": 4,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against dismissal in limine where a property decree can be executed.",
+            "precedent_issue": "Whether judicial officers and court staff are entitled to special judicial allowances and whether inter-provincial pay disparities violate Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The case involves claims by judicial officers and court staff for special judicial allowances and pay parity.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions adjudicated by the Supreme Court involving constitutional interpretations."
+            ],
+            "distinctions": [
+                "The precedent addresses service law, judicial independence, and salary allowances for judicial staff, whereas the new case deals with land property rights and the execution of a civil decree.",
+                "The legal questions and statutory provisions applied are entirely unrelated."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Comprehensive reasoned judgment; deals with judicial allowances, service law, and constitutional principles.",
+            "explanation": "The precedent is a major judgment on judicial service allowances and pay parity under service law. It has no bearing on the land revenue and property decree execution issues raised in the new case.",
+            "paras": [
+                33,
+                34
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.126,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 33,
+                    "page": 17
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 34,
+                    "page": 17
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against dismissal in limine where a property decree can be executed.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of posts based on parity under Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Government employees sought post upgradation based on non-discrimination with other law enforcement agencies.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions for leave to appeal challenging High Court orders."
+            ],
+            "distinctions": [
+                "The precedent focuses on service law, executive policy discretion regarding post upgradation, and Article 25 equality claims for government employees, whereas the new case concerns land ownership, compensation, and decree execution."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment; establishes rules on executive policy and upgradation of government posts.",
+            "explanation": "This candidate precedent is strictly a service law matter concerning the upgradation of government posts and executive policy discretion. It shares no legal questions, provisions, or subject matter with the property case.",
+            "paras": [
+                7,
+                8
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.063,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 12,
+                    "para_no": 7,
+                    "page": 4
+                },
+                {
+                    "case_id": 12,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether leave to appeal should be granted against dismissal in limine where a property decree can be executed.",
+            "precedent_issue": "Whether an employee continuously engaged since 1996 in work of a permanent nature is entitled to be declared a permanent workman under the Standing Orders Ordinance 1968.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "An employee filed a grievance petition under the Standing Orders Ordinance 1968 seeking permanent workman status.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions for leave to appeal under Article 185(3)."
+            ],
+            "distinctions": [
+                "The precedent deals with labor law, permanent workman status, and grievance petitions under the Standing Orders Ordinance, 1968, which is completely unrelated to land revenue property ownership and decree execution."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment; interprets labor rights and permanent workman status under the Standing Orders Ordinance.",
+            "explanation": "The precedent is a labor law decision concerning the status of a permanent workman under the Standing Orders Ordinance, 1968. It has no legal connection to the property ownership and execution issues in the new case.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.0588,
+                "text_score": 0.06,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 6,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 6,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Details regarding the nature of the civil court decree for the 70-Kanal property and any obstacles faced in its execution."
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C9, C3, C5, C2, C1, C7, C12, C6: topically related only (not a precedent).",
+    "_seconds": 8.6
+}

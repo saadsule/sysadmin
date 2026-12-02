@@ -1,0 +1,524 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "rent law",
+        "procedural_posture": "An ejectment petition filed by a landlord against a tenant under the Punjab Rented Premises Act, 2009",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The dispute is not yet decided as this is a new case description.",
+        "summary_one_paragraph": "A landlord filed an ejectment petition against a tenant for non-payment of rent for six months under the Punjab Rented Premises Act, 2009, while the tenant claims he is not a defaulter because he deposited the rent in court after the landlord refused to accept it.",
+        "key_facts": [
+            {
+                "fact": "A landlord in Lahore filed an ejectment petition against a tenant of a shop for non-payment of rent for six months under the Punjab Rented Premises Act, 2009.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The tenant claims he deposited the rent in court because the landlord refused to accept it, so he is not a defaulter.",
+                "paras": [
+                    2
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether a tenant who deposits rent in court due to the landlord's refusal to accept it constitutes a defaulter for non-payment of rent under the Punjab Rented Premises Act, 2009.",
+                "issue_type": "land_revenue_property",
+                "provisions": [
+                    "Punjab Rented Premises Act 2009"
+                ],
+                "material_facts": [
+                    "A landlord filed an ejectment petition for non-payment of rent for six months.",
+                    "The tenant deposited the rent in court because the landlord refused to accept it."
+                ],
+                "arguments": [
+                    "Landlord claims non-payment of rent for six months makes the tenant a defaulter.",
+                    "Tenant claims depositing rent in court upon landlord's refusal to accept means he is not a defaulter."
+                ],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [
+                    "Undecided"
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.1233,
+            "text_score": 0.904,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.1067,
+            "text_score": 0.558,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.0909,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.673,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0714,
+            "text_score": 0.6,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.494,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.0588,
+            "text_score": 0.355,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.0556,
+            "text_score": 0.347,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether a tenant who deposits rent in court due to the landlord's refusal to accept it constitutes a defaulter for non-payment of rent under the Punjab Rented Premises Act, 2009.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of the petitioners' writ petition where the 70-Kanal property decree can be executed.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The description of the land was found correct after the award.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both matters relate to property disputes."
+            ],
+            "distinctions": [
+                "Candidate 4 deals with the execution of a 70-Kanal property decree, whereas the new case deals with landlord-tenant rent deposit under the Punjab Rented Premises Act, 2009."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order with no direct bearing on rent default.",
+            "explanation": "This case is only topically related because it involves land property execution rather than tenant default on rent under the Punjab Rented Premises Act, 2009.",
+            "paras": [
+                2
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.1233,
+                "text_score": 0.904,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 4,
+                    "para_no": 2,
+                    "page": 1
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether a tenant who deposits rent in court due to the landlord's refusal to accept it constitutes a defaulter for non-payment of rent under the Punjab Rented Premises Act, 2009.",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings in a long-standing land consolidation dispute dating back to 1966.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The matter relates to a consolidation order passed on 29.09.1966.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve property-related litigation."
+            ],
+            "distinctions": [
+                "Candidate 9 deals with 1966 land consolidation matters and concurrent findings, whereas the new case concerns rent default and deposit in court under the Punjab Rented Premises Act, 2009."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order concerning land consolidation.",
+            "explanation": "This case is topically related to property matters but addresses an entirely different legal question regarding land consolidation.",
+            "paras": [
+                2
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.1067,
+                "text_score": 0.558,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 9,
+                    "para_no": 2,
+                    "page": 1
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether a tenant who deposits rent in court due to the landlord's refusal to accept it constitutes a defaulter for non-payment of rent under the Punjab Rented Premises Act, 2009.",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Respondent No. 3 was appointed as a daily wager working continuously for more than 14 years.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve statutory interpretation of specific provincial\/federal ordinances."
+            ],
+            "distinctions": [
+                "Candidate 6 is a service law matter concerning permanent workman status and NIRC jurisdiction, whereas the new case is a rent law matter concerning tenant default.",
+                "They arise under completely different statutory regimes."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment in service law.",
+            "explanation": "C6 is in the area of service and labour law, which has no direct legal overlap with landlord-tenant rent disputes.",
+            "paras": [
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.0909,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 6,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether a tenant who deposits rent in court due to the landlord's refusal to accept it constitutes a defaulter for non-payment of rent under the Punjab Rented Premises Act, 2009.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "FIA employees sought upgradation of posts from BPS-5 to BPS-7.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve statutory interpretation of specific enactments."
+            ],
+            "distinctions": [
+                "Candidate 12 deals with government service upgradation and executive policy, whereas the new case involves private or commercial rent disputes and tenancy default.",
+                "Different statutory provisions apply."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on service law and executive policy.",
+            "explanation": "This precedent relates exclusively to service law and constitutional equality arguments for government employees, making it topically related only.",
+            "paras": [
+                7
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.673,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 12,
+                    "para_no": 7,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether a tenant who deposits rent in court due to the landlord's refusal to accept it constitutes a defaulter for non-payment of rent under the Punjab Rented Premises Act, 2009.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat can be resolved in constitutional writ jurisdiction.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "JUI-P submitted a priority list for a women's reserved seat in the National Assembly.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve questions of jurisdiction and statutory remedies."
+            ],
+            "distinctions": [
+                "Candidate 11 deals with election law and nomination disputes for reserved seats, whereas the new case concerns rent default under the Punjab Rented Premises Act, 2009.",
+                "Different legal frameworks govern them."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment in election law.",
+            "explanation": "This candidate precedent addresses election disputes and writ jurisdiction limitations, which have no substantive overlap with rent law questions.",
+            "paras": [
+                8
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0714,
+                "text_score": 0.6,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 11,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether a tenant who deposits rent in court due to the landlord's refusal to accept it constitutes a defaulter for non-payment of rent under the Punjab Rented Premises Act, 2009.",
+            "precedent_issue": "Whether recommendations of the National Judicial Policy Making Committee possess statutory binding force, and whether judicial officers\/staff are civil servants.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Ten civil appeals challenging High Court directions regarding judicial allowances.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve statutory interpretation."
+            ],
+            "distinctions": [
+                "Candidate 7 deals with judicial allowances, service law, and constitutional independence of the judiciary, whereas the new case concerns tenant rent default under rental premises legislation."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on service law and judicial allowances.",
+            "explanation": "C7 is a comprehensive service law judgment regarding judicial staff and allowances, completely distinct from rental premises disputes.",
+            "paras": [
+                29
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.494,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 29,
+                    "page": 16
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether a tenant who deposits rent in court due to the landlord's refusal to accept it constitutes a defaulter for non-payment of rent under the Punjab Rented Premises Act, 2009.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue cancelling mutation No.422.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Mutation No.422 was executed on 10.08.2002 and later challenged before revenue authorities.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both concern immovable property disputes in Punjab."
+            ],
+            "distinctions": [
+                "Candidate 3 deals with land revenue mutations, civil court jurisdiction, and Order VII Rule 11 CPC rejection of plaints, whereas the new case involves an ejectment petition for rent default under the Punjab Rented Premises Act, 2009."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on land revenue and civil procedure.",
+            "explanation": "Although C3 deals with property in Punjab, it concerns land revenue mutations and civil procedure rather than landlord-tenant rent default.",
+            "paras": [
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.0588,
+                "text_score": 0.355,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 3,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether a tenant who deposits rent in court due to the landlord's refusal to accept it constitutes a defaulter for non-payment of rent under the Punjab Rented Premises Act, 2009.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as 'plant' or 'capital goods' under tax and customs notifications.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Import of prefabricated structures for industrial units under S.R.O. 575(I)\/2006 and Customs Act.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve interpreting specific statutory provisions."
+            ],
+            "distinctions": [
+                "Candidate 10 is a tax and fiscal customs law judgment, whereas the new case is a rent law dispute under the Punjab Rented Premises Act, 2009."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment in tax and customs law.",
+            "explanation": "C10 is entirely within the domain of tax and customs law and has no legal or subject-matter overlap with rent law.",
+            "paras": [
+                5
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.0556,
+                "text_score": 0.347,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 10,
+                    "para_no": 5,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the tenant complied with the statutory procedure for depositing rent under the Punjab Rented Premises Act, 2009.",
+        "Whether the rent was deposited within the stipulated time prescribed by law after the landlord's refusal."
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C4, C9, C6, C12, C11, C7, C3, C10: topically related only (not a precedent).",
+    "_seconds": 10.8
+}

@@ -1,0 +1,631 @@
+{
+    "new_case_brief": {
+        "parties": "Petitioners v. Ijaz Ahmad and Ansar Farooq",
+        "subject_area": "land revenue and civil procedure",
+        "procedural_posture": "Petition under Article 185(3) now 175-F(1)(c) of the Constitution of the Islamic Republic of Pakistan, 1973 seeking leave to appeal against the judgment of the Lahore High Court dated 19.11.2024.",
+        "outcome": "Leave to appeal is refused and the petition is dismissed.",
+        "precedential_weight": "reasoned_judgment",
+        "weight_reason": "The court provided specific reasoning regarding the jurisdiction of the civil court and the finality of the rejection of plaints under Order VII Rule 11 CPC.",
+        "summary_one_paragraph": "The Supreme Court dismissed the petition seeking leave to appeal against the Lahore High Court's judgment, which had set aside the Member Board of Revenue's order cancelling a land mutation and directed the parties to approach the civil court. The Supreme Court held that the civil court has the ultimate jurisdiction to determine such property matters, especially since the petitioners' previous civil suits were rejected under Order VII Rule 11 CPC and those orders had attained finality, also noting the petitioners' repetitive and wasteful litigation conduct.",
+        "key_facts": [
+            {
+                "fact": "Nasrullah was the owner of 94-1\/2 Kanal land, out of which he sold 72-Kanal land to Ijaz Ahmad and Ansar Farooq through mutation No.422 dated 10.08.2002.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "Mutation No.422 was unsuccessfully challenged multiple times by the predecessor's son and later by the petitioners (legal heirs of Nasrullah) across various revenue forums.",
+                "paras": [
+                    2,
+                    3
+                ]
+            },
+            {
+                "fact": "The petitioners filed civil suits for declaration, in which the plaints were rejected under Order VII Rule 11 CPC on 11.01.2023, and the appellate court affirmed the same on 09.03.2023, attaining finality.",
+                "paras": [
+                    3
+                ]
+            },
+            {
+                "fact": "On 25.01.2024, the Member Board of Revenue set aside mutation No.422, which was subsequently reversed by the High Court.",
+                "paras": [
+                    4
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+                "issue_type": "jurisdiction",
+                "provisions": [
+                    "Constitution of the Islamic Republic of Pakistan 1973 Art. 185(3)",
+                    "Constitution of the Islamic Republic of Pakistan 1973 Art. 175-F(1)(c)"
+                ],
+                "material_facts": [
+                    "Mutation No.422 was executed on 10.08.2002",
+                    "Plaints of civil suits filed by petitioners were rejected under Order VII Rule 11 CPC and attained finality",
+                    "Member Board of Revenue set aside mutation No.422 on 25.01.2024"
+                ],
+                "arguments": [
+                    "No reasons given in the judgment"
+                ],
+                "holding": "The High Court's judgment setting aside the Member Board of Revenue's order and directing parties to the civil court was just, legal, and required no interference.",
+                "reasoning": "The civil court has the ultimate jurisdiction to decide such property and entitlement matters, particularly where earlier civil suits resulting in rejection of plaints under Order VII Rule 11 CPC had attained finality as past and closed transactions, and the petitioners had approached courts multiple times without result.",
+                "applies_when": [
+                    "When revenue authorities interfere with mutations after civil court rejections of plaints regarding the same matter have attained finality"
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    3,
+                    4,
+                    5,
+                    6
+                ]
+            }
+        ],
+        "principles": [
+            {
+                "principle": "The civil court possesses the ultimate jurisdiction to determine matters of property entitlement.",
+                "paras": [
+                    4
+                ]
+            }
+        ],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.148,
+            "text_score": 0.055,
+            "provision_score": 1,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art185(3)",
+                "constitution1973art175-f(1)(c)"
+            ]
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.1343,
+            "text_score": 0.018,
+            "provision_score": 1,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art185(3)",
+                "constitution1973art175-f(1)(c)"
+            ]
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0.1313,
+            "text_score": 0.036,
+            "provision_score": 0.396,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art185(3)"
+            ]
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.1169,
+            "text_score": 0.081,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.1067,
+            "text_score": 0.056,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0988,
+            "text_score": 0.049,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0909,
+            "text_score": 0.136,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.0885,
+            "text_score": 0.011,
+            "provision_score": 0.396,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": [
+                "constitution1973art185(3)"
+            ]
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 2,
+            "label": "distinguishable",
+            "new_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "precedent_issue": "Whether the alternative remedies and general recourse to civil suits directed by the High Court conform to the scheme of the Capital Development Authority Ordinance, 1960.",
+            "same_legal_question": "analogous",
+            "provision_match": "related provision (Civil Procedure Code 1908 s. 9)",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "High Court directed general recourse to civil suits without regard to statutory bars or specific causes of action.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Civil suits cannot be prescribed as a general appellate remedy, and civil court jurisdiction remains subject to statutory bars or established finality.",
+                    "paras": [
+                        16
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve the proper scope of civil court jurisdiction and remedies in property disputes.",
+                "Both examine whether general or inappropriate resort to courts is warranted when matters have already attained finality or require specific adjudication."
+            ],
+            "distinctions": [
+                "C2 arises under the Capital Development Authority Ordinance, 1960 concerning land acquisition and built-up property awards, whereas the new case arises under general land revenue and civil procedure concerning a sale mutation and rejected civil plaints."
+            ],
+            "supporting_quote": "Civil suits cannot, however, be prescribed as a general appellate remedy, nor can their outcome or consequential benefits be predetermined.",
+            "weight_note": "Reasoned judgment from the Supreme Court carrying strong precedential weight on the limitations of prescribing civil suits and respecting finality.",
+            "explanation": "C2 provides analogous reasoning regarding the limits of directing parties to civil proceedings when matters have concluded or when statutory frameworks apply. The principle that civil suits cannot be used as an unstructured appellate mechanism carries over to guide the assessment of directing parties back to court after civil plaints have already been rejected under Order VII Rule 11 CPC.",
+            "paras": [
+                16
+            ],
+            "quote_verified": true,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.1169,
+                "text_score": 0.081,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 2,
+                    "para_no": 16,
+                    "page": 8
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 2,
+                "quote_is": "legal_rule_or_holding",
+                "rule_would_decide_new_question": "partly",
+                "shared_only_a_theme": false,
+                "verdict": "distinguishable",
+                "reason": "This quote only explains that civil suits are not a general appeal method, which does not directly answer whether the High Court was wrong to send these specific parties to a civil court."
+            },
+            "original_label": "applicable_by_analogy",
+            "adjusted_reason": "Changed by a second, independent check: This quote only explains that civil suits are not a general appeal method, which does not directly answer whether the High Court was wrong to send these specific parties to a civil court."
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of the petitioners' writ petition where the 70-Kanal property decree can be executed and the remaining property has been dealt with in accordance with law.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A decreed property already upheld in favour of a party should be pursued through execution",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases relate to land property disputes.",
+                "Both involve petitions under Article 185(3) of the Constitution."
+            ],
+            "distinctions": [
+                "C4 deals with the execution of an existing judicial decree for 70 Kanals, whereas the new case deals with the cancellation of a mutation and finality of civil suits whose plaints were rejected under Order VII Rule 11 CPC."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order refusing leave; does not set a detailed ratio on civil court jurisdiction following rejection of plaints under Order VII Rule 11 CPC.",
+            "explanation": "Although both cases involve land property, C4 deals with executing a final court decree and admitted property division, whereas the new case concerns the effect of rejected plaints under Order VII Rule 11 CPC on a revenue mutation. Therefore, it is only topically related.",
+            "paras": [
+                2,
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.148,
+                "text_score": 0.055,
+                "provision_score": 1,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art185(3)",
+                    "constitution1973art175-f(1)(c)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 4,
+                    "para_no": 2,
+                    "page": 1
+                },
+                {
+                    "case_id": 4,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The matter relates to a consolidation order passed on 29.09.1966.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve long-standing revenue department disputes.",
+                "Both involve petitions originating from Lahore High Court orders."
+            ],
+            "distinctions": [
+                "C9 deals with a 1966 land consolidation scheme and concurrent findings of revenue authorities, whereas the new case concerns a sale mutation (mutation No. 422) and the finality of civil suits dismissed under Order VII Rule 11 CPC."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order refusing leave; deprecation of old consolidation litigation does not constitute a rule governing mutation disputes and civil suit rejections.",
+            "explanation": "C9 addresses old land consolidation matters and challenges to concurrent findings, which is a different legal question from the effect of civil plaints rejected under Order VII Rule 11 CPC on a revenue mutation. Thus, it is topically related only.",
+            "paras": [
+                2,
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.1343,
+                "text_score": 0.018,
+                "provision_score": 1,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art185(3)",
+                    "constitution1973art175-f(1)(c)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 9,
+                    "para_no": 2,
+                    "page": 1
+                },
+                {
+                    "case_id": 9,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The consolidation scheme was approved in 1975.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve revenue matters and orders passed by the Member Board of Revenue.",
+                "Both involve challenges to High Court orders in writ petitions."
+            ],
+            "distinctions": [
+                "C5 focuses strictly on the maintainability of writ petitions against concurrent findings in revenue consolidation schemes, whereas the new case involves a sale mutation and the conclusive effect of civil plaints rejected under Order VII Rule 11 CPC."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order refusing leave; deals specifically with revenue consolidation findings rather than the civil court entitlement and rejected plaints present in the new case.",
+            "explanation": "C5 is concerned with the maintainability of writ petitions against concurrent findings of fact in land consolidation proceedings. The new case does not involve land consolidation but rather a sale mutation and prior civil suit rejections, making this candidate only topically related.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0.1313,
+                "text_score": 0.036,
+                "provision_score": 0.396,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art185(3)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 5,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 5,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "An employee continued to work without breaks against a job of a permanent nature under the Standing Orders Ordinance 1968.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both are judgments authored by Justice Ali Baqar Najafi.",
+                "Both involve petitions seeking leave to appeal under Article 185(3) \/ 175-F(1)(c) of the Constitution."
+            ],
+            "distinctions": [
+                "C6 is an employment and labor law case concerning daily wagers and the Standing Orders Ordinance, 1968, whereas the new case is a land revenue and civil procedure dispute regarding property mutations and rejected civil plaints."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but entirely confined to service and labor law, offering no applicable legal rule for land revenue mutations.",
+            "explanation": "C6 belongs to service and labor law, specifically addressing permanent workman status under the Standing Orders Ordinance, 1968. It shares no legal questions or statutory provisions with the land revenue dispute in the new case and is therefore only topically related.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.1067,
+                "text_score": 0.056,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 6,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 6,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A dispute regarding the validity of a nomination for a reserved seat in the National Assembly under the Elections Act 2017.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases discuss the proper forum for resolving disputed questions of fact and the limits of exercising jurisdiction.",
+                "Both involve constitutional petitions challenging High Court orders."
+            ],
+            "distinctions": [
+                "C11 is an election law case governing National Assembly reserved seats and the exclusive jurisdiction of Election Tribunals under Article 225, whereas the new case involves land revenue mutations and civil suit plaints rejected under Order VII Rule 11 CPC."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but strictly limited to electoral disputes and Article 225 of the Constitution.",
+            "explanation": "C11 deals exclusively with election law, nomination papers for reserved seats, and the application of Article 225 of the Constitution. It does not establish any legal rule applicable to property mutations or civil court rejections under Order VII Rule 11 CPC, making it topically related only.",
+            "paras": [
+                5,
+                8
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0988,
+                "text_score": 0.049,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 11,
+                    "para_no": 5,
+                    "page": 2
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "precedent_issue": "Whether the recommendations of the National Judicial Policy Making Committee (NJPMC) possess statutory binding force and can be enforced through the writ jurisdiction of the High Court.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Litigants sought to enforce aspirational targets or pay parity recommendations issued by the NJPMC through judicial writ proceedings.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve civil appeals or petitions examining the limits of judicial intervention and High Court powers.",
+                "Both touch upon the separation of powers and statutory interpretation."
+            ],
+            "distinctions": [
+                "C7 addresses judicial allowances, service law, and the binding nature of NJPMC policy recommendations, whereas the new case concerns land revenue mutations and the finality of civil suits under Order VII Rule 11 CPC."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but pertains entirely to service law, judicial allowances, and administrative autonomy of provinces rather than land revenue or civil procedure.",
+            "explanation": "C7 deals with service law entitlements, judicial allowances, and inter-provincial pay parity under Article 25. It shares no legal questions or provisions with the property mutation dispute in the new case and is therefore only topically related.",
+            "paras": [
+                29,
+                33
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0909,
+                "text_score": 0.136,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 29,
+                    "page": 16
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 33,
+                    "page": 17
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "precedent_issue": "Whether contract employees who were appointed through a competitive process and whose positions were converted to sanctioned regular posts for running computerized land records are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Contract employees sought regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both judgments were authored by Justice Ali Baqar Najafi.",
+                "Both touch upon land record administration contexts (computerized land records vs. revenue mutation)."
+            ],
+            "distinctions": [
+                "C1 is a service law case concerning the regularization of contract employees under a specific provincial statute, whereas the new case is a property dispute involving a sale mutation and the finality of civil suits."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but strictly confined to employee regularization under specific provincial legislation.",
+            "explanation": "C1 concerns service law and the regularization of contractual employees in the Board of Revenue under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013. It does not address property title, mutations, or civil suit rejections, making it topically related only.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.0885,
+                "text_score": 0.011,
+                "provision_score": 0.396,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": [
+                    "constitution1973art185(3)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 1,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 1,
+                    "para_no": 4,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the civil suits whose plaints were rejected under Order VII Rule 11 CPC were filed by the petitioners or their predecessors-in-interest for the cancellation of mutation No. 422.",
+        "Whether the grounds taken in the civil suits were identical to the grounds raised before the Member Board of Revenue."
+    ],
+    "overall": "Final labels after quote verification - C2: distinguishable; C4, C9, C5, C6, C11, C7, C1: topically related only (not a precedent).",
+    "_seconds": 13.5
+}

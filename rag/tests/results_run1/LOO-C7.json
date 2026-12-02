@@ -1,0 +1,758 @@
+{
+    "new_case_brief": {
+        "parties": "Province of Sindh v. Judicial Officers and Staff of District Judiciary and High Court Establishment",
+        "subject_area": "service law",
+        "procedural_posture": "Ten civil appeals arising out of five judgments and orders passed by the High Court of Sindh challenging directions regarding judicial allowances, service benefits, and infrastructure for the judiciary.",
+        "outcome": "The civil appeals are disposed of; the High Court's directions granting special judicial allowance equal to three times initial pay to the subordinate judiciary, special courts, and Advocate-General staff are set aside as judicial overreach, while the 1.5 times special allowance for High Court staff is upheld, and future budgetary mechanisms and legislative recommendations are prescribed.",
+        "precedential_weight": "reasoned_judgment",
+        "weight_reason": "The court provided extensive legal analysis regarding the constitutional independence of the judiciary, the status of subordinate judiciary staff as civil servants, the non-binding nature of National Judicial Policy Making Committee recommendations, and the scope of provincial autonomy under the 18th Constitutional Amendment.",
+        "summary_one_paragraph": "Ten civil appeals were brought by the Province of Sindh and federal authorities against judgments of the High Court of Sindh that had ordered various judicial allowances, service parity with other provinces, and infrastructural measures for the subordinate judiciary, High Court staff, Advocate-General's office, and special courts. The Federal Constitutional Court held that since judicial officers and staff of the subordinate judiciary currently remain civil servants under the Sindh Civil Servants Act 1973, their pay and allowances are within the executive domain of the provincial government, rendering the High Court's direction to pay three times initial pay as judicial overreach. However, the Court protected past payments from recovery, upheld the negotiated 1.5 times special allowance for High Court staff under Rule 15 of the High Court Establishment Rules 2006, set aside allowances for Advocate-General and special court staff, recommended that the provincial government enact legislation to completely separate the judiciary from the executive in accordance with Articles 175(3) and 203, and laid down a consultative framework for the annual judicial budget.",
+        "key_facts": [
+            {
+                "fact": "The High Court of Sindh passed a common judgment on 24.05.2011 directing the extension of a Special Judicial Allowance equal to three times the initial basic pay scale of 2008 to judicial officers, district judiciary staff, and staff of federal special courts and tribunals within Sindh.",
+                "paras": [
+                    2,
+                    3
+                ]
+            },
+            {
+                "fact": "The Government of Sindh issued notifications implementing allowances conditionally and subject to the final outcome of appeals before the Supreme Court and this Court.",
+                "paras": [
+                    19
+                ]
+            },
+            {
+                "fact": "A meeting of stakeholders on 19.05.2018 led to a consensus formula revising the Special Judicial Allowance to one initial basic pay of the current scale plus 50% of the running basic pay, which was approved by the Chief Minister on 25.05.2018 subject to the outcome of pending appeals.",
+                "paras": [
+                    14,
+                    99,
+                    100
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the recommendations of the National Judicial Policy Making Committee (NJPMC) possess statutory binding force and can be enforced through the writ jurisdiction of the High Court.",
+                "issue_type": "interpretation_of_statute",
+                "provisions": [
+                    "Law and Justice Commission of Pakistan Ordinance 1979 s. 6",
+                    "National Judicial (Policy Making) Committee Ordinance 2002 s. 4"
+                ],
+                "material_facts": [
+                    "The High Court relied on NJPMC recommendations and the National Judicial Policy 2009 to mandate parity in salaries and allowances for judicial officers across provinces."
+                ],
+                "arguments": [
+                    "Respondents argued that NJPMC recommendations possess legal force and cannot be disregarded by the Executive.",
+                    "Appellants argued that policy matters and financial allocations are within the executive and legislative domain."
+                ],
+                "holding": "No, the recommendations of the NJPMC are ideals and policy aspirations without legally binding force and cannot be enforced through writ jurisdiction.",
+                "reasoning": "The Ordinance establishing the NJPMC provides no mechanism or sanctions for breach of its recommendations under section 4(c), indicating a legislative intent not to make them legally binding or enforceable.",
+                "applies_when": [
+                    "When litigants seek to enforce aspirational targets or pay parity recommendations issued by the NJPMC through judicial writ proceedings."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    23,
+                    24,
+                    29
+                ]
+            },
+            {
+                "question": "Whether disparities in pay and allowances of judicial officers and staff between different provinces constitute unconstitutional discrimination under Article 25 of the Constitution.",
+                "issue_type": "constitutional_validity",
+                "provisions": [
+                    "Constitution 1973 Art. 25"
+                ],
+                "material_facts": [
+                    "The Government of Punjab independently notified a special judicial allowance equal to three times substantive pay for its judicial officers, leading Sindh employees to claim parity to avoid inter-provincial discrimination."
+                ],
+                "arguments": [
+                    "Employees contended that performing similar judicial functions across Pakistan entitles them to uniform salaries and allowances without inter-provincial discrimination.",
+                    "The Province of Sindh argued that financial resources, budgetary priorities, and provincial autonomy permit differential pay structures."
+                ],
+                "holding": "No, a decision by one province to pay higher allowances does not bind other provinces or constitute unconstitutional discrimination under Article 25, given enhanced provincial autonomy post-18th Amendment.",
+                "reasoning": "Each province is empowered to make independent financial decisions based on its wealth, economic circumstances, and regional priorities such as health and education.",
+                "applies_when": [
+                    "When employees of one province claim salary or allowance parity with counterparts in another province based on Article 25."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    32,
+                    33,
+                    34,
+                    35
+                ]
+            },
+            {
+                "question": "Whether judicial officers and the staff of the district judiciary in Sindh are civil servants whose pay and allowances are governed by the Sindh Civil Servants Act 1973.",
+                "issue_type": "service_law_entitlement",
+                "provisions": [
+                    "Constitution 1973 Art. 175(3)",
+                    "Constitution 1973 Art. 203",
+                    "Constitution 1973 Art. 240",
+                    "Sindh Civil Servants Act 1973 s. 18, 20, 26"
+                ],
+                "material_facts": [
+                    "Judicial officers and staff of the subordinate judiciary in Sindh derive their service rules from enactments traceable to the Sindh Civil Servants Act 1973, while constitutional provisions mandate separation of powers."
+                ],
+                "arguments": [
+                    "The Province of Sindh argued that subordinate judiciary personnel are civil servants whose emoluments fall under executive rule-making authority.",
+                    "Employees argued that judicial independence places their terms and conditions exclusively under the supervision of the High Court."
+                ],
+                "holding": "Yes, as the law currently stands, the judges and staff of the subordinate judiciary remain civil servants under the Sindh Civil Servants Act 1973 in terms of pay, allowances, and benefits.",
+                "reasoning": "Although the constitution mandates separation of powers under Articles 175(3) and 203, the existing statutory framework relies on rules framed under the provincial civil service law, leaving pay determination with the executive until the provincial legislature enacts a distinct statutory regime for the judiciary.",
+                "applies_when": [
+                    "When determining the administrative competence of the executive versus the judiciary over pay and allowances of subordinate court personnel prior to specific judicial service legislation."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    39,
+                    44,
+                    61,
+                    62
+                ]
+            },
+            {
+                "question": "Whether officers and servants of the establishment of the High Court of Sindh are civil servants subject to the Sindh Civil Servants Act 1973.",
+                "issue_type": "service_law_entitlement",
+                "provisions": [
+                    "Constitution 1973 Art. 208",
+                    "High Court Establishment (Appointment and Conditions of Service) Rules 2006 r. 15"
+                ],
+                "material_facts": [
+                    "High Court establishment employees are governed by rules framed under Article 208 of the Constitution by the High Court with the Governor's approval."
+                ],
+                "arguments": [
+                    "Appellants argued that financial disbursements remain subject to executive budgetary control.",
+                    "Respondents maintained that High Court establishment employees operate under constitutional court rules distinct from civil servants."
+                ],
+                "holding": "No, officers and servants of the establishment of constitutional courts do not fall within the category of civil servants as defined in the Sindh Civil Servants Act 1973.",
+                "reasoning": "Their terms and conditions are governed by rules framed under Article 208 of the Constitution, and Rule 15 of the High Court Establishment Rules 2006 empowers the Chief Justice to grant special allowances keeping in view the nature of services performed.",
+                "applies_when": [
+                    "When determining the legal classification and governing rules for employees of constitutional superior courts."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    71,
+                    72,
+                    73,
+                    77
+                ]
+            },
+            {
+                "question": "Whether staff of the Office of the Advocate-General Sindh and federal special courts functioning in the province are entitled to special judicial allowances by claiming parity with federal or other provincial counterparts.",
+                "issue_type": "service_law_entitlement",
+                "provisions": [
+                    "Constitution 1973 Art. 25",
+                    "Sindh Civil Servants Act 1973"
+                ],
+                "material_facts": [
+                    "Staff of the Advocate-General's office and federal special courts sought judicial and utility allowances based on comparisons with the Attorney-General's office or Punjab counterparts."
+                ],
+                "arguments": [
+                    "Employees argued they perform similar functions and suffer discrimination under Article 25.",
+                    "The Government argued they are ordinary civil servants governed by provincial budgetary constraints."
+                ],
+                "holding": "No, staff of the Advocate-General's office and federal special courts are civil servants whose pay and allowances are not legally required to match other jurisdictions under Article 25, and the High Court's directions granting them special allowances are set aside.",
+                "reasoning": "Inter-provincial discrimination claims cannot override provincial autonomy and individual provincial budgetary capacities.",
+                "applies_when": [
+                    "When provincial civil servants in auxiliary legal offices claim salary parity with federal or other provincial establishments."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    82,
+                    83,
+                    84,
+                    85
+                ]
+            },
+            {
+                "question": "Whether employees who received special judicial allowances pursuant to interim orders or conditional consent orders can be subjected to recovery or set-off upon the setting aside of the High Court judgment.",
+                "issue_type": "procedure",
+                "provisions": [
+                    "Code of Criminal Procedure 1898 s. 164"
+                ],
+                "material_facts": [
+                    "Employees received special judicial allowances for approximately 15 years under conditional government notifications and court orders tied to the outcome of appeals.",
+                    "argumentssibs_or_args_not_provided_separately_in_text"
+                ],
+                "arguments": [
+                    "Appellants sought recovery of payments made under set-aside orders.",
+                    "Respondents argued they received payments through no fault of their own and should not be penalized."
+                ],
+                "holding": "No, in no case shall the Government of Sindh demand repayment of any allowance already paid to the judges, subordinate judiciary staff, Advocate-General staff, or special court staff, nor set off the same against future pay.",
+                "reasoning": "Recipients received the payments through no fault of their own and relied on court orders; forcing repayment would exert improper executive pressure on the judiciary, violating judicial independence.",
+                "applies_when": [
+                    "When public employees face financial recovery after long-term receipt of allowances under court orders subsequently reversed on appeal."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    70,
+                    86
+                ]
+            }
+        ],
+        "principles": [
+            {
+                "principle": "Financial independence of the judiciary is an essential component of judicial independence under Articles 175(3) and 203 of the Constitution, but it is not absolute and must be balanced with fiscal prudence, reasonable justification, and the province's overall economic constraints and budgetary priorities.",
+                "paras": [
+                    51,
+                    93,
+                    95
+                ]
+            },
+            {
+                "principle": "A decision by one province to grant higher pay or allowances to its judicial officers or staff does not bind other provinces or create unconstitutional inter-provincial discrimination under Article 25, as each province exercises independent fiscal powers under the constitutional framework of provincial autonomy.",
+                "paras": [
+                    33,
+                    34,
+                    35
+                ]
+            },
+            {
+                "principle": "Consent orders entered into by the executive under the shadow of contempt proceedings or duress are conditional, not genuine, and do not bind the government if made subject to the final outcome of pending appeals.",
+                "paras": [
+                    20,
+                    21
+                ]
+            }
+        ],
+        "authorities": [
+            {
+                "name_or_citation": "Sharaf Faridi v Federation of Pakistan (PLD 1989 Karachi 404)",
+                "treatment": "relied_on",
+                "paras": [
+                    4,
+                    41,
+                    49
+                ]
+            },
+            {
+                "name_or_citation": "Government of Balochistan v Azizullah Memon (PLD 1993 SC 341)",
+                "treatment": "relied_on",
+                "paras": [
+                    4,
+                    48,
+                    52
+                ]
+            },
+            {
+                "name_or_citation": "Government of Sindh v Sharaf Faridi (PLD 1994 SC 105)",
+                "treatment": "relied_on",
+                "paras": [
+                    15,
+                    41,
+                    47
+                ]
+            },
+            {
+                "name_or_citation": "Province of Sindh v Rasheed A. Rizvi (PLD 2012 SC 649)",
+                "treatment": "relied_on",
+                "paras": [
+                    15,
+                    50,
+                    52
+                ]
+            },
+            {
+                "name_or_citation": "Government of the Punjab v Ch. Abdul Sattar Hans (2015 SCMR 915)",
+                "treatment": "followed",
+                "paras": [
+                    35
+                ]
+            },
+            {
+                "name_or_citation": "Riaz Ali Zaidi v Government of Punjab (PLD 2015 Lah 463)",
+                "treatment": "followed",
+                "paras": [
+                    94,
+                    99
+                ]
+            },
+            {
+                "name_or_citation": "Syed Wajih-ul-Hasan v Muhammed Khalid Alvi (2010 PLC (CS) 1308)",
+                "treatment": "not_followed",
+                "paras": [
+                    29
+                ]
+            }
+        ]
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.2164,
+            "text_score": 0.233,
+            "provision_score": 0.071,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art25"
+            ]
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.1569,
+            "text_score": 0.096,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.1514,
+            "text_score": 0.088,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.1233,
+            "text_score": 0.096,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0988,
+            "text_score": 0.058,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 8,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.075,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.061,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0.0556,
+            "text_score": 0.045,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether disparities in pay and allowances of judicial officers and staff between different provinces constitute unconstitutional discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution when other police and security organizations have been granted such upgradations.",
+            "same_legal_question": "different",
+            "provision_match": "Both involve Article 25 of the Constitution, but apply it to completely different service groups (judiciary\/auxiliary legal staff versus Federal Investigation Agency law enforcement personnel).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Claim for upgradation by Federal Investigation Agency personnel comparing themselves with other law enforcement agencies.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve claims of discrimination and equality under Article 25 of the Constitution in a service law context."
+            ],
+            "distinctions": [
+                "The new case deals with judicial officers, subordinate court staff, and special court personnel claiming inter-provincial pay parity, whereas the precedent deals with specialized federal agency employees seeking post upgradation."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment of the Supreme Court, but addresses a completely different service sector and legal question.",
+            "explanation": "Although both cases discuss Article 25 equality principles in public service, the precedent deals specifically with the Federal Investigation Agency and post upgradation policies rather than judicial allowances and inter-provincial salary parity for court staff.",
+            "paras": [
+                8
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.2164,
+                "text_score": 0.233,
+                "provision_score": 0.071,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art25"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 12,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether judicial officers and the staff of the district judiciary in Sindh are civil servants whose pay and allowances are governed by the Sindh Civil Servants Act 1973.",
+            "precedent_issue": "Whether contract employees who were appointed through a competitive process and whose positions were converted to sanctioned regular posts for running computerized land records are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "Both touch upon Sindh provincial service laws, but the precedent interprets the Sindh (Regularization of Adhoc and Contract Employees) Act 2013, whereas the new case interprets the Sindh Civil Servants Act 1973 and constitutional provisions regarding judicial independence.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Contract employees seeking regularization under a specific regularization statute.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both are service law matters originating from the Province of Sindh."
+            ],
+            "distinctions": [
+                "The precedent addresses contractual land record project employees seeking statutory regularization, whereas the new case addresses the fundamental service classification of judicial officers and court staff.",
+                "Different provincial statutes are being interpreted."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals with an entirely different statutory mechanism (regularization of contract project employees).",
+            "explanation": "This case is topically related because it involves Sindh service law, but it answers a completely different legal question concerning contractual project employees rather than the constitutional and statutory status of the judiciary.",
+            "paras": [
+                4
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.1569,
+                "text_score": 0.096,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 1,
+                    "para_no": 4,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether employees who received special judicial allowances pursuant to interim orders or conditional consent orders can be subjected to recovery or set-off upon the setting aside of the High Court judgment.",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968",
+            "same_legal_question": "different",
+            "provision_match": "No common statutory provision; the precedent interprets labour laws (Standing Orders Ordinance 1968 and Industrial Relations Act), whereas the new case involves judicial allowances and the equitable protection against recovery of payments received under court orders.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A daily-wage workman seeking permanent status after long-term service under labour legislation.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve long-serving personnel seeking financial or status recognition from an employer."
+            ],
+            "distinctions": [
+                "The precedent is a labour law dispute concerning daily wagers and permanent worker status, whereas the new case is a constitutional service matter regarding recovery of judicial allowances paid under interim court orders.",
+                "The legal principles governing labour rights and industrial standing orders do not apply to judicial and civil service remuneration."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but arises in a distinct branch of law (labour law versus judicial service law).",
+            "explanation": "The precedent relates to labour jurisprudence under the Standing Orders Ordinance and has no legal overlap with the question of recovering judicial allowances paid under interim orders.",
+            "paras": [
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.1514,
+                "text_score": 0.088,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 6,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether the recommendations of the National Judicial Policy Making Committee (NJPMC) possess statutory binding force and can be enforced through the writ jurisdiction of the High Court.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; the precedent interprets election laws and Article 225 of the Constitution, whereas the new case interprets the Law and Justice Commission Ordinance 1979 and NJPMC Ordinance 2002.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A dispute over the nomination and election of a candidate to a reserved parliamentary seat.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases discuss the limits of constitutional writ jurisdiction under Article 199 (or equivalent) when dealing with non-judicial or specialized administrative bodies."
+            ],
+            "distinctions": [
+                "The precedent specifically governs electoral disputes and the exclusive mandate of Election Tribunals under Article 225, whereas the new case examines whether policy recommendations of the judicial policy-making committee have binding statutory force.",
+                "Different constitutional and statutory regimes are at issue."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but restricted entirely to election law and parliamentary reserved seats.",
+            "explanation": "Although both touch upon the proper scope of constitutional writ jurisdiction, the precedent is strictly an election law case concerning parliamentary seats and does not address the legal force of NJPMC policy recommendations.",
+            "paras": [
+                8
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.1233,
+                "text_score": 0.096,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 11,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein without lawful modification of the award.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein without lawful modification of the award.",
+            "same_legal_question": "identical",
+            "provision_match": "Different statutory framework (Capital Development Authority Ordinance 1960 versus service and fiscal laws of Sindh).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land acquisition award under the CDA Ordinance remaining unpaid or delayed over a long period.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases deal with the legal consequences of long-term administrative delay in satisfying financial entitlements."
+            ],
+            "distinctions": [
+                "The precedent governs land acquisition and property valuation under the Capital Development Authority Ordinance, 1960, whereas the new case governs judicial service pay, allowances, and civil service laws in Sindh.",
+                "The legal rules regarding land compensation valuation dates do not transfer to public service salary and allowance disputes."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment of the Supreme Court, but applies exclusively to land acquisition and development law.",
+            "explanation": "Even though C2 addresses the effect of long delays on financial awards, it is rooted entirely in land acquisition and CDA property laws, making it topically related only to a property valuation issue rather than judicial service benefits.",
+            "paras": [
+                10
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0988,
+                "text_score": 0.058,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 2,
+                    "para_no": 10,
+                    "page": 6
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 8,
+            "label": "topically_related_only",
+            "new_issue": "Whether provincial infrastructure development cesses imposed on goods entering or leaving a province from or for outside Pakistan fall within provincial legislative competence or encroach upon Parliament's exclusive authority over imports, exports, and interprovincial trade.",
+            "precedent_issue": "Whether provincial infrastructure development cesses imposed on goods entering or leaving a province from or for outside Pakistan fall within provincial legislative competence or encroach upon Parliament's exclusive authority over imports, exports, and interprovincial trade.",
+            "same_legal_question": "identical",
+            "provision_match": "Different statutory framework (provincial infrastructure development cess statutes versus service law and judicial allowances).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Provincial levy imposed on international movement of goods under fiscal statutes.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve provincial fiscal or financial enactments enacted by the Province of Sindh or other provinces."
+            ],
+            "distinctions": [
+                "The precedent addresses constitutional legislative competence and pith and substance regarding tax\/cess legislation under the Federal Legislative List, whereas the new case deals with service law, judicial pay scales, and administrative allowances.",
+                "There is no shared legal rule or test that transfers from tax legislative competence to judicial service entitlements."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Authoritative reasoned judgment of the Supreme Court, but restricted entirely to tax and fiscal legislative competence.",
+            "explanation": "Although both involve provincial enactments (including Sindh statutes), C8 is a major tax case concerning legislative competence over import cesses and has no bearing on service law or judicial allowances.",
+            "paras": [
+                9
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval": {
+                "case_id": 8,
+                "title": "C.A. No. 80 of 2020 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.075,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 8,
+                    "para_no": 9,
+                    "page": 50
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether officers and servants of the establishment of the High Court of Sindh are civil servants subject to the Sindh Civil Servants Act 1973.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as 'plant', 'capital goods' or 'capital equipment' under S.R.O. 575(I)\/2006, the Special Economic Zones Act, 2012, and related fiscal notifications, and whether mechanical integration with production machinery can be required without statutory authority.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; candidate 10 interprets customs tariffs, S.R.O.s, and the Special Economic Zones Act 2012, whereas the new case interprets Article 208 of the Constitution and High Court Establishment Rules.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Import of prefabricated structures for industrial units claiming tax concessions under fiscal S.R.O.s.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve statutory interpretation of specific legislative and administrative instruments."
+            ],
+            "distinctions": [
+                "The precedent relates to customs tax exemptions and industrial plant classification, whereas the new case relates to the constitutional status and service rules of High Court establishment employees under Article 208.",
+                "The legal principles governing fiscal exemptions and machinery classification do not apply to constitutional court establishment rules."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment of the Supreme Court, but confined exclusively to tax and customs law.",
+            "explanation": "C10 is purely a tax and customs case concerning industrial plant exemptions and has no legal connection to the service law status of High Court establishment employees.",
+            "paras": [
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.061,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 10,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "same_legal_question": "identical",
+            "provision_match": "Different legal domain (revenue consolidation laws versus judicial service law and executive allowances).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Challenge to concurrent findings of revenue authorities in a land consolidation scheme.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve the exercise of constitutional writ jurisdiction by High Courts."
+            ],
+            "distinctions": [
+                "The precedent addresses land revenue consolidation proceedings and concurrent findings of fact by revenue tribunals, whereas the new case addresses judicial allowances, executive powers over service structures, and statutory interpretation of service acts.",
+                "The rule against interfering with concurrent factual findings in revenue consolidation does not govern pure questions of statutory and constitutional interpretation regarding judicial salaries."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order with low precedential weight, limited strictly to revenue consolidation disputes.",
+            "explanation": "C5 is a brief order dealing with land revenue consolidation and the maintainability of writ petitions against concurrent revenue findings, which does not govern the service law issues in the new case.",
+            "paras": [
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0.0556,
+                "text_score": 0.045,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 5,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Specific statutory amendments or rules enacted by the Sindh provincial legislature regarding judicial service structures subsequent to the impugned judgments."
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C12, C1, C6, C11, C2, C8, C10, C5: topically related only (not a precedent).",
+    "_seconds": 10.6
+}

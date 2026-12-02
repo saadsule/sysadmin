@@ -1,0 +1,451 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "civil",
+        "procedural_posture": "A citizen complaining about a neighbour's tree damaging his boundary wall.",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "Undecided dispute described in the text.",
+        "summary_one_paragraph": "A citizen complains that his neighbour planted a tree whose roots damaged his boundary wall, and wants the neighbour to pay for the repair.",
+        "key_facts": [
+            {
+                "fact": "A citizen complains that his neighbour planted a tree whose roots damaged his boundary wall.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "He wants the neighbour to pay for the repair.",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether a neighbour is liable to pay for the repair of a boundary wall damaged by the roots of a tree planted by them.",
+                "issue_type": "other",
+                "provisions": [],
+                "material_facts": [
+                    "A citizen's neighbour planted a tree whose roots damaged his boundary wall.",
+                    "The citizen wants the neighbour to pay for the repair."
+                ],
+                "arguments": [],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment.",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    3
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.0909,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0833,
+            "text_score": 0.96,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.462,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.0714,
+            "text_score": 0.362,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.04,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether a neighbour is liable to pay for the repair of a boundary wall damaged by the roots of a tree planted by them.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as 'plant', 'capital goods' or 'capital equipment' under fiscal laws.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Import of prefabricated structures for industrial units under customs and fiscal laws.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve a dispute about property or assets causing loss or requiring legal classification."
+            ],
+            "distinctions": [
+                "C10 is a tax and customs case regarding industrial capital goods, whereas the new case is a civil dispute about property damage caused by tree roots."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but entirely irrelevant to civil property tort law regarding tree roots.",
+            "explanation": "This tax case deals with the definition of industrial plant and equipment under customs notifications, which has no legal connection to a civil dispute over a boundary wall damaged by tree roots.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.0909,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether a neighbour is liable to pay for the repair of a boundary wall damaged by the roots of a tree planted by them.",
+            "precedent_issue": "Whether judicial officers and court staff are entitled to special judicial allowances and whether inter-provincial pay disparities violate Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Government employees seeking special judicial allowances and salary parity.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve civil or public law disputes concerning financial claims."
+            ],
+            "distinctions": [
+                "C7 concerns service law, judicial allowances, and constitutional equality, whereas the new case is a private civil claim for tortious damage to property by a tree."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on service law and judicial independence, inapplicable to neighborly property disputes.",
+            "explanation": "C7 focuses on government service law, public allowances, and provincial autonomy, sharing no legal question or statutory framework with a private dispute over tree root damage.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0833,
+                "text_score": 0.96,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether a neighbour is liable to pay for the repair of a boundary wall damaged by the roots of a tree planted by them.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the CDA Ordinance permits market reassessment of land compensation.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land acquired by the Capital Development Authority under the CDA Ordinance 1960.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve property-related claims and compensation issues."
+            ],
+            "distinctions": [
+                "C2 interprets land acquisition statutes and compensation valuation dates, whereas the new case is a private civil claim for property damage caused by a neighbour's tree roots."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment regarding compulsory land acquisition, but unrelated to private civil wrongs.",
+            "explanation": "This case relates strictly to land acquisition awards and statutory valuation rules under the Capital Development Authority Ordinance, which does not govern private property torts.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.462,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether a neighbour is liable to pay for the repair of a boundary wall damaged by the roots of a tree planted by them.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process are entitled to regularization under the Sindh Act of 2013.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Contract employees seeking regularization under provincial employment legislation.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve legal disputes brought before courts."
+            ],
+            "distinctions": [
+                "C1 deals with the regularization of contract government employees, whereas the new case is a civil tort dispute between neighbours over property damage."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Leave-refusal order concerning employment regularization, totally distinct from civil property damage.",
+            "explanation": "Employment regularization rules for public servants have no bearing on whether a private property owner is liable for damage caused by tree roots.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.0714,
+                "text_score": 0.362,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether a neighbour is liable to pay for the repair of a boundary wall damaged by the roots of a tree planted by them.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside a Member Board of Revenue order regarding mutation cancellation and directing parties to a civil court.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Revenue mutation disputes and rejection of plaints under Order VII Rule 11 CPC.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve civil courts or property-related grievances."
+            ],
+            "distinctions": [
+                "C3 deals with revenue mutations, land ownership records, and civil court jurisdiction over property titles, whereas the new case concerns tortious damage to a wall by tree roots."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Leave-refusal order on land mutation disputes, not applicable to a private nuisance or property damage claim.",
+            "explanation": "Although both involve civil courts, C3 addresses administrative land revenue mutations and title disputes, which does not answer questions of civil liability for physical property damage caused by nature or neighbour actions.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.04,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether a neighbour is liable to pay for the repair of a boundary wall damaged by the roots of a tree planted by them.",
+            "precedent_issue": "Whether leave to appeal should be granted against a writ dismissal where a 70-Kanal property decree can be executed.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Execution of an existing court decree concerning a 70-Kanal land dispute.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve property matters."
+            ],
+            "distinctions": [
+                "C4 concerns the execution of an existing land decree, whereas the new case is an undecided first-instance claim for damages caused by tree roots."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order regarding decree execution, inapplicable to establishing initial liability for property damage.",
+            "explanation": "This brief order discusses executing an already established property decree and does not address the substantive legal test for whether a landowner is liable for tree root damage.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether a neighbour is liable to pay for the repair of a boundary wall damaged by the roots of a tree planted by them.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact in revenue consolidation matters.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Challenge to concurrent findings of revenue authorities in a 1975 consolidation scheme.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve court proceedings."
+            ],
+            "distinctions": [
+                "C5 concerns the maintainability of writ petitions against revenue consolidation findings, whereas the new case is a civil claim for repair costs due to tree root damage."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order on revenue consolidation writ maintainability, irrelevant to civil tort liability.",
+            "explanation": "Revenue consolidation procedures and writ maintainability rules share no legal overlap with private civil liability for damage caused by a neighbour's tree.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether a neighbour is liable to pay for the repair of a boundary wall damaged by the roots of a tree planted by them.",
+            "precedent_issue": "Whether an employee continuously engaged for 14 years is entitled to be declared a permanent workman under the Standing Orders Ordinance 1968.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Daily wager seeking permanent workman status under labour laws after 14 years.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve legal disputes where a party seeks a remedy or declaration."
+            ],
+            "distinctions": [
+                "C6 is a labour and service law case regarding permanent workman status and grievance notices, whereas the new case is a civil property damage claim."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on labour law and permanent workman status, entirely unrelated to neighborly property torts.",
+            "explanation": "Labour legislation regarding permanent workmen and continuous causes of action in employment has no legal relevance to determining whether a neighbour must pay for a broken boundary wall.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the tree was planted directly on the boundary or entirely on the neighbour's property",
+        "Whether the damage resulted from negligence or natural growth",
+        "Any local municipal bylaws or civil codes governing private nuisances and encroaching tree roots"
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C10, C7, C2, C1, C3, C4, C5, C6: topically related only (not a precedent).",
+    "_seconds": 10.9
+}

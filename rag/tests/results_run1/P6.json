@@ -1,0 +1,475 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "tax",
+        "procedural_posture": "Undecided",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "This is an unadjudicated factual description of a dispute.",
+        "summary_one_paragraph": "A company setting up a factory in a Special Economic Zone imported prefabricated steel building structures and claimed customs duty exemption for capital goods and plant and machinery, which customs refused on the basis that the items are buildings or construction material classified outside the machinery chapters of the tariff.",
+        "key_facts": [
+            {
+                "fact": "A company setting up a factory in a Special Economic Zone imported prefabricated steel building structures (columns, beams, roof and wall panels) to house its production line.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The company claimed the customs duty exemption available for capital goods and plant and machinery for zone enterprises.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "Customs refused the exemption, stating the items are buildings or construction material and classified outside the machinery chapters of the tariff.",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether prefabricated steel building structures imported to house a production line in a Special Economic Zone qualify for customs duty exemption as capital goods and plant and machinery.",
+                "issue_type": "tax_fiscal",
+                "provisions": [],
+                "material_facts": [
+                    "A company setting up a factory in a Special Economic Zone imported prefabricated steel building structures (columns, beams, roof and wall panels) to house its production line.",
+                    "The company claimed the customs duty exemption available for capital goods and plant and machinery for zone enterprises.",
+                    "Customs refused, saying the items are buildings or construction material and are classified outside the machinery chapters of the tariff, so they are not plant or machinery."
+                ],
+                "arguments": [],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2,
+                    3
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.1309,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.1169,
+            "text_score": 0.145,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 8,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval_score": 0.0833,
+            "text_score": 0.237,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0714,
+            "text_score": 0.104,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.091,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.087,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.0588,
+            "text_score": 0.073,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.0556,
+            "text_score": 0.051,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 10,
+            "label": "directly_applicable",
+            "new_issue": "Whether prefabricated steel building structures imported to house a production line in a Special Economic Zone qualify for customs duty exemption as capital goods and plant and machinery.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as 'plant', 'capital goods' or 'capital equipment' under S.R.O. 575(I)\/2006, the Special Economic Zones Act, 2012, and related fiscal notifications, and whether mechanical integration with production machinery can be required without statutory authority.",
+            "same_legal_question": "identical",
+            "provision_match": "Same provisions including the Special Economic Zones Act, 2012 and Pakistan Customs Tariff headings.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Import of prefabricated structures for industrial units",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "Rejection of tax concession\/exemption applications by the Revenue authorities based on classification outside machinery chapters or lack of mechanical linkage",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Prefabricated industrial structures cannot be excluded from 'plant', 'capital goods' or 'capital equipment' merely because they are described as buildings, classified outside the machinery chapters, or lack mechanical attachment to production machinery, provided they fulfill a substantive industrial function.",
+                    "paras": [
+                        5,
+                        6,
+                        14
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve a company setting up a factory in a Special Economic Zone and importing prefabricated steel building structures to house its production line.",
+                "Both cases deal with customs authorities refusing duty exemption by classifying the items outside the machinery chapters."
+            ],
+            "distinctions": [],
+            "supporting_quote": "We accordingly hold that prefabricated industrial structures cannot be excluded from the expression’s “plant”, “capital goods” or “capital equipment” merely because they are described as buildings, classified outside the machinery chapters or lack mechanical attachment to production machinery.",
+            "weight_note": "Reasoned judgment by the apex court, establishing a direct ratio on the interpretation of capital goods and plant under the Special Economic Zones Act, 2012.",
+            "explanation": "This precedent is directly on point because it decides the exact same legal question regarding prefabricated structures imported into a Special Economic Zone under the same statutory framework.",
+            "paras": [
+                5,
+                6,
+                14
+            ],
+            "quote_verified": true,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.1309,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 10,
+                    "para_no": 5,
+                    "page": 3
+                },
+                {
+                    "case_id": 10,
+                    "para_no": 6,
+                    "page": 3
+                },
+                {
+                    "case_id": 10,
+                    "para_no": 14,
+                    "page": 7
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether prefabricated steel building structures imported to house a production line in a Special Economic Zone qualify for customs duty exemption as capital goods and plant and machinery.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; the candidate deals with the Capital Development Authority Ordinance, 1960 and land acquisition, whereas the new case involves customs duty and tax exemptions.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land acquired under an award with delayed compensation payment",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [],
+            "distinctions": [
+                "The new case concerns tax exemptions and customs duties for industrial imports, whereas the precedent concerns land acquisition compensation and property valuation under a municipal development ordinance."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but entirely unrelated subject matter.",
+            "explanation": "This case shares no common legal issues or statutory provisions with the new case, as it deals exclusively with land acquisition and property compensation under the Capital Development Authority Ordinance.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.1169,
+                "text_score": 0.145,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 8,
+            "label": "topically_related_only",
+            "new_issue": "Whether prefabricated steel building structures imported to house a production line in a Special Economic Zone qualify for customs duty exemption as capital goods and plant and machinery.",
+            "precedent_issue": "Whether provincial infrastructure development cesses imposed on goods entering or leaving a province fall within provincial legislative competence or encroach upon Parliament's exclusive authority.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; the precedent interprets constitutional legislative lists (Entries 27 and 43), whereas the new case involves customs duty exemptions for capital goods.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Provincial levy charged on goods entering or leaving a province from outside Pakistan",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases touch broadly upon customs-assessed values and international trade movements."
+            ],
+            "distinctions": [
+                "The precedent addresses constitutional questions of provincial legislative competence and infrastructure cesses, whereas the new case is a narrow statutory dispute over whether specific imported building structures qualify for customs duty exemptions as plant and machinery."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment by the Chief Justice, but addresses an entirely different constitutional issue regarding federal and provincial taxing powers.",
+            "explanation": "Although both cases involve import transactions and customs values, the legal question in the precedent concerns the division of legislative powers between the Federation and the Provinces, which is entirely different from the customs exemption dispute in the new case.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval": {
+                "case_id": 8,
+                "title": "C.A. No. 80 of 2020 etc.",
+                "retrieval_score": 0.0833,
+                "text_score": 0.237,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether prefabricated steel building structures imported to house a production line in a Special Economic Zone qualify for customs duty exemption as capital goods and plant and machinery.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly can be resolved in writ jurisdiction or must be pursued through an election petition under Article 225.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; the precedent interprets election laws and the Constitution's Article 225, whereas the new case involves tax and customs laws.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Dispute over nomination papers and election to a reserved parliamentary seat",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [],
+            "distinctions": [
+                "The precedent deals with election petitions and parliamentary reserved seats, whereas the new case concerns customs duty exemptions for industrial machinery."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but completely unrelated area of law.",
+            "explanation": "This precedent relates strictly to election law and the exclusive jurisdiction of Election Tribunals, bearing no relevance to a tax exemption dispute concerning imported industrial structures.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0714,
+                "text_score": 0.104,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether prefabricated steel building structures imported to house a production line in a Special Economic Zone qualify for customs duty exemption as capital goods and plant and machinery.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; the precedent deals with service law and Article 25, whereas the new case involves fiscal statutes and customs exemptions.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Government employees seeking post upgradation based on administrative policy and inter-organization parity",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [],
+            "distinctions": [
+                "The precedent concerns government service law and pay scale upgradations, whereas the new case is about commercial customs duty exemptions for factory structures."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals with service law rather than tax law.",
+            "explanation": "This case is from the area of service law regarding government employees' pay scales and carries no precedential value for a customs tariff and tax exemption dispute.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.091,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether prefabricated steel building structures imported to house a production line in a Special Economic Zone qualify for customs duty exemption as capital goods and plant and machinery.",
+            "precedent_issue": "Whether the recommendations of the National Judicial Policy Making Committee possess statutory binding force and whether judicial staff are entitled to special allowances under Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; the precedent involves service law, judicial independence, and salary allowances, whereas the new case involves customs duty exemptions.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Judicial officers and court staff claiming special allowances and pay parity across provinces",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [],
+            "distinctions": [
+                "The precedent addresses judicial service benefits, pay allowances, and provincial financial autonomy, whereas the new case involves customs tariff classifications and tax concessions for industrial imports."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in the entirely separate field of service law and judicial administration.",
+            "explanation": "This precedent focuses on judicial service law, pay allowances, and the administrative independence of courts, which has no connection to the tax and customs classification issue in the new case.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.087,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether prefabricated steel building structures imported to house a production line in a Special Economic Zone qualify for customs duty exemption as capital goods and plant and machinery.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of a writ petition where a 70-Kanal property decree can be executed.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; the precedent deals with land property execution, whereas the new case involves customs duties.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Litigant seeking execution of a decreed land property through civil courts",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [],
+            "distinctions": [
+                "The precedent involves land property execution and civil court procedures, whereas the new case concerns customs duty exemptions for industrial machinery."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order concerning land property disputes.",
+            "explanation": "This brief order deals with land property execution and has no topical or legal overlap with a customs duty exemption dispute.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.0588,
+                "text_score": 0.073,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether prefabricated steel building structures imported to house a production line in a Special Economic Zone qualify for customs duty exemption as capital goods and plant and machinery.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; the precedent deals with land mutations and civil court jurisdiction, whereas the new case involves customs duty exemptions.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Dispute over land mutation entries and civil court jurisdiction",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [],
+            "distinctions": [
+                "The precedent addresses land revenue mutations and property titles, whereas the new case concerns tax concessions for imported factory structures."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment concerning land revenue mutations.",
+            "explanation": "This case is confined to land revenue mutations and property title disputes, making it entirely irrelevant to the tax and customs issue in the new case.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.0556,
+                "text_score": 0.051,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [],
+    "overall": "Final labels after quote verification - C10: directly applicable; C2, C8, C11, C12, C7, C4, C3: topically related only (not a precedent).",
+    "_seconds": 11.7
+}

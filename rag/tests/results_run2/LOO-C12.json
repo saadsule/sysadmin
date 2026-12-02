@@ -1,0 +1,560 @@
+{
+    "new_case_brief": {
+        "parties": "Muhammad Idrees and Humayaun Gul v. Federal Investigation Agency through Establishment Division and others",
+        "subject_area": "service law",
+        "procedural_posture": "Petitioners filed petitions under Article 185(3) of the Constitution of the Islamic Republic of Pakistan, 1973, seeking leave to appeal against the judgment dated 14.07.2025 of the Islamabad High Court in Intra Court Appeal Nos.99 & 109 of 2025, which had set aside the Single Bench judgment dated 26.02.2025 and dismissed Writ Petition No.2396 of 2019.",
+        "outcome": "Leave refused and petitions dismissed.",
+        "precedential_weight": "reasoned_judgment",
+        "weight_reason": "The Court provided detailed reasoning regarding executive policy matters, service structures, legislative foundations, and the applicability of the principle of non-discrimination under Article 25.",
+        "summary_one_paragraph": "Employees of the Federal Investigation Agency (FIA) sought upgradation of their posts (Constables, Head Constables, and ASIs) claiming discrimination because similar police and security forces received upgradations. The Supreme Court held that the FIA possesses a distinct legal foundation, statutory basis, and service structure compared to other forces like the ICT Police, Intelligence Bureau, and provincial police, making parity arguments under Article 25 legally flawed. Furthermore, since upgradation is strictly an executive policy matter involving financial implications and resource evaluation, the courts cannot interfere in the absence of manifest illegality or infringement of fundamental rights. Consequently, the Supreme Court refused leave to appeal and dismissed the petitions.",
+        "key_facts": [
+            {
+                "fact": "Muhammad Aslam and other employees of the Federal Investigation Agency (FIA) filed Writ Petition No.2396 of 2019 praying for the upgradation of Constables from BPS-5 to BPS-7, Head Constables from BPS-7 to BPS-9, and ASIs from BPS-9 to BPS-11, along with consequential and back benefits.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The Single Bench allowed the relief, but the Islamabad High Court Division Bench in ICA Nos.99 & 109 of 2025 set aside that judgment and dismissed the writ petition on 14.07.2025.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The Establishment Division contended that the instructions dated 20.01.2000 and 11.09.2018 did not empower automatic upgradation, that the Ministry of Interior noted FIA had a different service structure, and that an austerity measures decision dated 04.09.2024 banned additional expenditures.",
+                "paras": [
+                    3
+                ]
+            },
+            {
+                "fact": "Various other entities like ICT Police, Punjab Police, Intelligence Bureau, KP Police, Gilgit Baltistan Home and Prisons Department, Balochistan Police, Anti-Narcotics Force, and Sindh Police had previously been granted upgradations.",
+                "paras": [
+                    4
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution when other police and security organizations have been granted such upgradations.",
+                "issue_type": "service_law_entitlement",
+                "provisions": [
+                    "Constitution 1973 Art. 25",
+                    "Federal Investigation Agency Act 1974"
+                ],
+                "material_facts": [
+                    "FIA employees sought upgradation from BPS-5 to BPS-7, BPS-7 to BPS-9, and BPS-9 to BPS-11.",
+                    "Other organizations such as ICT Police, Punjab Police, Intelligence Bureau, KP Police, Gilgit Baltistan Home and Prisons Department, Balochistan Police, Anti-Narcotics Force, and Sindh Police received upgradations.",
+                    "FIA is governed by the Federal Investigation Agency Act 1974 and specialized legislations with distinct intelligence-driven, forensic, and prosecutorial functions."
+                ],
+                "arguments": [
+                    "Petitioners argued that denying them the upgradation granted to other law enforcement agencies violates the principle of non-discrimination and equality under Article 25.",
+                    "Respondents argued that FIA has a different service structure, comparisons cannot be drawn, upgradation creates additional expenditure banned under austerity measures, and it is not a vested right."
+                ],
+                "holding": "No, an assumption of parity between the FIA and other organizations is misconceived and legally flawed, and the principle of reasonable classification under Article 25 is not violated.",
+                "reasoning": "The FIA operates under the Federal Investigation Agency Act 1974, whereas ICT Police, Intelligence Bureau, Airport Security Force, and provincial police have different constitutional mandates, statutory bases, institutional objectives, training protocols, and functional mechanics. Attempting to equate them for service benefits is legally flawed.",
+                "applies_when": [
+                    "When employees of a specialized federal agency seek service benefits or upgradation by drawing parity with entirely different law enforcement or security organizations having separate statutory foundations."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    8
+                ]
+            },
+            {
+                "question": "Whether a court can interfere with executive policy decisions regarding the upgradation of government posts in the absence of infringement of fundamental rights, manifest illegality, or discrimination outside the constitutional framework.",
+                "issue_type": "constitutional_validity",
+                "provisions": [
+                    "Constitution 1973 Art. 212"
+                ],
+                "material_facts": [
+                    "The claim for upgradation was based on policy guidelines, administrative instructions, and office memoranda.",
+                    "Upgradation involves administrative judgment, resource evaluation, and consideration of financial needs."
+                ],
+                "arguments": [
+                    "Petitioners argued they were entitled to upgradation under policy instructions.",
+                    "Respondents argued that upgradation is a policy matter, requires executive concurrence and financial evaluation, and is barred by austerity measures."
+                ],
+                "holding": "No, courts do not interfere in executive policy matters concerning upgradation unless it is demonstrated that the policy action infringed fundamental rights, suffers from manifest illegality, or is discriminatory outside the constitutional framework.",
+                "reasoning": "Upgradation is strictly a policy matter falling within the exclusive domain of executive authority. Administrative judgment, resource evaluation, and financial needs are to be seen by the executive department. Interference is discouraged unless manifest illegality, fundamental rights infringement, or constitutional contravention is proven.",
+                "applies_when": [
+                    "When government employees challenge executive refusals or delays regarding the upgradation of posts governed by administrative policy guidelines."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    7
+                ]
+            }
+        ],
+        "principles": [
+            {
+                "principle": "Upgradation of government posts is strictly a policy matter falling within the exclusive domain of the executive authority, involving administrative judgment and resource evaluation, and courts do not interfere unless there is manifest illegality, infringement of fundamental rights, or unconstitutional discrimination.",
+                "paras": [
+                    7
+                ]
+            },
+            {
+                "principle": "An assumption of parity between distinct government organizations governed by separate statutory foundations, institutional objectives, and legal frameworks cannot be sustained to defend the principle of reasonable classification under Article 25 of the Constitution for service benefits or upgradation.",
+                "paras": [
+                    8
+                ]
+            }
+        ],
+        "authorities": [
+            {
+                "name_or_citation": "Regional Commissioner Income Tax, Northern Region, Islamabad and another versus Syed Munawar Ali and others [2016 SCMR 859]",
+                "treatment": "referred",
+                "paras": [
+                    7
+                ]
+            },
+            {
+                "name_or_citation": "Ali Azhar Khan Baloch and others versus Province of Sindh and others [2015 SCMR 456]",
+                "treatment": "referred",
+                "paras": [
+                    7
+                ]
+            },
+            {
+                "name_or_citation": "Asif Fasihuddin Khan Vardag versus Government of Pakistan and others [2014 SCMR 676]",
+                "treatment": "referred",
+                "paras": [
+                    7
+                ]
+            }
+        ]
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.2164,
+            "text_score": 0.108,
+            "provision_score": 0.276,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art25"
+            ]
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.1514,
+            "text_score": 0.047,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.1233,
+            "text_score": 0.071,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.053,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 8,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.039,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.039,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.0588,
+            "text_score": 0.031,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.0556,
+            "text_score": 0.024,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 7,
+            "label": "applicable_by_analogy",
+            "new_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution when other police and security organizations have been granted such upgradations.",
+            "precedent_issue": "Whether disparities in pay and allowances of judicial officers and staff between different provinces constitute unconstitutional discrimination under Article 25 of the Constitution.",
+            "same_legal_question": "analogous",
+            "provision_match": "Related provision, both interpreting Article 25 of the Constitution of Pakistan 1973 regarding pay and service parity.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Employees claimed pay\/allowance parity based on grants made to counterparts in another jurisdiction.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "Different employing entities with distinct financial and administrative structures.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Article 25 of the Constitution is only attracted where there is an apple-to-apple comparison between employees under the same employer and resources, and differential treatment by separate authorities does not constitute unconstitutional discrimination.",
+                    "paras": [
+                        35
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve public employees claiming equality of pay or benefits under Article 25 by comparing themselves to employees in different organizations.",
+                "Both cases emphasize that structural and financial differences prevent direct comparisons between distinct public bodies."
+            ],
+            "distinctions": [
+                "The precedent dealt with inter-provincial comparisons among judicial staff, whereas the new case involves federal security organizations seeking parity within the federal framework."
+            ],
+            "supporting_quote": "It is also important to bear in mind that Article 25 of the Constitution is only attracted where there is an apple-to-apple, comparison. In the present case, this is not the position because both sets of individuals i.e. Senior Auditors of the Federal Government (BPS-16) and Dy. Accountants of the Provincial Government (BPS-14) are not equally placed.",
+            "weight_note": "Reasoned judgment by the Supreme Court; the statements on Article 25 equality and apple-to-apple comparison form part of the core ratio.",
+            "explanation": "This case is applicable by analogy because it establishes the authoritative rule that Article 25 requires an apple-to-apple comparison and cannot be used to force pay parity across distinct organizational or budgetary frameworks, which directly answers the petitioners' discrimination claim.",
+            "paras": [
+                35
+            ],
+            "quote_verified": true,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.2164,
+                "text_score": 0.108,
+                "provision_score": 0.276,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art25"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 35,
+                    "page": 18
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 7,
+                "quote_is": "legal_rule_or_holding",
+                "rule_would_decide_new_question": "yes",
+                "shared_only_a_theme": false,
+                "verdict": "keep",
+                "reason": "This quote sets a clear rule that equal treatment laws only apply when comparing workers who truly do the same job under the same rules."
+            }
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; precedent interprets the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Contract employees seeking regularization under a specific provincial statute.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve government employment matters."
+            ],
+            "distinctions": [
+                "The precedent deals with statutory regularization of contract workers, whereas the new case concerns constitutional parity and executive policy regarding upgradation of regular posts."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but on an entirely different legal topic.",
+            "explanation": "This case is topically related only because it deals with service law generally, but it addresses statutory contract regularization rather than constitutional equality or administrative upgradation.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.1514,
+                "text_score": 0.047,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether an employee continuously engaged as a daily wager against a permanent job is entitled to be declared a permanent workman under the Standing Orders Ordinance 1968.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; precedent applies the Industrial Relations legislation and Standing Orders Ordinance 1968.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Daily wager seeking permanent workman status under labor laws.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both pertain to employment disputes involving government or semi-government entities."
+            ],
+            "distinctions": [
+                "The precedent governs labor rights and permanent workman status under industrial standing orders, unlike the present case concerning civil service upgradation and Article 25 parity."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but irrelevant to the specific legal issues of the new case.",
+            "explanation": "This case is topically related only because it involves employment disputes, but its legal focus is on labor law and permanent workman status rather than service upgradation and constitutional equality.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.1233,
+                "text_score": 0.071,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award warrants substitution of prevailing market value under the Capital Development Authority Ordinance 1960.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; precedent interprets land acquisition laws and the CDA Ordinance 1960.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land acquisition compensation and delay in satisfying an award.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both discuss general constitutional principles against arbitrary state action."
+            ],
+            "distinctions": [
+                "The precedent concerns land acquisition, property valuation, and statutory compensation, whereas the new case involves government service law and upgradation policy."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in a completely different area of law.",
+            "explanation": "This case is topically related only because it touches upon general constitutional guarantees, but it is strictly concerned with land acquisition and property compensation rather than service law and administrative upgradation.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.053,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 8,
+            "label": "topically_related_only",
+            "new_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether provincial infrastructure development cesses fall within provincial legislative competence or encroach upon federal authority.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; precedent interprets legislative competence under Article 142 and the Federal Legislative List.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Provincial fiscal enactments and customs-related cesses.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve constitutional interpretation by the apex court."
+            ],
+            "distinctions": [
+                "The precedent deals with federalism, legislative competence, and tax statutes, whereas the new case concerns service law, pay structures, and administrative policy.",
+                "supporting_quote.txt"
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on constitutional law, but entirely unrelated to service law or administrative upgradation.",
+            "explanation": "This case is topically related only because it involves constitutional interpretation, but its subject matter is strictly federalism and tax legislation rather than service law and public employment.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval": {
+                "case_id": 8,
+                "title": "C.A. No. 80 of 2020 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.039,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as plant or capital goods under fiscal exemption notifications.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; precedent interprets customs tariff and tax concession S.R.Os.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Import of prefabricated structures for industrial units seeking tax exemptions.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve administrative interpretation of government instruments."
+            ],
+            "distinctions": [
+                "The precedent deals with customs duty concessions and fiscal statutes, whereas the new case concerns civil service terms, conditions, and upgradation policy.",
+                "supporting_quote.txt"
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in the field of tax and customs law.",
+            "explanation": "This case is topically related only because it involves the interpretation of administrative notifications, but it is strictly confined to tax concessions and customs classifications rather than service law.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.039,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings in a long-standing land consolidation dispute.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; precedent deals with land revenue consolidation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Decades-old land consolidation litigation.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both are petitions seeking leave to appeal under Article 185(3)."
+            ],
+            "distinctions": [
+                "The precedent concerns land revenue consolidation disputes, whereas the new case involves service law and the upgradation of government posts."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order on an unrelated property matter.",
+            "explanation": "This case is topically related only because it is a leave-refusal order, but it deals exclusively with land consolidation and has no bearing on service law or administrative upgradation.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.0588,
+                "text_score": 0.031,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether leave should be granted where a decreed property can be pursued through execution.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; precedent deals with execution of civil property decrees.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Execution of civil court decrees concerning land property.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both originate as petitions seeking leave to appeal."
+            ],
+            "distinctions": [
+                "The precedent addresses execution mechanisms for land decrees, whereas the new case concerns service law, administrative policy, and constitutional parity."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order on property execution.",
+            "explanation": "This case is topically related only because it is a procedural leave-refusal order, but it addresses the execution of property decrees rather than service law or administrative policy.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.0556,
+                "text_score": 0.024,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [],
+    "overall": "Final labels after quote verification - C7: applicable by analogy; C1, C6, C2, C8, C10, C9, C4: topically related only (not a precedent).",
+    "_seconds": 10.5
+}

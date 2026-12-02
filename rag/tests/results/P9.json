@@ -1,0 +1,665 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "land revenue",
+        "procedural_posture": "A writ petition was filed in the Lahore High Court challenging concurrent adverse findings of revenue forums regarding the re-allotment of land during consolidation",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The text describes a pending dispute and poses the core legal question the court will have to decide without providing a final judgment or reasoning.",
+        "summary_one_paragraph": "During the consolidation of holdings in a village, the Consolidation Officer, Collector, and Additional Commissioner all decided against the petitioners regarding land re-allotment, prompting the petitioners to file a writ petition in the Lahore High Court to re-examine the evidence and reverse the findings, raising the issue of whether a writ petition can overturn concurrent findings of fact by revenue forums.",
+        "key_facts": [
+            {
+                "fact": "During consolidation of holdings in a village, the Consolidation Officer, the Collector, and the Additional Commissioner all decided against the petitioners regarding the re-allotment of their land.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The petitioners filed a writ petition in the Lahore High Court asking it to re-examine the evidence and reverse the findings of the revenue forums.",
+                "paras": [
+                    2
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether a writ petition can be used to overturn findings of fact on which all the revenue forums agreed.",
+                "issue_type": "appreciation_of_facts",
+                "provisions": [],
+                "material_facts": [
+                    "Consolidation of holdings took place in a village.",
+                    "The Consolidation Officer, Collector, and Additional Commissioner all reached concurrent findings against the petitioners concerning land re-allotment."
+                ],
+                "arguments": [],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0.1309,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.1233,
+            "text_score": 0.69,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.1169,
+            "text_score": 0.222,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.1114,
+            "text_score": 0.195,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.0988,
+            "text_score": 0.154,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.188,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.169,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.0556,
+            "text_score": 0.134,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 5,
+            "label": "directly_applicable",
+            "new_issue": "Whether a writ petition can be used to overturn findings of fact on which all the revenue forums agreed.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "same_legal_question": "identical",
+            "provision_match": "Same subject matter, land consolidation proceedings under revenue laws.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The consolidation scheme was approved and challenged through revenue forums.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "Concurrent findings of fact were rendered by revenue authorities.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Writ petitions against concurrent findings of fact in consolidation matters are not maintainable.",
+                    "paras": [
+                        3
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve writ petitions challenging concurrent findings of revenue authorities in land consolidation matters.",
+                "Both disputes arise from village land re-allotment and consolidation proceedings."
+            ],
+            "distinctions": [
+                "The specific village and consolidation scheme years differ between the two cases."
+            ],
+            "supporting_quote": "It is trite law that writ petitions in such-like cases against consolidation was not maintainable, that too against the concurrent finding of fact",
+            "weight_note": "Brief leave-refusal order, but directly states the rule applied in consolidation writ petitions.",
+            "explanation": "This case is directly applicable because it addresses the exact same legal question regarding the maintainability of a writ petition against concurrent findings of fact in land consolidation matters.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": true,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0.1309,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 5,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 5,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 5,
+                "quote_is": "legal_rule_or_holding",
+                "rule_would_decide_new_question": "yes",
+                "shared_only_a_theme": false,
+                "verdict": "keep",
+                "reason": "This earlier case states a clear rule that a writ petition (a request asking a High Court to correct an unlawful act) cannot be used to challenge agreed-upon facts, which directly answers the question in the new case."
+            }
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether a writ petition can be used to overturn findings of fact on which all the revenue forums agreed.",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute.",
+            "same_legal_question": "analogous",
+            "provision_match": "Same constitutional appellate jurisdiction (Article 185(3) \/ 175-F(1)(C)).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The petition is directed against concurrent findings recorded by the revenue authorities.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "The matter relates to an old consolidation dispute.",
+                    "in_new_case": "unknown"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Extended and protracted litigation challenging concurrent findings on old land consolidation matters is deprecated and meritless.",
+                    "paras": [
+                        2,
+                        3
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve challenges to concurrent findings made by revenue forums in land consolidation matters.",
+                "Both involve scrutiny of revenue forum decisions."
+            ],
+            "distinctions": [
+                "C9 focuses specifically on old, protracted consolidation disputes spanning decades, whereas the new case tests the general principle regarding concurrent findings."
+            ],
+            "supporting_quote": "Even this petition is directed against the concurrent findings recorded by the courts below. Such type of litigation had been depreciated by this court",
+            "weight_note": "Brief leave-refusal order, persuasive regarding the court's view on challenging concurrent findings.",
+            "explanation": "This precedent is applicable by analogy because it addresses challenges to concurrent findings in land consolidation disputes, reinforcing the policy against disturbing settled revenue findings.",
+            "paras": [
+                2,
+                3
+            ],
+            "quote_verified": true,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.1233,
+                "text_score": 0.69,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 9,
+                    "para_no": 2,
+                    "page": 1
+                },
+                {
+                    "case_id": 9,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 9,
+                "quote_is": "fact_or_background",
+                "rule_would_decide_new_question": "no",
+                "shared_only_a_theme": true,
+                "verdict": "topically_related_only",
+                "reason": "This quote only mentions that the court dislikes this type of litigation, which is just a general theme and does not provide a legal rule to decide the new case."
+            },
+            "weaker_link": false,
+            "original_label": "applicable_by_analogy",
+            "adjusted_reason": "Changed by a second, independent check: This quote only mentions that the court dislikes this type of litigation, which is just a general theme and does not provide a legal rule to decide the new case."
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether a writ petition can be used to overturn findings of fact on which all the revenue forums agreed.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of the petitioners' writ petition where property decrees can be executed.",
+            "same_legal_question": "different",
+            "provision_match": "No common specific provision; both invoke constitutional jurisdiction.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A civil court decree existed alongside execution options.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve petitions seeking leave to appeal against High Court writ orders."
+            ],
+            "distinctions": [
+                "C4 deals with the execution of an existing civil decree and admitted land portions, whereas the new case concerns concurrent factual findings in land consolidation.",
+                "The legal question in C4 relates to alternative remedies via execution rather than appreciation of facts in consolidation."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order.",
+            "explanation": "This case is topically related only because it deals with land property and execution of decrees rather than the specific question of overturning concurrent findings of fact in land consolidation via a writ petition.",
+            "paras": [
+                1,
+                2,
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.1169,
+                "text_score": 0.222,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 4,
+                    "para_no": 1,
+                    "page": 1
+                },
+                {
+                    "case_id": 4,
+                    "para_no": 2,
+                    "page": 1
+                },
+                {
+                    "case_id": 4,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether a writ petition can be used to overturn findings of fact on which all the revenue forums agreed.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the CDA Ordinance warrants market value substitution.",
+            "same_legal_question": "different",
+            "provision_match": "Different legal frameworks (Capital Development Authority Ordinance, 1960 vs. land revenue consolidation laws).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land was acquired under the CDA Ordinance with delayed compensation payment.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve real estate and property matters dealt with under public law."
+            ],
+            "distinctions": [
+                "C2 concerns statutory land acquisition compensation and valuation under the CDA Ordinance, whereas the new case involves village land consolidation and re-allotment facts.",
+                "The legal issues regarding valuation and commission reports do not overlap with consolidation findings of fact."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment.",
+            "explanation": "This case is topically related only because it deals with land matters (acquisition), whereas the new case concerns land revenue consolidation findings of fact.",
+            "paras": [
+                6,
+                8,
+                14,
+                15,
+                16
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.1114,
+                "text_score": 0.195,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 2,
+                    "para_no": 6,
+                    "page": 4
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 8,
+                    "page": 5
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 14,
+                    "page": 7
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 15,
+                    "page": 8
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 16,
+                    "page": 8
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether a writ petition can be used to overturn findings of fact on which all the revenue forums agreed.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside a Board of Revenue mutation order and directing parties to the civil court after plaint rejections.",
+            "same_legal_question": "different",
+            "provision_match": "Different legal issues (civil court jurisdiction over mutations and Order VII Rule 11 CPC vs. writ review of concurrent consolidation findings).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Civil suit plaints were rejected under Order VII Rule 11 CPC.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve challenges to revenue mutation or re-allotment orders passing through administrative forums."
+            ],
+            "distinctions": [
+                "C3 deals with the effect of prior civil court plaint rejections on mutation disputes, whereas the new case concerns whether a writ petition can disturb concurrent factual findings in consolidation.",
+                "The legal question in C3 revolves around civil court jurisdiction and past and closed transactions."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment.",
+            "explanation": "This case is topically related only because it involves revenue mutations and civil court jurisdiction, whereas the new case addresses the limits of writ jurisdiction over concurrent findings of fact in consolidation.",
+            "paras": [
+                3,
+                4,
+                5,
+                6
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.0988,
+                "text_score": 0.154,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 3,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 3,
+                    "para_no": 4,
+                    "page": 2
+                },
+                {
+                    "case_id": 3,
+                    "para_no": 5,
+                    "page": 3
+                },
+                {
+                    "case_id": 3,
+                    "para_no": 6,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether a writ petition can be used to overturn findings of fact on which all the revenue forums agreed.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat must be pursued through an election petition under Article 225 rather than writ jurisdiction.",
+            "same_legal_question": "different",
+            "provision_match": "Different legal frameworks (Election laws and Article 225 vs. land revenue consolidation laws).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The dispute involved National Assembly reserved seat nominations and election laws.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both discuss the general limits and appropriateness of constitutional writ jurisdiction when specialized alternative forums or statutory remedies exist."
+            ],
+            "distinctions": [
+                "C11 is strictly an election law case concerning Article 225 and the Elections Act, 2017, whereas the new case is a land revenue matter concerning consolidation findings.",
+                "The specific legal questions and statutory provisions applied are entirely unrelated."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment.",
+            "explanation": "This case is topically related only because it discusses the scope of constitutional writ jurisdiction, but it belongs to election law rather than land revenue consolidation.",
+            "paras": [
+                5,
+                7,
+                8,
+                9,
+                14
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.188,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 11,
+                    "para_no": 5,
+                    "page": 2
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 7,
+                    "page": 3
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 8,
+                    "page": 4
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 9,
+                    "page": 4
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 14,
+                    "page": 6
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether a writ petition can be used to overturn findings of fact on which all the revenue forums agreed.",
+            "precedent_issue": "Whether FIA employees can claim post upgradation based on parity with other security organizations under Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "Different legal areas (Service law and Article 25 vs. land revenue consolidation laws).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Government employees sought upgradation of posts based on administrative policy and equality.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve petitions originating from High Court writ jurisdictions."
+            ],
+            "distinctions": [
+                "C12 is a service law case concerning employee post upgradation and executive policy, whereas the new case concerns land revenue consolidation and findings of fact.",
+                "The statutory provisions and legal rules applied are completely different."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment.",
+            "explanation": "This case is topically related only because it involves constitutional writ petitions, but it relates to service law and post upgradation rather than land revenue consolidation.",
+            "paras": [
+                7,
+                8
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.169,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 12,
+                    "para_no": 7,
+                    "page": 4
+                },
+                {
+                    "case_id": 12,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether a writ petition can be used to overturn findings of fact on which all the revenue forums agreed.",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking permanent status under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "Different legal areas (Labour and service law under Standing Orders Ordinance, 1968 vs. land revenue consolidation).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "An employee worked daily wages for 14 years seeking permanent workman status under labour laws.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both examine lower forum findings upheld up to High Court writ petitions."
+            ],
+            "distinctions": [
+                "C6 is a labour law case addressing permanent workman status and continuous cause of action, whereas the new case involves land revenue consolidation and re-allotment of land.",
+                "The legal questions and statutory provisions governing labour rights do not overlap with land revenue consolidation."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment.",
+            "explanation": "This case is topically related only because it involves a writ petition challenging lower forum findings, but it belongs entirely to labour and service law rather than land revenue consolidation.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.0556,
+                "text_score": 0.134,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 6,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 6,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether any illegality, jurisdictional defect, or material irregularity was committed by the revenue forums.",
+        "Whether the concurrent findings of fact suffered from any misreading or non-reading of evidence."
+    ],
+    "overall": "Final labels after quote verification - C5: directly applicable; C9, C4, C2, C3, C11, C12, C6: topically related only (not a precedent).",
+    "_seconds": 13.1
+}

@@ -1,0 +1,575 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "family law",
+        "procedural_posture": "The father has applied to the guardian court for custody of his seven-year-old son following a divorce.",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The case is a new dispute that is not yet decided.",
+        "summary_one_paragraph": "Following a divorce, a father has applied to the guardian court for custody of his seven-year-old son, arguing that the mother has remarried and the child's welfare requires it, while the mother opposes the application on the grounds that the child is settled in school with her and the father has failed to pay maintenance.",
+        "key_facts": [
+            {
+                "fact": "Following a divorce, the mother has custody of a seven-year-old son.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The father applied to the guardian court for custody on the grounds that the mother has remarried and the child's welfare requires that he live with the father.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The mother opposed the application, stating the child is settled in school with her and the father has not paid maintenance.",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the custody of the seven-year-old son should be granted to the father or remain with the mother considering the mother's remarriage, the child's welfare, the child being settled in school, and the non-payment of maintenance by the father.",
+                "issue_type": "other",
+                "provisions": [],
+                "material_facts": [
+                    "The mother has custody of a seven-year-old son after a divorce.",
+                    "The mother has remarried.",
+                    "The child is settled in school with the mother.",
+                    "The father has not paid maintenance."
+                ],
+                "arguments": [
+                    "The father argues that the mother's remarriage and the child's welfare require that the child live with him.",
+                    "The mother argues that the child is settled in school with her and that the father has not paid maintenance."
+                ],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2,
+                    3
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.0909,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0833,
+            "text_score": 0.988,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.531,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.0714,
+            "text_score": 0.447,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.0667,
+            "text_score": 0.392,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.0625,
+            "text_score": 0.345,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0588,
+            "text_score": 0.323,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.0556,
+            "text_score": 0.318,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether the custody of the seven-year-old son should be granted to the father or remain with the mother considering remarriage and child welfare.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal of a writ petition regarding execution of a property decree.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The 70-Kanal property can be recovered by executing the existing decree.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve proceedings originating from lower forums."
+            ],
+            "distinctions": [
+                "Candidate precedent deals with land revenue property execution under Article 185(3), whereas the new case concerns family law child custody."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order with no relevance to family law custody disputes.",
+            "explanation": "This case is only topically related as a Supreme Court judgment, but it concerns land revenue and property execution, whereas the new case involves child custody under family law.",
+            "paras": [
+                2,
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.0909,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 4,
+                    "para_no": 2,
+                    "page": 1
+                },
+                {
+                    "case_id": 4,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether the custody of the seven-year-old son should be granted to the father or remain with the mother considering remarriage and child welfare.",
+            "precedent_issue": "Whether recommendations of the NJPMC possess statutory binding force and whether pay disparities constitute unconstitutional discrimination under Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Judicial officers and staff claimed special judicial allowances and salary parity.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve constitutional interpretation and rights."
+            ],
+            "distinctions": [
+                "Candidate precedent deals with service law, judicial allowances, and salary parity, whereas the new case concerns family law child custody."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in an entirely different area of law (service law).",
+            "explanation": "This is a service law case concerning judicial allowances and pay parity, which has no legal overlap with a family law dispute regarding child custody.",
+            "paras": [
+                32,
+                33
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0833,
+                "text_score": 0.988,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 32,
+                    "page": 17
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 33,
+                    "page": 17
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether the custody of the seven-year-old son should be granted to the father or remain with the mother considering remarriage and child welfare.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award warrants substitution of prevailing market value for compensation.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land was acquired under the Capital Development Authority Ordinance, 1960.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve court adjudication of rights."
+            ],
+            "distinctions": [
+                "Candidate precedent deals with land acquisition, compensation valuation dates, and CDA ordinances, whereas the new case concerns family law child custody."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but restricted to land acquisition and development law.",
+            "explanation": "This precedent relates exclusively to land acquisition and compensation under the Capital Development Authority Ordinance, making it entirely irrelevant to a family law child custody matter.",
+            "paras": [
+                6,
+                8
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.531,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 2,
+                    "para_no": 6,
+                    "page": 4
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 8,
+                    "page": 5
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether the custody of the seven-year-old son should be granted to the father or remain with the mother considering remarriage and child welfare.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process are entitled to regularization under the Sindh Regularization Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Respondents were contract employees seeking regularization under the Sindh Act of 2013.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both are handled under appellate jurisdiction."
+            ],
+            "distinctions": [
+                "Candidate precedent concerns employment regularization of contract staff, whereas the new case concerns family law child custody."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in the domain of service law and employment regularization.",
+            "explanation": "This precedent addresses service law and the regularization of contract employees, which shares no legal issues with a child custody dispute.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.0714,
+                "text_score": 0.447,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 1,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 1,
+                    "para_no": 4,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether the custody of the seven-year-old son should be granted to the father or remain with the mother considering remarriage and child welfare.",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings in a long-standing land consolidation dispute.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The matter relates to a land consolidation order passed in 1966.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve petitions seeking leave to appeal."
+            ],
+            "distinctions": [
+                "Candidate precedent involves land consolidation and revenue litigation, whereas the new case involves family law child custody."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order regarding land consolidation litigation.",
+            "explanation": "This brief order deals with land consolidation litigation and concurrent revenue findings, bearing no legal connection to family law or child custody.",
+            "paras": [
+                2,
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.0667,
+                "text_score": 0.392,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 9,
+                    "para_no": 2,
+                    "page": 1
+                },
+                {
+                    "case_id": 9,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether the custody of the seven-year-old son should be granted to the father or remain with the mother considering remarriage and child welfare.",
+            "precedent_issue": "Whether the High Court erred in setting aside a Board of Revenue order cancelling a land mutation and directing parties to the civil court.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Mutation No.422 was executed and later challenged before revenue authorities and civil courts.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve disputes over civil rights."
+            ],
+            "distinctions": [
+                "Candidate precedent concerns land mutations and revenue authorities, whereas the new case concerns family law child custody."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment concerning land revenue mutations and civil court jurisdiction.",
+            "explanation": "This case concerns land mutation and property entitlement disputes, which is entirely distinct from a guardian court determining child custody.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.0625,
+                "text_score": 0.345,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 3,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 3,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether the custody of the seven-year-old son should be granted to the father or remain with the mother considering remarriage and child welfare.",
+            "precedent_issue": "Whether a dispute concerning a candidate's nomination for a reserved seat must be pursued through an election petition under Article 225.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The controversy concerns the election and nomination of a candidate to a women's reserved seat in the National Assembly.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve petitions challenging administrative or lower tribunal decisions."
+            ],
+            "distinctions": [
+                "Candidate precedent deals with election law and reserved parliamentary seats, whereas the new case concerns family law child custody."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment strictly applicable to election law and Article 225 jurisdiction.",
+            "explanation": "This precedent is an election law judgment addressing parliamentary reserved seats and election tribunals, sharing no legal principles with child custody determinations.",
+            "paras": [
+                5,
+                8
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0588,
+                "text_score": 0.323,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 11,
+                    "para_no": 5,
+                    "page": 2
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether the custody of the seven-year-old son should be granted to the father or remain with the mother considering remarriage and child welfare.",
+            "precedent_issue": "Whether an employee engaged continuously since 1996 in work of a permanent nature is entitled to be declared a permanent workman under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "An employee was appointed as a daily wager and sought permanent workman status under the Standing Orders Ordinance.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve adjudication by specialized forums."
+            ],
+            "distinctions": [
+                "Candidate precedent deals with labour and service law regarding permanent workmen, whereas the new case concerns family law child custody."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment restricted to industrial and labor employment rights.",
+            "explanation": "This judgment addresses labor and employment rights under the Standing Orders Ordinance, which has no legal overlap with a guardian court deciding child custody.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.0556,
+                "text_score": 0.318,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 6,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 6,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "The financial ability and earning capacity of both parents to support the child.",
+        "The emotional and physical attachment of the child to each parent.",
+        "The moral character and general fitness of both the mother and the father to have custody."
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C4, C7, C2, C1, C9, C3, C11, C6: topically related only (not a precedent).",
+    "_seconds": 10.2
+}

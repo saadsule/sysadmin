@@ -1,0 +1,633 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "service law",
+        "procedural_posture": "The case is a new dispute involving a lineman seeking a declaration of permanent status through a grievance petition before the labour court.",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "No reasons given in the judgment",
+        "summary_one_paragraph": "A lineman working since 2001 for a government-owned electricity distribution company filed a grievance petition in 2017 under the Standing Orders Ordinance, 1968 to be declared a permanent workman. The company raised objections regarding delay and the jurisdiction of the labour forum to regularise employees, leaving the questions undecided.",
+        "key_facts": [
+            {
+                "fact": "A lineman has worked for a government-owned electricity distribution company since 2001 on regular duties that go on all year round.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The lineman was never issued a letter making him a permanent workman.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "In 2017 the lineman filed a grievance petition before the labour court under the Standing Orders Ordinance, 1968 asking to be declared a permanent workman with effect from his first year of service.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The company argued that the claim is hopelessly time-barred due to a sixteen-year wait and that the labour forum cannot regularise anybody.",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the long delay defeats the lineman's claim under the Standing Orders Ordinance, 1968.",
+                "issue_type": "limitation",
+                "provisions": [
+                    "Standing Orders Ordinance 1968"
+                ],
+                "material_facts": [
+                    "A lineman worked since 2001 on regular duties all year round without a permanent letter.",
+                    "The grievance petition was filed in 2017."
+                ],
+                "arguments": [
+                    "The company argues that the claim is hopelessly time-barred because the employee waited about sixteen years."
+                ],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    3,
+                    4
+                ]
+            },
+            {
+                "question": "Whether the lineman is entitled to permanent status and whether the labour forum has the power to regularise him under the Standing Orders Ordinance, 1968.",
+                "issue_type": "service_law_entitlement",
+                "provisions": [
+                    "Standing Orders Ordinance 1968"
+                ],
+                "material_facts": [
+                    "A lineman worked since 2001 on regular duties all year round without a permanent letter.",
+                    "The grievance petition was filed in 2017."
+                ],
+                "arguments": [
+                    "The employee asks to be declared a permanent workman with effect from his first year of service.",
+                    "The company argues that the labour forum cannot regularise anybody."
+                ],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    2,
+                    3,
+                    4
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.1709,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.1514,
+            "text_score": 0.249,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.1425,
+            "text_score": 0.212,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.1356,
+            "text_score": 0.101,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0833,
+            "text_score": 0.401,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.0769,
+            "text_score": 0.278,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.217,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.0588,
+            "text_score": 0.197,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether the lineman is entitled to permanent status and whether the labour forum has the power to regularise him under the Standing Orders Ordinance, 1968.",
+            "precedent_issue": "Whether an employee continuously engaged since 1996 in work of a permanent nature is entitled to be declared a permanent workman under Standing Order 1(a) of the Standing Orders Ordinance, 1968",
+            "same_legal_question": "identical",
+            "provision_match": "Same provision: Standing Orders Ordinance 1968 Schedule Standing Order 1(a)",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Respondent No. 3 was appointed as a daily wager on 01.01.1996, working continuously without break for more than 14 years against a job of a permanent nature.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "A grievance notice was issued.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Non-conferment of the statutory status of a permanent workman by an employer provides a continuous cause of action to the employee, overcoming objections based on a delayed grievance petition.",
+                    "paras": [
+                        3
+                    ]
+                },
+                {
+                    "principle": "There is a clear distinction in service law between the regularization of an employee and the conferment of a permanent status, and the NIRC has no power to regularize an employee of the petitioner.",
+                    "paras": [
+                        4
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve employees seeking permanent workman status under the Standing Orders Ordinance, 1968 after long years of service.",
+                "Both cases address the employer's objection regarding long delay in approaching the labour forum."
+            ],
+            "distinctions": [
+                "The precedent involved NIRC forums whereas the new case involves a labour court under the provincial labour framework."
+            ],
+            "supporting_quote": "As to the second point, it is obvious that the prayer of the respondent No.3 was to grant him the status of a permanent workman which is defined under Standing Order 1(a) in the schedule to Standing Orders Ordinance, 1968... However, we also hold that the NIRC cannot regularize an employee of the petitioner as there is a distinction between regularization and conferment of a permanent status to an employee, in service.",
+            "weight_note": "Reasoned judgment by the Supreme Court; the statements on permanent workman status and continuous cause of action are ratio decidendi.",
+            "explanation": "This precedent directly addresses whether a long-serving employee without a permanent letter is entitled to be declared a permanent workman under the Standing Orders Ordinance, 1968. It also rules on the legal boundary between regularization and permanent status.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": false,
+            "original_label": "directly_applicable",
+            "adjusted_reason": "Changed automatically: the AI could not quote words from the cited paragraphs that support this match.",
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.1709,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 6,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 6,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether the lineman is entitled to permanent status and whether the labour forum has the power to regularise him under the Standing Orders Ordinance, 1968.",
+            "precedent_issue": "Whether contract employees who were appointed through a competitive process and whose positions were converted to sanctioned regular posts for running computerized land records are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "analogous",
+            "provision_match": "Different provision: Sindh (Regularization of Adhoc and Contract Employees) Act 2013 versus Standing Orders Ordinance 1968.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Respondents were appointed on contract basis and were in employment at the time of the promulgation of regularization legislation.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Under section 3 of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013, there is no requisite period of service prescribed for contractual employees, and those in employment at the time of the Act's promulgation on 25.03.2013 are deemed to have been validly appointed on a regular basis.",
+                    "paras": [
+                        4
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both disputes involve employees seeking formal regularization of their long-standing employment status."
+            ],
+            "distinctions": [
+                "The precedent deals with statutory regularization under a specific provincial regularization act for contract staff, whereas the new case concerns industrial labour law under the Standing Orders Ordinance, 1968."
+            ],
+            "supporting_quote": "Obviously, under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013, there is no requisite period of service of a contractual employee prescribed and it was stipulated in section 3 of the Act ibid that at the time of promulgation of the Act i.e. on 25.03.2013 those who were in employment would be deemed to have been validly appointed on regular basis.",
+            "weight_note": "Reasoned judgment by the Supreme Court; ratio on statutory interpretation of provincial regularization law.",
+            "explanation": "The precedent interprets statutory regularization provisions for long-serving employees, providing helpful analogous reasoning on how continuous employment under statutory schemes is viewed, although it interprets a different enactment.",
+            "paras": [
+                4
+            ],
+            "quote_verified": true,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.1514,
+                "text_score": 0.249,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 1,
+                    "para_no": 4,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 1,
+                "quote_is": "legal_rule_or_holding",
+                "rule_would_decide_new_question": "no",
+                "shared_only_a_theme": true,
+                "verdict": "topically_related_only",
+                "reason": "The earlier case talks about a specific provincial law for contract workers, which does not help decide if a lineman can claim permanent status under the Standing Orders Ordinance, 1968."
+            },
+            "original_label": "applicable_by_analogy",
+            "adjusted_reason": "Changed by a second, independent check: The earlier case talks about a specific provincial law for contract workers, which does not help decide if a lineman can claim permanent status under the Standing Orders Ordinance, 1968."
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether the lineman is entitled to permanent status under the Standing Orders Ordinance, 1968.",
+            "precedent_issue": "Whether judicial officers and the staff of the district judiciary in Sindh are civil servants whose pay and allowances are governed by the Sindh Civil Servants Act 1973.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; deals with Sindh Civil Servants Act 1973 and judicial allowances.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Judicial officers and staff seeking special judicial allowances.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases touch broadly upon service law and employee emoluments or status."
+            ],
+            "distinctions": [
+                "The precedent specifically governs judicial officers and court staff under constitutional provisions and provincial civil servant laws, whereas the new case involves an electricity distribution company workman under the labour laws."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but entirely unrelated to industrial workmen or the Standing Orders Ordinance.",
+            "explanation": "This case is topically related as a service law dispute, but it answers an entirely different legal question concerning judicial branch allowances and civil servant status rather than the rights of an industrial workman under the Standing Orders Ordinance.",
+            "paras": [
+                39,
+                62
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.1425,
+                "text_score": 0.212,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 39,
+                    "page": 20
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 62,
+                    "page": 31
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether the lineman is entitled to permanent status under the Standing Orders Ordinance, 1968.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; deals with FIA Act 1974 and constitutional equality.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "FIA employees seeking post upgradation based on executive policy and Article 25 parity.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve government-linked employees seeking better service terms."
+            ],
+            "distinctions": [
+                "The precedent addresses executive policy on post upgradations and constitutional parity claims for law enforcement agencies, whereas the new case deals with statutory permanent workman rights under labour legislation."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but addresses a different legal question concerning post upgradation and executive policy.",
+            "explanation": "Although both fall under service law, this precedent deals exclusively with the executive discretion to upgrade posts and Article 25 equality claims, which does not answer whether a lineman is a permanent workman under the labour laws.",
+            "paras": [
+                7,
+                8
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.1356,
+                "text_score": 0.101,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 12,
+                    "para_no": 7,
+                    "page": 4
+                },
+                {
+                    "case_id": 12,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether the lineman is entitled to permanent status under the Standing Orders Ordinance, 1968.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly can be resolved in constitutional writ jurisdiction.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; deals with Elections Act 2017 and electoral disputes.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Dispute over nomination for a women's reserved seat in the National Assembly.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve questions of appropriate forum and jurisdiction."
+            ],
+            "distinctions": [
+                "The precedent concerns election law and parliamentary reserved seats, whereas the new case involves labour court jurisdiction over a workman's grievance petition."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on election law, completely irrelevant to labour disputes.",
+            "explanation": "This precedent is an election law judgment addressing specialized electoral tribunals and writ jurisdiction over political nominations, bearing no legal connection to labour disputes.",
+            "paras": [
+                5,
+                8
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0833,
+                "text_score": 0.401,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 11,
+                    "para_no": 5,
+                    "page": 2
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether the lineman is entitled to permanent status under the Standing Orders Ordinance, 1968.",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings in land consolidation litigation dating back to 1966.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; deals with land consolidation and Supreme Court leave refusal.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Decades-old land consolidation litigation challenging concurrent findings.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve petitions seeking leave to appeal before the apex court."
+            ],
+            "distinctions": [
+                "The precedent deals with property land consolidation disputes, whereas the new case concerns industrial labour rights."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order on land consolidation, no precedential value for labour law.",
+            "explanation": "This brief order concerns land consolidation disputes and does not set a legal rule applicable to the statutory rights of workmen under labour legislation.",
+            "paras": [
+                2,
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.0769,
+                "text_score": 0.278,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 9,
+                    "para_no": 2,
+                    "page": 1
+                },
+                {
+                    "case_id": 9,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether the lineman is entitled to permanent status under the Standing Orders Ordinance, 1968.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; deals with CDA Ordinance 1960 and land acquisition compensation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Compulsory land acquisition and compensation awards under the CDA Ordinance.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both discuss the legal effect of delay in asserting or satisfying claims."
+            ],
+            "distinctions": [
+                "The precedent governs land acquisition valuation and statutory compensation awards, whereas the new case involves employment status and labour court jurisdiction."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on land acquisition and fiscal valuation, inapplicable to service law or labour rights.",
+            "explanation": "Although the precedent discusses the effect of delay on legal claims, it does so within the specialized framework of land acquisition and property compensation, making it topically unrelated to a service law labour dispute.",
+            "paras": [
+                8,
+                10
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.217,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 2,
+                    "para_no": 8,
+                    "page": 5
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 10,
+                    "page": 6
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether the lineman is entitled to permanent status under the Standing Orders Ordinance, 1968.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue cancelling mutation No.422 and directing parties to the civil court.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; deals with revenue mutations and civil court jurisdiction.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Dispute over property mutation and rejection of plaints under Order VII Rule 11 CPC.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both mention questions of forum and jurisdiction."
+            ],
+            "distinctions": [
+                "The precedent relates to property mutations and civil court jurisdiction over land, whereas the new case involves labour forum jurisdiction over a lineman's employment status."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on property mutations, no relevance to labour law.",
+            "explanation": "This precedent deals with land revenue mutations and civil suits regarding property ownership, which has no legal overlap with an industrial worker's claim under labour legislation.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.0588,
+                "text_score": 0.197,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 3,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 3,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "The exact nature and operational hours of the duties performed by the lineman.",
+        "Whether the electricity distribution company has statutory service rules that exclude the applicability of the Standing Orders Ordinance, 1968."
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C6, C1, C7, C12, C11, C9, C2, C3: topically related only (not a precedent).",
+    "_seconds": 14.1
+}

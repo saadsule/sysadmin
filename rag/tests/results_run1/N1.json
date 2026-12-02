@@ -1,0 +1,462 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "criminal",
+        "procedural_posture": "The accused applies for bail before the court on the ground of statutory delay under the third proviso to section 497 of the Code of Criminal Procedure.",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The case is a new dispute that is not yet decided.",
+        "summary_one_paragraph": "The accused, charged with murder under section 302 of the Pakistan Penal Code, has been in jail for three years without the trial concluding through no fault of his own, and now applies for bail under the third proviso to section 497 of the Code of Criminal Procedure.",
+        "key_facts": [
+            {
+                "fact": "The accused is charged with murder under section 302 of the Pakistan Penal Code.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The accused has been in jail for three years and the trial has not concluded through no fault of his.",
+                "paras": [
+                    2
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure due to statutory delay where he has been in jail for three years and the trial has not concluded through no fault of his.",
+                "issue_type": "other",
+                "provisions": [
+                    "Code of Criminal Procedure s. 497",
+                    "Pakistan Penal Code s. 302"
+                ],
+                "material_facts": [
+                    "The accused is charged with murder under section 302 of the Pakistan Penal Code.",
+                    "He has been in jail for three years and the trial has not concluded through no fault of his."
+                ],
+                "arguments": [],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2,
+                    3
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.0909,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 8,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval_score": 0.0833,
+            "text_score": 0.692,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.434,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0714,
+            "text_score": 0.434,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.417,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.26,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0588,
+            "text_score": 0.253,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0.0556,
+            "text_score": 0.212,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure due to statutory delay.",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Respondent No. 3 was appointed as a daily wager and worked continuously for more than 14 years.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions handled by the same judge."
+            ],
+            "distinctions": [
+                "Candidate 6 is a service law matter concerning labor rights and regularization.",
+                "The new case is a criminal matter concerning bail under section 497 of the Code of Criminal Procedure for a murder charge."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in a completely different area of law.",
+            "explanation": "This case is in service law, whereas the new case is a criminal bail matter. They share no legal questions or statutory provisions.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.0909,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 8,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure due to statutory delay.",
+            "precedent_issue": "Whether provincial infrastructure development cesses fall within provincial legislative competence or encroach upon Parliament's authority over imports and exports.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Provincial statutes imposed a charge on goods entering or leaving the province from or for outside Pakistan.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve constitutional interpretation."
+            ],
+            "distinctions": [
+                "Candidate 8 deals with tax and legislative competence under the Constitution.",
+                "The new case deals with criminal procedure and statutory delay for bail."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in tax and legislative competence law.",
+            "explanation": "This precedent deals with provincial tax levies and legislative competence, which is completely unrelated to criminal bail provisions.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval": {
+                "case_id": 8,
+                "title": "C.A. No. 80 of 2020 etc.",
+                "retrieval_score": 0.0833,
+                "text_score": 0.692,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure due to statutory delay.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Respondents were appointed on contract basis through a competitive process in April 2009.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve statutory interpretation."
+            ],
+            "distinctions": [
+                "Candidate 1 is a service law matter regarding contract employee regularization.",
+                "The new case is a criminal matter regarding statutory delay in bail."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in service law.",
+            "explanation": "This precedent concerns service law and regularization of contract employees, which has no legal overlap with criminal bail.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.434,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure due to statutory delay.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land was acquired under an award dated 02.12.2008 and compensation remained unpaid.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve the concept of delay affecting legal rights."
+            ],
+            "distinctions": [
+                "Candidate 2 concerns land acquisition and compensation valuation dates.",
+                "The new case concerns criminal bail due to statutory delay under section 497 CrPC."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in land acquisition law.",
+            "explanation": "Although both cases involve the concept of delay, this precedent is strictly about land acquisition compensation and valuation, making it topically related only.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0714,
+                "text_score": 0.434,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure due to statutory delay.",
+            "precedent_issue": "Whether recommendations of the National Judicial Policy Making Committee possess statutory binding force or if inter-provincial pay disparities violate Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The High Court granted special judicial allowance equal to three times initial pay to the subordinate judiciary.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve procedural or constitutional provisions."
+            ],
+            "distinctions": [
+                "Candidate 7 is a service law and judicial administration case concerning salaries and allowances.",
+                "The new case is a criminal law case concerning statutory delay and bail."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in service and judicial administration law.",
+            "explanation": "This precedent deals with judicial salaries, service rules, and inter-provincial discrimination, which has no bearing on criminal bail for statutory delay.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.417,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure due to statutory delay.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "FIA employees sought upgradation from BPS-5 to BPS-7 and invoked Article 25.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve constitutional court proceedings."
+            ],
+            "distinctions": [
+                "Candidate 12 concerns service law upgradation and executive policy discretion.",
+                "The new case concerns criminal procedure and statutory delay for bail."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in service law.",
+            "explanation": "This precedent is about service law upgradation and executive policy, which is entirely different from criminal bail under section 497 CrPC.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.26,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure due to statutory delay.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat can be resolved in writ jurisdiction or must be pursued via an election petition.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "JUI-P submitted a priority list naming candidates for a women's reserved seat in the National Assembly.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve statutory remedies and jurisdictional questions."
+            ],
+            "distinctions": [
+                "Candidate 11 is an election law case concerning reserved seats and election tribunals.",
+                "The new case is a criminal law case concerning statutory delay for bail."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in election law.",
+            "explanation": "This precedent deals with election law and nomination disputes, sharing no legal issues with criminal bail under section 497 CrPC.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0588,
+                "text_score": 0.253,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure due to statutory delay.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The consolidation scheme was approved in 1975 and concurrent findings of fact were rendered by revenue authorities.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve procedural petitions."
+            ],
+            "distinctions": [
+                "Candidate 5 is a land revenue and property consolidation matter.",
+                "The new case is a criminal matter concerning bail for statutory delay."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order in land revenue law.",
+            "explanation": "This brief order deals with land revenue consolidation and writ maintainability, which is completely unrelated to criminal bail.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0.0556,
+                "text_score": 0.212,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the delay in the trial was caused by the act or conduct of the accused or any person acting on his behalf.",
+        "Whether the offense falls within the prohibitory clause of section 497 of the Code of Criminal Procedure and whether previous criminal record or other statutory exceptions apply."
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C6, C8, C1, C2, C7, C12, C11, C5: topically related only (not a precedent).",
+    "_seconds": 10.3
+}

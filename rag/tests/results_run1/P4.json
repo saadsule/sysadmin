@@ -1,0 +1,587 @@
+{
+    "new_case_brief": {
+        "parties": "Inspectors of the Intelligence Bureau v. Government",
+        "subject_area": "service law",
+        "procedural_posture": "Inspectors of the Intelligence Bureau filed a petition asking the court to order the Government to upgrade their posts from BPS-16 to BPS-17.",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "No reasons given in the judgment",
+        "summary_one_paragraph": "Inspectors of the Intelligence Bureau filed a petition alleging discrimination under Article 25 of the Constitution because inspectors in the Islamabad Police and Motorway Police were upgraded from BPS-16 to BPS-17 while their posts were not, despite performing similar policing work. The Government argued that upgradation is an executive policy decision and that the organizations are different.",
+        "key_facts": [
+            {
+                "fact": "Inspectors in the Islamabad Police and in the Motorway Police were upgraded from BPS-16 to BPS-17 by the Government.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The posts of Inspectors of the Intelligence Bureau were not upgraded from BPS-16 to BPS-17.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "Inspectors of the Intelligence Bureau perform similar policing work to the upgraded inspectors.",
+                "paras": [
+                    2
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the failure of the Government to upgrade the posts of Inspectors of the Intelligence Bureau from BPS-16 to BPS-17 while upgrading inspectors in the Islamabad Police and Motorway Police constitutes discrimination under Article 25 of the Constitution.",
+                "issue_type": "service_law_entitlement",
+                "provisions": [
+                    "Constitution 1973 Art. 25"
+                ],
+                "material_facts": [
+                    "Inspectors in Islamabad Police and Motorway Police were upgraded from BPS-16 to BPS-17.",
+                    "Inspectors of the Intelligence Bureau were not upgraded and perform similar policing work."
+                ],
+                "arguments": [
+                    "The petitioners argue that not upgrading their posts while upgrading other police posts is discrimination under Article 25 of the Constitution because they do similar policing work.",
+                    "The Government argues that upgradation is a policy decision for the executive and that the organisations are different."
+                ],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2,
+                    3
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.2126,
+            "text_score": 1,
+            "provision_score": 1,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art25"
+            ]
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.2088,
+            "text_score": 0.18,
+            "provision_score": 1,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art25"
+            ]
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.1514,
+            "text_score": 0.053,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.1169,
+            "text_score": 0.124,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.047,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.035,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 8,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval_score": 0.0588,
+            "text_score": 0.022,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0,
+            "text_score": 0,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 12,
+            "label": "directly_applicable",
+            "new_issue": "Whether the failure of the Government to upgrade the posts of Inspectors of the Intelligence Bureau from BPS-16 to BPS-17 while upgrading inspectors in the Islamabad Police and Motorway Police constitutes discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution when other police and security organizations have been granted such upgradations.",
+            "same_legal_question": "identical",
+            "provision_match": "Same provision: Constitution of Pakistan, 1973, Article 25.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Employees of a law enforcement\/security organization sought upgradation by claiming parity with other police and security organizations.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "The claim was defended on the ground that upgradation is an executive policy matter and organizations have different service structures.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Upgradation of government posts is strictly a policy matter falling within the exclusive domain of the executive authority, involving administrative judgment and resource evaluation, and courts do not interfere unless there is manifest illegality, infringement of fundamental rights, or unconstitutional discrimination.",
+                    "paras": [
+                        7
+                    ]
+                },
+                {
+                    "principle": "An assumption of parity between distinct government organizations governed by separate statutory foundations, institutional objectives, and legal frameworks cannot be sustained to defend the principle of reasonable classification under Article 25 of the Constitution for service benefits or upgradation.",
+                    "paras": [
+                        8
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve government employees seeking upgradation of their posts based on parity with other law enforcement or police organizations under Article 25 of the Constitution.",
+                "Both cases raise the defense that upgradation is an exclusive executive policy matter."
+            ],
+            "distinctions": [
+                "The new case concerns Inspectors of the Intelligence Bureau seeking BPS-17, whereas the precedent concerned FIA employees seeking lower grade upgradations."
+            ],
+            "supporting_quote": "The functions of ICTP, IB, ASF and Punjab Police have different constitutional mandate, statutory bases, institutional objectives, training protocols, functional mechanics and any attempt to equate them for the service benefits or upgradation purpose to defend the principle of reasonable classification under Article 25 of the Constitution, 1973. An assumption of parity between two organizations is misconceived and legally flawed.",
+            "weight_note": "Reasoned judgment by the Supreme Court, serving as a binding precedent on the identical legal question.",
+            "explanation": "This case is directly applicable because it addresses the exact same legal issue under Article 25 concerning whether an intelligence or law enforcement agency can claim grade upgradation by drawing parity with other police organizations.",
+            "paras": [
+                7,
+                8
+            ],
+            "quote_verified": true,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.2126,
+                "text_score": 1,
+                "provision_score": 1,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art25"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 12,
+                    "para_no": 7,
+                    "page": 4
+                },
+                {
+                    "case_id": 12,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether the failure of the Government to upgrade the posts of Inspectors of the Intelligence Bureau from BPS-16 to BPS-17 while upgrading inspectors in the Islamabad Police and Motorway Police constitutes discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether disparities in pay and allowances of judicial officers and staff between different provinces constitute unconstitutional discrimination under Article 25 of the Constitution.",
+            "same_legal_question": "analogous",
+            "provision_match": "Same constitutional provision: Article 25 of the Constitution of Pakistan, 1973.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Employees claimed entitlement based on comparisons with another group that received financial benefits.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Article 25 of the Constitution is only attracted where there is an apple-to-apple comparison between employees who are equally placed under the same employer with the same resources.",
+                    "paras": [
+                        35
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve a claim of discrimination under Article 25 of the Constitution based on a comparison with another group of government servants who received higher financial benefits or grades."
+            ],
+            "distinctions": [
+                "The precedent dealt with inter-provincial pay disparities and judicial allowances, whereas the new case concerns intra-service grade upgradation among federal law enforcement organizations."
+            ],
+            "supporting_quote": "It is also important to bear in mind that Article 25 of the Constitution is only attracted where there is an apple-to-apple, comparison. In the present case, this is not the position because both sets of individuals... are not equally placed. There is an obvious criterion which differentiates the two categories i.e. they are employed by different employers with different financial and other resources.",
+            "weight_note": "Reasoned judgment of the Supreme Court establishing general principles on Article 25 comparisons.",
+            "explanation": "[Downgraded automatically: the model could not quote words from the cited paragraphs that support this match.] The precedent is applicable by analogy because its specific rule regarding the necessity of an 'apple-to-apple' comparison under Article 25 logically carries over to claims of parity in grade upgradations between different public sector organizations.",
+            "paras": [
+                35
+            ],
+            "quote_verified": false,
+            "original_label": "applicable_by_analogy",
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.2088,
+                "text_score": 0.18,
+                "provision_score": 1,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art25"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 35,
+                    "page": 18
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether the failure of the Government to upgrade the posts of Inspectors of the Intelligence Bureau from BPS-16 to BPS-17 while upgrading inspectors in the Islamabad Police and Motorway Police constitutes discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process whose positions were converted to sanctioned regular posts are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; different statutory framework (Sindh Act of 2013).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Contract employees sought regularization under a specific provincial regularization statute.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases fall broadly under service law."
+            ],
+            "distinctions": [
+                "The precedent deals exclusively with the statutory regularization of contract employees under a provincial enactment, whereas the new case concerns constitutional discrimination and grade upgradation for permanent government inspectors."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on an entirely unrelated service law topic (contract regularization).",
+            "explanation": "This case is topically related only because it deals with service law, but it concerns the regularization of contract employees under a specific provincial statute rather than equality and upgradation under Article 25.",
+            "paras": [
+                4
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.1514,
+                "text_score": 0.053,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 1,
+                    "para_no": 4,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether the failure of the Government to upgrade the posts of Inspectors of the Intelligence Bureau from BPS-16 to BPS-17 while upgrading inspectors in the Islamabad Police and Motorway Police constitutes discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether a daily wager continuously engaged for 14 years is entitled to be declared a permanent workman under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; governs labor and industrial employment standing orders.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Daily wage worker sought permanent workman status under the Standing Orders Ordinance.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases relate to employment and employment status disputes."
+            ],
+            "distinctions": [
+                "The precedent relates to labor law, daily wagers, and the West Pakistan Industrial and Commercial Employment (Standing Orders) Ordinance, 1968, whereas the new case involves constitutional non-discrimination and grade upgradation for civil government inspectors."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on industrial labor law, inapplicable to federal civil service upgradation.",
+            "explanation": "This case is topically related only because it involves employment rights, but it addresses industrial labor and daily wagers under the Standing Orders Ordinance rather than constitutional equality in government service grades.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.1169,
+                "text_score": 0.124,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 6,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 6,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether the failure of the Government to upgrade the posts of Inspectors of the Intelligence Bureau from BPS-16 to BPS-17 while upgrading inspectors in the Islamabad Police and Motorway Police constitutes discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for compensation.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; governs land acquisition and urban development.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land owners challenged compensation valuation and delay under the CDA Ordinance.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions examining administrative or executive actions for alleged illegality or delay."
+            ],
+            "distinctions": [
+                "The precedent concerns land acquisition, property compensation, and the CDA Ordinance, whereas the new case concerns civil service law and constitutional equality under Article 25."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment concerning land acquisition and fiscal compensation rules.",
+            "explanation": "This case is topically related only as it involves public law remedies, but its legal focus is entirely on land acquisition compensation and statutory property valuation under the CDA Ordinance.",
+            "paras": [
+                6,
+                8
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.047,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 2,
+                    "para_no": 6,
+                    "page": 4
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 8,
+                    "page": 5
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether the failure of the Government to upgrade the posts of Inspectors of the Intelligence Bureau from BPS-16 to BPS-17 while upgrading inspectors in the Islamabad Police and Motorway Police constitutes discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly can be resolved in constitutional writ jurisdiction or requires an election petition under Article 225.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; governs electoral disputes and the Elections Act, 2017.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Parties disputed a parliamentary election nomination and sought relief via writ petition.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve litigants invoking constitutional writ jurisdiction to challenge an administrative or official action."
+            ],
+            "distinctions": [
+                "The precedent deals with election law, parliamentary reserved seats, and the exclusive jurisdiction of Election Tribunals under Article 225, whereas the new case involves service law and equal treatment in government employment grades under Article 25."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on election disputes and electoral law.",
+            "explanation": "This case is topically related only because it discusses the limits of constitutional writ jurisdiction, but it specifically applies to electoral laws and parliamentary nominations rather than service law and discrimination.",
+            "paras": [
+                5,
+                8
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.035,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 11,
+                    "para_no": 5,
+                    "page": 2
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 8,
+            "label": "topically_related_only",
+            "new_issue": "Whether the failure of the Government to upgrade the posts of Inspectors of the Intelligence Bureau from BPS-16 to BPS-17 while upgrading inspectors in the Islamabad Police and Motorway Police constitutes discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether provincial infrastructure development cesses on goods entering or leaving a province fall within provincial legislative competence or federal import\/export authority.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; governs legislative competence and taxation powers.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Taxpayers challenged provincial infrastructure cesses as an encroachment on federal tax powers.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve constitutional interpretation and the distribution of powers."
+            ],
+            "distinctions": [
+                "The precedent addresses tax law, legislative competence, and federal-provincial legislative lists, whereas the new case involves service law and fundamental rights regarding government employment grades."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on tax legislation and constitutional distribution of legislative powers.",
+            "explanation": "This case is topically related only because it involves constitutional adjudication, but it deals exclusively with tax legislation and legislative competence rather than civil service rights and equality.",
+            "paras": [
+                5,
+                9
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval": {
+                "case_id": 8,
+                "title": "C.A. No. 80 of 2020 etc.",
+                "retrieval_score": 0.0588,
+                "text_score": 0.022,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 8,
+                    "para_no": 5,
+                    "page": 49
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 9,
+                    "page": 50
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether the failure of the Government to upgrade the posts of Inspectors of the Intelligence Bureau from BPS-16 to BPS-17 while upgrading inspectors in the Islamabad Police and Motorway Police constitutes discrimination under Article 25 of the Constitution.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside a Member Board of Revenue order cancelling a land mutation and directing parties to the civil court.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; governs land revenue mutations and civil procedure.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Litigants challenged revenue mutation cancellations and prior civil court rejections.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve civil litigation reaching the highest court."
+            ],
+            "distinctions": [
+                "The precedent concerns land revenue mutations and property entitlement in civil courts, whereas the new case concerns administrative policy decisions on service grade upgradations under Article 25."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on land revenue records and civil court jurisdiction.",
+            "explanation": "This case is topically related only because it involves property and revenue records litigation, having no bearing on service law or government post upgradations.",
+            "paras": [
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0,
+                "text_score": 0,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 3,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [],
+    "overall": "Final labels after quote verification - C12: directly applicable; C7, C1, C6, C2, C11, C8, C3: topically related only (not a precedent).",
+    "_seconds": 12.8
+}

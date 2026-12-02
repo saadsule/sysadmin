@@ -1,0 +1,616 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "compensation",
+        "procedural_posture": "A writ petition filed by landowners challenging the delayed compensation and seeking assessment at current market value.",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The text describes an undecided dispute without a final judgment or reasoning.",
+        "summary_one_paragraph": "The Capital Development Authority acquired land and announced an award in 2008, but failed to pay compensation for over a decade. Landowners filed a writ petition demanding compensation at current market value due to the long delay, while the Authority argued that the original award remains unchanged and delay alone does not warrant fresh valuation.",
+        "key_facts": [
+            {
+                "fact": "The Capital Development Authority acquired land in an Islamabad sector and announced an award in 2008.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "Compensation was not paid to the landowners for over a decade.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "Landowners filed a writ petition seeking compensation at today's market value rather than the 2008 award value.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The Authority contends that the award has not been changed and delay alone does not entitle landowners to a fresh valuation.",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether landowners are entitled to compensation at today's market value rather than the 2008 award value due to a delay of over a decade in payment.",
+                "issue_type": "compensation",
+                "provisions": [],
+                "material_facts": [
+                    "Land acquired by Capital Development Authority with an award announced in 2008",
+                    "Compensation remained unpaid for over a decade",
+                    "Landowners filed a writ petition for revaluation based on current market value"
+                ],
+                "arguments": [
+                    "Landowners argued that because of the long delay they should be paid compensation at today's market value.",
+                    "The Authority argued that the award has not been changed and delay alone does not entitle anyone to a fresh valuation."
+                ],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2,
+                    3
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0909,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.0833,
+            "text_score": 0.204,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.163,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.0714,
+            "text_score": 0.154,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 8,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.138,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.0625,
+            "text_score": 0.09,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0588,
+            "text_score": 0.077,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.0556,
+            "text_score": 0.073,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 2,
+            "label": "directly_applicable",
+            "new_issue": "Whether landowners are entitled to compensation at today's market value rather than the 2008 award value due to a delay of over a decade in payment.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein without lawful modification of the award.",
+            "same_legal_question": "identical",
+            "provision_match": "Same provision\/subject matter under Capital Development Authority Ordinance, 1960 and valuation principles.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land was acquired under an award dated 02.12.2008.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "Compensation remained unpaid or undeposited over a long period, leading to claims for market reassessment based on delay.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "An acquisition award is binding on both the acquiring authority and the claimant; failure to pay warrants lawful payment and statutory additional compensation, but mere delay does not alter the applicable valuation date or enlarge the entitlement.",
+                    "paras": [
+                        8,
+                        10
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve land acquisition by the Capital Development Authority in Islamabad with an award announced in 2008.",
+                "Both cases feature a prolonged delay in the payment of compensation exceeding a decade.",
+                "Landowners in both cases are seeking revaluation of compensation at current market rates rather than the original award value due to the delay."
+            ],
+            "distinctions": [
+                "There are no material distinctions affecting this legal issue between the two cases."
+            ],
+            "supporting_quote": "Administrative delay neither alters that date nor, by itself, permits reopening an operative award at prevailing market rates.",
+            "weight_note": "Reasoned judgment by the Federal Constitutional Court; highly persuasive and binding precedent directly on point (ratio decidendi).",
+            "explanation": "This case is directly applicable because it addresses the exact same legal question regarding whether prolonged delay in paying compensation under a 2008 Capital Development Authority award permits reassessing land value at current market rates. The court held that delay does not alter the statutory valuation date, which is precisely the point disputed in the new case.",
+            "paras": [
+                8,
+                10,
+                11
+            ],
+            "quote_verified": true,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0909,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 2,
+                    "para_no": 8,
+                    "page": 5
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 10,
+                    "page": 6
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 11,
+                    "page": 6
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 2,
+                "quote_is": "legal_rule_or_holding",
+                "rule_would_decide_new_question": "yes",
+                "shared_only_a_theme": false,
+                "verdict": "keep",
+                "reason": "The earlier case directly answers the new case's question by holding that administrative delay does not allow landowners to get today's market value instead of the older award value."
+            }
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether landowners are entitled to compensation at today's market value rather than the 2008 award value due to a delay of over a decade in payment.",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C6 deals with labour\/service law and the Standing Orders Ordinance, whereas the new case deals with land acquisition and property compensation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "An employee worked for 14 years without filing a grievance petition due to fear of losing employment.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both situations involve a long time gap of more than a decade before formal legal action was initiated by an aggrieved party."
+            ],
+            "distinctions": [
+                "C6 concerns service law and an employee's continuous cause of action for permanent status under labour statutes, whereas the new case concerns land acquisition compensation against a development authority.",
+                "The legal provisions and remedies invoked are entirely different."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals with a completely different branch of law (service law\/labour relations).",
+            "explanation": "This candidate is topically related only because it deals with service law and limitation periods for employees, which has no direct bearing on land acquisition compensation values. Although it involves a long delay, the legal rules governing labour rights and continuous cause of action do not transfer to property valuation rules under land acquisition laws.",
+            "paras": [
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.0833,
+                "text_score": 0.204,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 6,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether landowners are entitled to compensation at today's market value rather than the 2008 award value due to a delay of over a decade in payment.",
+            "precedent_issue": "Whether recommendations of the National Judicial Policy Making Committee possess statutory binding force, and whether pay disparities constitute unconstitutional discrimination.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C7 concerns judicial allowances, service law, and constitutional equality under Article 25, whereas the new case concerns property compensation and land acquisition delay.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Judicial officers and staff sought salary and allowance parity across provinces.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve constitutional arguments invoking fundamental rights such as Articles 4, 23, or 25."
+            ],
+            "distinctions": [
+                "C7 addresses service law, judicial branch administrative control, and inter-provincial pay discrimination, whereas the new case concerns land acquisition compensation and statutory award valuation dates.",
+                "The substantive statutory frameworks and legal inquiries are entirely distinct."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on service law and judicial independence, but irrelevant to property acquisition valuation.",
+            "explanation": "This candidate is topically related only because it discusses general constitutional principles like discrimination under Article 25 and executive duties, but it answers a completely different legal question regarding judicial salaries and administrative control. It provides no rule for determining land compensation values after a delay.",
+            "paras": [
+                32,
+                33
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.163,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 32,
+                    "page": 17
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 33,
+                    "page": 17
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether landowners are entitled to compensation at today's market value rather than the 2008 award value due to a delay of over a decade in payment.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of the petitioners' writ petition where the 70-Kanal property decree can be executed and the remaining property has been dealt with in accordance with law.",
+            "same_legal_question": "analogous",
+            "provision_match": "Related context of property rights and pursuing remedies through execution of existing determinations rather than open-ended litigation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Property ownership and compensation were determined by prior court findings.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "A decreed property or award exists which can be acted upon by an executing or statutory forum.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "A decreed property already upheld in favour of a party should be pursued through execution before the executing court rather than supplementary writ litigation when no other issues remain and the rest of the property has been dealt with in accordance with law.",
+                    "paras": [
+                        2
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve landowners seeking remedies regarding property awards and compensation through writ petitions.",
+                "Both cases emphasize adherence to established awards and proper procedural avenues rather than creating new entitlements through repeated litigation."
+            ],
+            "distinctions": [
+                "C4 deals with executing a specific civil court decree for a 70-Kanal property, whereas the new case concerns whether a 2008 land acquisition award can be revalued at current market rates due to delay.",
+                "The precise procedural posture and legal remedies sought differ."
+            ],
+            "supporting_quote": "A decreed property already upheld in favour of a party should be pursued through execution before the executing court rather than supplementary writ litigation when no other issues remain and the rest of the property has been dealt with in accordance with law.",
+            "weight_note": "Brief order refusing leave; persuasive only as to general procedural approach regarding established property awards.",
+            "explanation": "This candidate is applicable by analogy because it reinforces the principle that once property rights and awards are formally established, parties must seek implementation through proper execution channels rather than attempting to reopen settled entitlements through broad writ litigation. This reasoning supports the stance that an existing 2008 award governs the parties and cannot be casually rewritten.",
+            "paras": [
+                2
+            ],
+            "quote_verified": false,
+            "original_label": "applicable_by_analogy",
+            "adjusted_reason": "Changed automatically: the AI could not quote words from the cited paragraphs that support this match.",
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.0714,
+                "text_score": 0.154,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 4,
+                    "para_no": 2,
+                    "page": 1
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 8,
+            "label": "topically_related_only",
+            "new_issue": "Whether landowners are entitled to compensation at today's market value rather than the 2008 award value due to a delay of over a decade in payment.",
+            "precedent_issue": "Whether provincial infrastructure development cesses imposed on goods entering or leaving a province fall within provincial legislative competence or encroach upon Parliament's exclusive authority over imports and exports.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C8 deals with tax law, fiscal cesses, and legislative competence under the Federal Legislative List, whereas the new case deals with land acquisition compensation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Provincial statutes imposed infrastructure development cesses on goods entering or leaving a province.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve constitutional challenges to government financial exactions (taxes\/cesses versus land acquisition payments)."
+            ],
+            "distinctions": [
+                "C8 concerns federal-provincial legislative competence over taxation and trade entries under Article 142, whereas the new case concerns individual property compensation and valuation dates under land acquisition awards.",
+                "The legal issues, statutes, and constitutional provisions are completely unrelated."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment of the Supreme Court on tax and fiscal law, but entirely outside the scope of land acquisition valuation.",
+            "explanation": "This candidate is topically related only because it involves constitutional interpretation, but the legal question addresses tax legislation and legislative competence. It shares no common legal rule or statutory provision with the landowner's claim for revaluation of an acquisition award.",
+            "paras": [
+                1,
+                9
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval": {
+                "case_id": 8,
+                "title": "C.A. No. 80 of 2020 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.138,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 8,
+                    "para_no": 1,
+                    "page": 48
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 9,
+                    "page": 50
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether landowners are entitled to compensation at today's market value rather than the 2008 award value due to a delay of over a decade in payment.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C3 concerns revenue mutations, Board of Revenue powers, and civil court jurisdiction regarding property title disputes, whereas the new case concerns statutory land acquisition compensation revaluation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A revenue mutation (Mutation No.422) was challenged before revenue authorities and civil courts.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve real estate and property matters originating from revenue records or administrative awards in Pakistan."
+            ],
+            "distinctions": [
+                "C3 deals with private property mutations, Board of Revenue orders, and the rejection of plaints under Order VII Rule 11 CPC, whereas the new case concerns a public land acquisition award by the Capital Development Authority and claims for market revaluation.",
+                "The underlying legal questions and statutory frameworks are distinct."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on civil procedure and revenue mutations, but does not address compulsory land acquisition compensation or valuation dates.",
+            "explanation": "This candidate is topically related only because it involves property and revenue records, but it answers a different question concerning private land mutations and civil suit rejections. It offers no guidance on whether delay in paying a compulsory acquisition award permits market revaluation.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.0625,
+                "text_score": 0.09,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 3,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 3,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether landowners are entitled to compensation at today's market value rather than the 2008 award value due to a delay of over a decade in payment.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C11 concerns election law, reserved seats, and the exclusivity of election tribunals under Article 225, whereas the new case concerns land acquisition compensation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Political parties and candidates disputed a notification for a women's reserved seat in the National Assembly.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve writ petitions filed in the High Court challenging administrative or official notifications."
+            ],
+            "distinctions": [
+                "C11 addresses election disputes, nomination papers, and statutory election tribunals, whereas the new case addresses land acquisition awards and compensation valuation by a development authority.",
+                "The substantive areas of law are entirely different."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on election law and constitutional writ maintainability, but irrelevant to land acquisition compensation.",
+            "explanation": "This candidate is topically related only because it discusses the limits of constitutional writ jurisdiction when alternative remedies exist, but it arises in the entirely separate context of election law. It does not provide any legal rule applicable to property acquisition awards or compensation delays.",
+            "paras": [
+                4,
+                8
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0588,
+                "text_score": 0.077,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 11,
+                    "para_no": 4,
+                    "page": 2
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether landowners are entitled to compensation at today's market value rather than the 2008 award value due to a delay of over a decade in payment.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as 'plant', 'capital goods' or 'capital equipment' under S.R.O. 575(I)\/2006 and related fiscal notifications, and whether mechanical integration can be required without statutory authority.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; C10 concerns tax exemptions, customs tariffs, and fiscal concessions for industrial imports, whereas the new case concerns land acquisition compensation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Importers sought tax exemptions and customs concessions for prefabricated industrial structures.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve a challenge to government agency decisions regarding financial entitlements or statutory benefits."
+            ],
+            "distinctions": [
+                "C10 deals with customs duties, tax concessions, and industrial plant definitions under fiscal statutes, whereas the new case deals with land acquisition awards and compensation revaluation.",
+                "The legal issues, statutory provisions, and subject matter are completely separate."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on tax and customs law, but does not apply to land acquisition compensation disputes.",
+            "explanation": "This candidate is topically related only because it involves administrative interpretation of statutory benefits, but it is confined entirely to tax and customs law regarding industrial machinery. It shares no common legal principles with land acquisition compensation and valuation dates.",
+            "paras": [
+                4,
+                5
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.0556,
+                "text_score": 0.073,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 10,
+                    "para_no": 4,
+                    "page": 2
+                },
+                {
+                    "case_id": 10,
+                    "para_no": 5,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the Capital Development Authority made any formal or lawful modification to the 2008 award.",
+        "Whether the landowners previously sought and received any statutory additional compensation or solatium for delayed payment under the governing acquisition laws."
+    ],
+    "overall": "Final labels after quote verification - C2: directly applicable; C6, C7, C4, C8, C3, C11, C10: topically related only (not a precedent).",
+    "_seconds": 18
+}

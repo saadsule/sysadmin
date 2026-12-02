@@ -1,0 +1,420 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "criminal law",
+        "procedural_posture": "The accused applies for bail before the court on the ground of statutory delay under the Code of Criminal Procedure.",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The text describes an undecided dispute with no court holding or reasoning provided yet.",
+        "summary_one_paragraph": "The accused, charged with murder under section 302 of the Pakistan Penal Code, applies for bail due to statutory delay under the third proviso to section 497 of the Code of Criminal Procedure, having spent three years in jail without the trial concluding through no fault of his.",
+        "key_facts": [
+            {
+                "fact": "The accused is charged with murder under section 302 of the Pakistan Penal Code.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The accused has been in jail for three years and the trial has not concluded through no fault of his.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The accused applies for bail on the ground of statutory delay under the third proviso to section 497 of the Code of Criminal Procedure.",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure on the ground of statutory delay when he has been in jail for three years and the trial has not concluded through no fault of his.",
+                "issue_type": "other",
+                "provisions": [
+                    "Pakistan Penal Code s. 302",
+                    "Code of Criminal Procedure s. 497"
+                ],
+                "material_facts": [
+                    "The accused is charged with murder under section 302 of the Pakistan Penal Code.",
+                    "The accused has been in jail for three years and the trial has not concluded through no fault of his."
+                ],
+                "arguments": [],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2,
+                    3
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 8,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval_score": 0.0909,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.0833,
+            "text_score": 0.947,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.627,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0714,
+            "text_score": 0.627,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.602,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.376,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0588,
+            "text_score": 0.365,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0.0556,
+            "text_score": 0.306,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 8,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure on the ground of statutory delay when he has been in jail for three years and the trial has not concluded through no fault of his.",
+            "precedent_issue": "Whether provincial infrastructure development cesses fall within provincial legislative competence or encroach upon Parliament's exclusive authority over imports, exports, and interprovincial trade.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve constitutional interpretation by the apex court."
+            ],
+            "distinctions": [
+                "The new case concerns criminal bail under the Code of Criminal Procedure, whereas the precedent concerns provincial tax and legislative competence under the Constitution."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on tax legislation; no precedential weight for criminal bail under section 497 CrPC.",
+            "explanation": "This tax case deals with legislative competence and provincial cesses under the Constitution, which has no legal overlap with the question of statutory bail for an accused person under section 497 of the Code of Criminal Procedure.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval": {
+                "case_id": 8,
+                "title": "C.A. No. 80 of 2020 etc.",
+                "retrieval_score": 0.0909,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure on the ground of statutory delay when he has been in jail for three years and the trial has not concluded through no fault of his.",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both matters involve statutory interpretation in a court proceeding."
+            ],
+            "distinctions": [
+                "The new case involves criminal law and bail, whereas the precedent involves service law and labor rights.",
+                "The statutory provisions and legal tests are completely unrelated."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment in service law; not applicable to criminal bail.",
+            "explanation": "This precedent interprets labor and service laws regarding permanent workmen status and limitation periods, whereas the new case involves criminal bail due to trial delay under the Code of Criminal Procedure.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.0833,
+                "text_score": 0.947,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure on the ground of statutory delay when he has been in jail for three years and the trial has not concluded through no fault of his.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process whose positions were converted to sanctioned regular posts are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve statutory interpretation of specific legislative enactments."
+            ],
+            "distinctions": [
+                "The new case deals with criminal bail under the Code of Criminal Procedure, while the precedent deals with the regularization of contract employees under a provincial service statute."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on service regularization; irrelevant to criminal jurisprudence.",
+            "explanation": "The precedent concerns the regularization of contract employees under provincial service law, which has no connection to statutory bail for criminal offenses.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.627,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure on the ground of statutory delay when he has been in jail for three years and the trial has not concluded through no fault of his.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein without lawful modification of the award.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases examine the legal effect of delay in a statutory framework."
+            ],
+            "distinctions": [
+                "The new case concerns personal liberty and bail under criminal law, whereas the precedent concerns property acquisition awards and monetary compensation under land development laws."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on land acquisition; no weight for criminal bail questions.",
+            "explanation": "This precedent addresses land acquisition and compensation valuation rules, sharing no legal issues or statutory provisions with a criminal bail petition.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0714,
+                "text_score": 0.627,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure on the ground of statutory delay when he has been in jail for three years and the trial has not concluded through no fault of his.",
+            "precedent_issue": "Whether the recommendations of the National Judicial Policy Making Committee possess statutory binding force and can be enforced through writ jurisdiction.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both decisions involve superior court jurisprudence."
+            ],
+            "distinctions": [
+                "The new case is a criminal matter concerning statutory bail, whereas the precedent is a service law matter concerning judicial allowances, pay structures, and the civil servant status of court staff."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on service law and judicial allowances; inapplicable to criminal bail.",
+            "explanation": "The precedent evaluates service law entitlements, pay parity, and judicial independence for court staff and judges, which is entirely distinct from criminal bail based on trial delays.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.602,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure on the ground of statutory delay when he has been in jail for three years and the trial has not concluded through no fault of his.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve constitutional or statutory interpretation by the judiciary."
+            ],
+            "distinctions": [
+                "The new case involves criminal law and bail rights, whereas the precedent involves administrative policy, post upgradations, and service law under Article 25."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on service upgradation policy; irrelevant to criminal bail.",
+            "explanation": "This precedent deals with government service upgradation policies and equal pay claims for agency employees, bearing no relation to criminal procedure and statutory bail.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.376,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure on the ground of statutory delay when he has been in jail for three years and the trial has not concluded through no fault of his.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly can be resolved in writ jurisdiction or must be pursued through an election petition under Article 225.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases examine procedural rules and appropriate forums for relief."
+            ],
+            "distinctions": [
+                "The new case concerns criminal bail under the Code of Criminal Procedure, while the precedent concerns electoral disputes and election petitions under the Elections Act, 2017."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on election law; no precedential application to criminal trials.",
+            "explanation": "The precedent focuses on election petitions, reserved seats, and electoral dispute forums, which share no legal question with criminal trial delay and bail.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0588,
+                "text_score": 0.365,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether the accused is entitled to bail under the third proviso to section 497 of the Code of Criminal Procedure on the ground of statutory delay when he has been in jail for three years and the trial has not concluded through no fault of his.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [],
+            "applicable_principles": [],
+            "similarities": [
+                "Both proceedings involve court adjudications."
+            ],
+            "distinctions": [
+                "The new case is a criminal bail application under the Code of Criminal Procedure, whereas the precedent is a revenue and land consolidation matter."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order on revenue consolidation; no weight for criminal bail.",
+            "explanation": "The precedent relates to land revenue consolidation and the maintainability of writ petitions against concurrent findings of fact, which is entirely unrelated to criminal bail jurisprudence.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0.0556,
+                "text_score": 0.306,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the delay in the trial was caused by the accused or any person acting on his behalf."
+    ],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C8, C6, C1, C2, C7, C12, C11, C5: topically related only (not a precedent).",
+    "_seconds": 10.7
+}

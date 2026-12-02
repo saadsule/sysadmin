@@ -1,0 +1,558 @@
+{
+    "new_case_brief": {
+        "parties": "Federation of Pakistan \/ Revenue Authorities v. Aisha Steel Mills etc. \/ M\/s Orient Material (Private) Limited",
+        "subject_area": "tax \/ fiscal \/ customs",
+        "procedural_posture": "Appeals against the High Court of Sindh’s judgment allowing claims for tax concessions were transferred from the Supreme Court following the Constitution (Twenty-seventh Amendment) Act, 2025. A connected petition was filed directly under Article 175F(1)(c) challenging the Lahore High Court’s judgment declining M\/s Orient Material (Private) Limited’s claim.",
+        "outcome": "The appeals filed by the Federation and Revenue authorities are dismissed, and the High Court of Sindh’s judgment dated 16.11.2010 is upheld. Orient Material’s petition is converted into an appeal and allowed, setting aside the impugned judgment of the Lahore High Court and the departmental order dated 07.10.2022. Office Memorandums dated 22.01.2021 and 02.03.2021 are declared without lawful authority insofar as they exclude prefabricated industrial structures or require mechanical linkage.",
+        "precedential_weight": "reasoned_judgment",
+        "weight_reason": "The court provided detailed legal reasoning addressing statutory interpretation of fiscal exemptions, the definition of plant and capital goods, and administrative law principles.",
+        "summary_one_paragraph": "These matters involve divergent High Court judgments regarding import exemptions and concessions for prefabricated industrial structures under S.R.O. 575(I)\/2006, the Special Economic Zones Act, 2012, PCT heading 9917(2), and S.R.O. 41(I)\/2009. The Supreme Court held that prefabricated industrial structures cannot be excluded from 'plant', 'capital goods', or 'capital equipment' merely because they are described as buildings, classified outside the machinery chapters, or lack mechanical attachment to production machinery. Eligibility depends on functional integration and compliance with statutory conditions. Consequently, the Revenue's appeals were dismissed and Orient Material's appeal was allowed.",
+        "key_facts": [
+            {
+                "fact": "The respondent-company in the Sindh cases imported prefabricated structures for a steel rolling mill at Bin Qasim, Karachi, and claimed concessions under Serial No.21 of S.R.O. 575(I)\/2006, which the Revenue rejected on 02.09.2008.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The High Court of Sindh allowed Constitutional Petition No. D-2330\/2008, holding that the structures qualified as plant and capital goods and that the aggregate import value attracted the exception to the local-manufacture condition.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "In F.C.P.L.A. No.1576\/2026, M\/s Orient Material (Private) Limited claimed exemption under PCT heading 9917(2) for prefabricated steel structures imported for its ceramic manufacturing unit in the Faisalabad Special Economic Zone.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "Following a judicial remand, the FBR rejected Orient’s claim on 07.10.2022 for lack of mechanical linkage with production machinery, and the Lahore High Court upheld that decision in Writ Petition No.63821\/2022 on 14.05.2026.",
+                "paras": [
+                    2
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether imported prefabricated industrial structures qualify as 'plant', 'capital goods' or 'capital equipment' under S.R.O. 575(I)\/2006, the Special Economic Zones Act, 2012, and related fiscal notifications, and whether mechanical integration with production machinery can be required without statutory authority.",
+                "issue_type": "tax_fiscal",
+                "provisions": [
+                    "Customs Act 1969 s. 30",
+                    "Customs Act 1969 s. 30A",
+                    "Customs Act 1969 Fifth Schedule Part I",
+                    "Special Economic Zones Act 2012 s. 2",
+                    "Special Economic Zones Act 2012 s. 3(e)",
+                    "Special Economic Zones Act 2012 s. 34",
+                    "Special Economic Zones Act 2012 s. 35",
+                    "Special Economic Zones Act 2012 s. 37(a)",
+                    "Constitution of Pakistan 1973 Art. 175F(1)(c)",
+                    "Constitution of Pakistan 1973 Art. 199"
+                ],
+                "material_facts": [
+                    "Import of prefabricated structures for industrial units (steel rolling mill and ceramic manufacturing unit).",
+                    "Rejection of tax concession\/exemption applications by the Revenue authorities and FBR based on lack of mechanical linkage or classification outside machinery chapters."
+                ],
+                "arguments": [
+                    "Revenue argued that prefabricated structures are buildings rather than machinery\/capital goods and require mechanical linkage or specific classification.",
+                    "Importers argued that the structures serve a functional industrial purpose and qualify as plant, capital goods, or capital equipment under the relevant notifications and statutes."
+                ],
+                "holding": "Prefabricated industrial structures cannot be excluded from 'plant', 'capital goods' or 'capital equipment' merely because they are described as buildings, classified outside the machinery chapters, or lack mechanical attachment to production machinery.",
+                "reasoning": "The expressions 'plant', 'machinery', 'equipment' and 'capital goods' are not synonymous and extend beyond mechanically operated production machinery. Classification and concessionary entitlement are distinct inquiries. The determinative inquiry is functional: whether the structure performs a substantive industrial function and forms an integral part of the industrial system. Administrative instructions such as Office Memorandums cannot curtail the scope of statutory concessions.",
+                "applies_when": [
+                    "The structure satisfies the substantive description and conditions of the governing framework and demonstrates an active industrial function."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    4,
+                    5,
+                    6,
+                    9,
+                    14
+                ]
+            }
+        ],
+        "principles": [
+            {
+                "principle": "The expressions 'plant', 'machinery', 'equipment' and 'capital goods' are overlapping but not synonymous, and concessionary extensions under fiscal laws are not restricted solely to mechanically operated production machinery.",
+                "paras": [
+                    4,
+                    5
+                ]
+            },
+            {
+                "principle": "The determinative inquiry for whether an asset qualifies as plant or capital goods is functional; premises functionally participating in an industrial process qualify, whereas ordinary accommodation or unrelated civil construction does not.",
+                "paras": [
+                    6,
+                    14
+                ]
+            },
+            {
+                "principle": "Office Memorandums and departmental instructions cannot alter or curtail the scope of statutory concessions, and conditions such as mechanical linkage cannot be imposed without statutory authority.",
+                "paras": [
+                    9,
+                    11
+                ]
+            }
+        ],
+        "authorities": [
+            {
+                "name_or_citation": "Scientific Engineering House (P) Ltd. v. Commissioner of Income Tax, (1986) 1 SCC 11; AIR 1986 SC 338",
+                "treatment": "relied_on",
+                "paras": [
+                    6
+                ]
+            },
+            {
+                "name_or_citation": "Commissioner of Income Tax v. Karnataka Power Corporation, (2002) 9 SCC 571",
+                "treatment": "relied_on",
+                "paras": [
+                    6
+                ]
+            },
+            {
+                "name_or_citation": "Aisha Steel Mills Ltd. v. Federation of Pakistan, 2011 PTD 569",
+                "treatment": "relied_on",
+                "paras": [
+                    7
+                ]
+            }
+        ]
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.1169,
+            "text_score": 0.059,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0.0972,
+            "text_score": 0.024,
+            "provision_score": 0.063,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": [
+                "constitution1973art175f(1)(c)"
+            ]
+        },
+        {
+            "case_id": 8,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval_score": 0.0909,
+            "text_score": 0.121,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.0833,
+            "text_score": 0.061,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.0714,
+            "text_score": 0.05,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.049,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.037,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0588,
+            "text_score": 0.024,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether imported prefabricated industrial structures qualify as plant or capital goods under tax notifications and whether mechanical integration can be required.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award warrants substitution of prevailing market value.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision. Precedent deals with CDA Ordinance 1960 and land acquisition, whereas the new case deals with Customs Act 1969 and Special Economic Zones Act 2012.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land acquired under an award with delay in payment.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions transferred or filed under Article 175F of the Constitution."
+            ],
+            "distinctions": [
+                "The new case concerns tax concessions and import classifications, whereas the precedent concerns land acquisition compensation and BUP eligibility."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals with an entirely different area of law and statutory framework.",
+            "explanation": "This case shares a general appellate context under the Federal Constitutional Court but addresses land acquisition and compensation rather than fiscal concessions or customs classification. It is therefore topically related only.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.1169,
+                "text_score": 0.059,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether imported prefabricated industrial structures qualify as plant or capital goods under tax notifications.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact in revenue consolidation matters.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision. Precedent deals with revenue consolidation under land revenue laws.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Consolidation scheme challenged through revenue authorities with concurrent findings.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve revenue or property matters originating from provincial authorities."
+            ],
+            "distinctions": [
+                "The new case involves customs duty and import concessions for industrial plant, whereas the precedent involves land consolidation mutations."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order with low precedential weight on an unrelated issue.",
+            "explanation": "The precedent deals exclusively with the maintainability of writ petitions against concurrent findings in land consolidation, which is legally distinct from tax and customs interpretation.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0.0972,
+                "text_score": 0.024,
+                "provision_score": 0.063,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": [
+                    "constitution1973art175f(1)(c)"
+                ]
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 8,
+            "label": "topically_related_only",
+            "new_issue": "Whether imported prefabricated industrial structures qualify as plant or capital goods under S.R.O. 575(I)\/2006 and whether mechanical integration can be required without statutory authority.",
+            "precedent_issue": "Whether provincial infrastructure development cesses fall within provincial legislative competence or encroach upon federal authority over imports.",
+            "same_legal_question": "analogous",
+            "provision_match": "Related constitutional provisions on legislative competence and federal-provincial fiscal matters, though the new case interprets specific fiscal SROs and Customs Act provisions.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Imposition of fiscal charges and cesses connected to the international import of goods.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Legislative competence and statutory interpretation must be determined by examining the enactment as a whole, including its charging provisions and conditions attracting liability, rather than relying on administrative instructions.",
+                    "paras": [
+                        9
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve federal fiscal statutes, customs-assessed values, and the interpretation of fiscal liabilities on imported goods.",
+                "Both examine whether administrative or ancillary requirements can override the true statutory character of imported goods."
+            ],
+            "distinctions": [
+                "The precedent addresses provincial legislative competence over infrastructure cesses under Entry 27, whereas the new case addresses the substantive qualification of imported industrial structures under federal tax SROs."
+            ],
+            "supporting_quote": "The governing inquiry concerns the pith and substance, or true nature and character, of the impugned provisions. Their title, preamble, charging provisions, persons liable, conditions attracting liability, basis of valuation, collection mechanism and legal effects must be examined together.",
+            "weight_note": "Reasoned judgment from a larger bench on fiscal matters, highly persuasive by analogy.",
+            "explanation": "Although C8 concerns provincial infrastructure cesses and legislative competence, its core methodological reasoning regarding the interpretation of fiscal charging provisions and the limits of administrative conditions on imported goods provides a useful analogy for determining tax concessions.",
+            "paras": [
+                9,
+                12
+            ],
+            "quote_verified": true,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval": {
+                "case_id": 8,
+                "title": "C.A. No. 80 of 2020 etc.",
+                "retrieval_score": 0.0909,
+                "text_score": 0.121,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 8,
+                    "para_no": 9,
+                    "page": 50
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 12,
+                    "page": 52
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 8,
+                "quote_is": "legal_rule_or_holding",
+                "rule_would_decide_new_question": "no",
+                "shared_only_a_theme": true,
+                "verdict": "topically_related_only",
+                "reason": "This judgment talks about whether a local government has the power to tax imports, which is different from deciding if a specific imported building counts as machinery for a tax break."
+            },
+            "original_label": "applicable_by_analogy",
+            "adjusted_reason": "Changed by a second, independent check: This judgment talks about whether a local government has the power to tax imports, which is different from deciding if a specific imported building counts as machinery for a tax break."
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether imported prefabricated industrial structures qualify as plant or capital goods under tax notifications.",
+            "precedent_issue": "Whether filing a grievance petition after 14 years bars a claim for permanent workman status under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision. Precedent interprets the Standing Orders Ordinance 1968 and industrial relations legislation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Daily wager claiming permanent workman status after long-term continuous service.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve petitions seeking leave to appeal under Article 175F(1)(c)."
+            ],
+            "distinctions": [
+                "The new case is a tax and customs matter concerning industrial machinery, whereas the precedent is a service law matter concerning labor rights and permanent workman status."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in an entirely different branch of law (service and labor law).",
+            "explanation": "The precedent deals with service law, labor rights, and continuous causes of action under the Standing Orders Ordinance, which has no legal or statutory overlap with customs exemptions for industrial imports.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.0833,
+                "text_score": 0.061,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether imported prefabricated industrial structures qualify as plant or capital goods under tax notifications.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside a revenue mutation order and directing parties to the civil court.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision. Precedent deals with civil procedure and revenue mutations.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Cancellation of property mutation and rejection of plaints under Order VII Rule 11 CPC.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both originate from High Court judgments reviewed under Article 175F."
+            ],
+            "distinctions": [
+                "The new case concerns commercial tax concessions and fiscal statutes, whereas the precedent concerns property mutations and civil court jurisdiction."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but restricted to civil procedure and revenue record disputes.",
+            "explanation": "The precedent addresses civil court jurisdiction over property mutations and the effect of rejecting plaints under Order VII Rule 11 CPC, which is entirely unrelated to tax concessions and customs classifications.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.0714,
+                "text_score": 0.05,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether imported prefabricated industrial structures qualify as plant or capital goods under tax notifications.",
+            "precedent_issue": "Whether disputes concerning nomination for reserved parliamentary seats must be pursued through election petitions under Article 225.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision. Precedent interprets election laws and Article 225 of the Constitution.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Dispute over nomination and election to a reserved parliamentary seat.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve constitutional petitions and statutory interpretation."
+            ],
+            "distinctions": [
+                "The new case concerns fiscal exemptions and industrial plant classification, whereas the precedent concerns electoral disputes and election tribunals."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but limited to election law and constitutional writ jurisdiction over electoral processes.",
+            "explanation": "C11 deals with electoral law, nomination validity, and the exclusive jurisdiction of Election Tribunals under Article 225, sharing no legal principles or statutory provisions with tax and customs cases.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.049,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether imported prefabricated industrial structures qualify as plant or capital goods under tax notifications.",
+            "precedent_issue": "Whether judicial officers and court staff are civil servants entitled to special judicial allowances and salary parity.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision. Precedent interprets service law, the Sindh Civil Servants Act 1973, and judicial independence provisions.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Judicial employees claiming salary parity and special judicial allowances across provinces.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve complex statutory interpretation and claims against government authorities."
+            ],
+            "distinctions": [
+                "The new case involves customs duties and tax concessions for industrial machinery, whereas the precedent involves judicial service conditions, pay scales, and inter-provincial salary discrimination."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment from a larger bench, but entirely confined to service law and judicial independence.",
+            "explanation": "Although C7 discusses the limits of administrative circulars and inter-provincial comparisons, its actual holdings are strictly tied to service law, judicial salary structures, and civil servant classifications, making it topically related only to a tax case.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.037,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether imported prefabricated industrial structures qualify as plant or capital goods under tax notifications.",
+            "precedent_issue": "Whether FIA employees can claim post upgradation and pay parity with other law enforcement agencies under Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision. Precedent interprets service law, the FIA Act 1974, and executive policy discretion.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Federal agency employees seeking pay scale upgradation based on administrative policies and parity with other police forces.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve challenges to executive or administrative decisions regarding government entitlements."
+            ],
+            "distinctions": [
+                "The new case concerns tax exemptions and customs classification for industrial capital goods, whereas the precedent concerns service upgradation and pay scales for government personnel."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals exclusively with service law and administrative policy discretion.",
+            "explanation": "C12 addresses service law, government post upgradations, and the non-interference of courts in executive policy matters, which bears no direct legal or statutory connection to fiscal customs exemptions.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0588,
+                "text_score": 0.024,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C2, C5, C8, C6, C3, C11, C7, C12: topically related only (not a precedent).",
+    "_seconds": 11
+}

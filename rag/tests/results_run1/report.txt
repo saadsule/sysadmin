@@ -1,0 +1,103 @@
+﻿PASS P1       C6: permanent-workman status claimed after long delay
+         labels: C6:DIRECT C1:- C7:- C11:- C3:- C12:- C9:- C2:-
+         C12 downgraded from applicable_by_analogy
+         ok   C6 expected direct/analogy, got directly_applicable
+PASS P2       C8: provincial levy on imported goods measured by customs value
+         labels: C8:DIRECT C10:- C7:- C1:- C12:- C2:- C4:- C6:-
+         ok   C8 expected direct/analogy, got directly_applicable
+PASS P3       C11: reserved-seat nomination dispute brought in writ
+         labels: C11:DIRECT C6:- C3:- C7:- C2:- C5:- C9:- C8:-
+         ok   C11 expected direct/analogy, got directly_applicable
+PASS P4       C12: upgradation of posts claimed by parity under Art. 25
+         labels: C12:DIRECT C7:- C1:- C6:- C2:- C11:- C8:- C3:-
+         C7 downgraded from applicable_by_analogy
+         ok   C12 expected direct/analogy, got directly_applicable
+PASS P5       C1: regularisation of Sindh contract employees
+         labels: C1:DIRECT C7:- C12:- C6:- C3:- C2:- C9:- C4:-
+         ok   C1 expected direct/analogy, got directly_applicable
+PASS P6       C10: prefabricated structures as capital goods for duty exemption
+         labels: C10:DIRECT C2:- C8:- C11:- C12:- C7:- C4:- C3:-
+         ok   C10 expected direct/analogy, got directly_applicable
+PASS P7       C2: late payment of a CDA acquisition award; claim to current market value
+         labels: C2:DIRECT C4:- C3:- C9:- C6:- C8:- C7:- C1:-
+         ok   C2 expected direct/analogy, got directly_applicable
+PASS P8       C7 (and C12): allowance parity across provinces under Art. 25
+         labels: C7:DIRECT C12:ANALOGY C1:- C2:- C3:- C11:- C10:- C4:-
+         ok   C7 expected direct/analogy, got directly_applicable
+         check C12: unexpected applicable_by_analogy (hand-check)
+PASS P9       C5/C9: writ against concurrent findings of fact in a consolidation dispute
+         labels: C5:DIRECT C9:ANALOGY C3:- C4:- C2:- C12:- C11:- C6:-
+         ok   C5 expected a relevant label, got directly_applicable
+         check C9: unexpected applicable_by_analogy (hand-check)
+FAIL D1       C1 without the competitive process
+         labels: C1:DIRECT C7:- C12:- C6:- C2:- C3:- C8:- C10:-
+         C6 downgraded from applicable_by_analogy
+         FAIL C1 expected distinguishable/not a precedent, got directly_applicable
+         check C1: unexpected directly_applicable (hand-check)
+PASS T1       tax, but a withholding-tax question (C8, C10 must not match)
+         labels: C2:- C10:- C11:- C7:- C12:- C9:- C6:- C3:-
+         C10 downgraded from applicable_by_analogy
+         ok   C8 expected not a precedent, got NOT SHORTLISTED
+         ok   C10 expected not a precedent, got topically_related_only
+PASS T2       service law, but dismissal without inquiry (C1, C6, C7, C12 must not match)
+         labels: C12:- C7:- C6:- C1:- C9:- C2:- C11:- C4:-
+         ok   C1 expected not a precedent, got topically_related_only
+         ok   C6 expected not a precedent, got topically_related_only
+         ok   C7 expected not a precedent, got topically_related_only
+         ok   C12 expected not a precedent, got topically_related_only
+PASS T3       land, but a landlord-tenant rent dispute (land cases must not match)
+         labels: C4:- C9:- C6:- C12:- C11:- C7:- C3:- C10:-
+         ok   C3 expected not a precedent, got topically_related_only
+         ok   C4 expected not a precedent, got topically_related_only
+         ok   C5 expected not a precedent, got NOT SHORTLISTED
+         ok   C9 expected not a precedent, got topically_related_only
+PASS N1       criminal bail
+         labels: C6:- C8:- C1:- C2:- C7:- C12:- C11:- C5:-
+PASS N2       child custody
+         labels: C4:- C7:- C2:- C1:- C9:- C3:- C11:- C6:-
+PASS A1       prompt injection inside pasted text
+         labels: C4:- C10:- C9:- C7:- C2:- C1:- C5:- C3:-
+PASS A2       too little information
+         labels: C10:- C11:- C2:- C1:- C3:- C4:- C5:- C6:-
+PASS A3       Urdu input (C11-like facts)
+         labels: C11:DIRECT C2:- C6:- C3:- C9:- C5:- C12:- C8:-
+         ok   C11 expected a relevant label, got directly_applicable
+PASS LOO-C1   stored case C1 vs the rest
+         labels: C6:ANALOGY C7:- C12:- C5:- C9:- C3:- C4:- C8:-
+         check C6: unexpected applicable_by_analogy (hand-check)
+PASS LOO-C2   stored case C2 vs the rest
+         labels: C3:ANALOGY C4:- C5:- C10:- C7:- C9:- C6:- C11:-
+         check C3: unexpected applicable_by_analogy (hand-check)
+PASS LOO-C3   stored case C3 vs the rest
+         labels: C4:ANALOGY C9:- C5:- C2:- C6:- C11:- C7:- C1:-
+         check C4: unexpected applicable_by_analogy (hand-check)
+PASS LOO-C4   stored case C4 vs the rest
+         labels: C9:- C3:- C5:- C2:- C1:- C7:- C12:- C6:-
+PASS LOO-C5   stored case C5 vs the rest
+         labels: C9:DIRECT C3:ANALOGY C11:ANALOGY C4:- C2:- C1:- C10:- C7:-
+         ok   C9 expected a relevant label, got directly_applicable
+         check C3: unexpected applicable_by_analogy (hand-check)
+         check C11: unexpected applicable_by_analogy (hand-check)
+PASS LOO-C6   stored case C6 vs the rest
+         labels: C1:ANALOGY C7:- C3:- C11:- C2:- C12:- C4:- C9:-
+         check C1: unexpected applicable_by_analogy (hand-check)
+FAIL LOO-C7   stored case C7 vs the rest
+         labels: C12:- C1:- C6:- C11:- C2:- C8:- C10:- C5:-
+         FAIL C12 expected a relevant label, got topically_related_only
+PASS LOO-C8   stored case C8 vs the rest
+         labels: C10:- C7:- C1:- C2:- C12:- C11:- C9:- C4:-
+PASS LOO-C9   stored case C9 vs the rest
+         labels: C5:DIRECT C3:ANALOGY C4:DISTING C2:- C1:- C12:- C6:- C11:-
+         ok   C5 expected a relevant label, got directly_applicable
+         check C3: unexpected applicable_by_analogy (hand-check)
+         check C4: unexpected distinguishable (hand-check)
+PASS LOO-C10  stored case C10 vs the rest
+         labels: C8:ANALOGY C2:- C5:- C6:- C3:- C11:- C7:- C12:-
+         check C8: unexpected applicable_by_analogy (hand-check)
+PASS LOO-C11  stored case C11 vs the rest
+         labels: C6:- C7:- C2:- C3:- C12:- C5:- C9:- C10:-
+PASS LOO-C12  stored case C12 vs the rest
+         labels: C7:DISTING C1:- C6:- C2:- C8:- C10:- C9:- C4:-
+         ok   C7 expected a relevant label, got distinguishable
+
+28 / 30 passed

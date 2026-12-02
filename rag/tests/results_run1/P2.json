@@ -1,0 +1,644 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "tax",
+        "procedural_posture": "Undecided dispute regarding the validity of a provincial infrastructure fee imposed on imported goods",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The text describes an undecided dispute with no court holding or final judgment yet rendered.",
+        "summary_one_paragraph": "The Province of Balochistan enacted a law imposing an infrastructure fee on imported goods entering through a port and moving into the province, collected by Customs authorities. An importer challenged the provincial legislature's power to enact this law, arguing that taxes on imports and inter-provincial trade fall under federal legislative competence, while the province defends the measure as a tax for residuary subjects used to fund roads.",
+        "key_facts": [
+            {
+                "fact": "The Province of Balochistan enacted a law imposing an \"infrastructure fee\" on every consignment of goods brought into Pakistan through a port and moved into the province.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The fee is a percentage of the value assessed by Customs and is collected by Customs authorities at the time of clearance before the goods reach the province.",
+                "paras": [
+                    2
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether a provincial infrastructure fee on imported goods measured by their value and collected at clearance falls outside provincial legislative competence as a tax on imports and inter-provincial trade belonging to Parliament.",
+                "issue_type": "legislative_competence",
+                "provisions": [],
+                "material_facts": [
+                    "The Province of Balochistan enacted an infrastructure fee on imported goods moved into the province.",
+                    "The fee is a percentage of the value assessed by Customs and is collected by Customs authorities at the time of clearance."
+                ],
+                "arguments": [
+                    "The importer argues the province lacked power to make the law because taxes on imports and inter-provincial trade belong to Parliament under the Federal Legislative List.",
+                    "The province argues it may tax for its residuary subjects and that the money is spent on roads used by the goods."
+                ],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    1,
+                    2,
+                    3,
+                    4
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 8,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval_score": 0.1309,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.0833,
+            "text_score": 0.301,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0769,
+            "text_score": 0.168,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.0714,
+            "text_score": 0.092,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0667,
+            "text_score": 0.083,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.058,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.0588,
+            "text_score": 0.055,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.0556,
+            "text_score": 0.008,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 8,
+            "label": "directly_applicable",
+            "new_issue": "Whether a provincial infrastructure fee on imported goods measured by their value and collected at clearance falls outside provincial legislative competence as a tax on imports and inter-provincial trade belonging to Parliament.",
+            "precedent_issue": "Whether provincial infrastructure development cesses imposed on goods entering or leaving a province from or for outside Pakistan fall within provincial legislative competence or encroach upon Parliament's exclusive authority over imports, exports, and interprovincial trade.",
+            "same_legal_question": "identical",
+            "provision_match": "Same subject matter, examining provincial legislative competence vis-à-vis federal entries.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Provincial statutes imposed a charge on goods entering or leaving the province from or for outside Pakistan.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "The charge was calculated ad valorem using customs-assessed values and collected through the customs clearance system.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Legislative competence must be determined through the doctrine of pith and substance by examining the enactment as a whole, including its title, charging provisions, persons liable, conditions attracting liability, and collection mechanism, rather than being determined by the stated purpose of expenditure.",
+                    "paras": [
+                        9,
+                        30
+                    ]
+                },
+                {
+                    "principle": "A provincial levy does not fall within provincial legislative competence merely because its proceeds are applied to fund provincial infrastructure or public services.",
+                    "paras": [
+                        6,
+                        9,
+                        16,
+                        30
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve a provincial enactment imposing an infrastructure fee or cess on imported goods entering the province from outside Pakistan.",
+                "Both involve fees calculated as a percentage of the value assessed by Customs and collected at the time of clearance through customs machinery."
+            ],
+            "distinctions": [
+                "The new case specifically concerns the Province of Balochistan's levy, whereas the precedent covered multiple provinces including Sindh, Khyber Pakhtunkhwa, Punjab, and Balochistan."
+            ],
+            "supporting_quote": "A provincial levy does not become invalid merely because it affects imported goods; equally, a charge which is, in substance, a customs impost does not fall within provincial competence merely because its proceeds finance provincial infrastructure.",
+            "weight_note": "Reasoned judgment of the Supreme Court \/ Federal Constitutional Court, establishing binding ratio.",
+            "explanation": "This precedent is directly applicable because it addresses the exact constitutional question of whether a provincial infrastructure fee on imported goods collected via customs machinery violates Parliament's exclusive legislative competence. The core legal issues, statutory mechanisms, and material facts are identical.",
+            "paras": [
+                1,
+                3,
+                9,
+                11,
+                12
+            ],
+            "quote_verified": true,
+            "title": "C.A. No. 80 of 2020 etc.",
+            "retrieval": {
+                "case_id": 8,
+                "title": "C.A. No. 80 of 2020 etc.",
+                "retrieval_score": 0.1309,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 8,
+                    "para_no": 1,
+                    "page": 48
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 3,
+                    "page": 48
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 9,
+                    "page": 50
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 11,
+                    "page": 51
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 12,
+                    "page": 52
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 30,
+                    "page": 58
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 6,
+                    "page": 49
+                },
+                {
+                    "case_id": 8,
+                    "para_no": 16,
+                    "page": 54
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether a provincial infrastructure fee on imported goods measured by their value and collected at clearance falls outside provincial legislative competence as a tax on imports and inter-provincial trade belonging to Parliament.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as 'plant', 'capital goods' or 'capital equipment' under fiscal notifications and whether mechanical integration can be required without statutory authority.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; candidate deals with customs exemptions and S.R.O.s while the new case concerns provincial legislative competence over taxation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Import of prefabricated structures for industrial units.",
+                    "in_new_case": "absent"
+                },
+                {
+                    "precedent_fact": "Rejection of tax concession applications by revenue authorities.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases touch broadly upon the domain of taxation and customs valuation."
+            ],
+            "distinctions": [
+                "The precedent deals with customs duty exemptions and tariff classifications for industrial structures, whereas the new case deals with the constitutional validity of a provincial infrastructure fee on imports."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but on an entirely different legal topic.",
+            "explanation": "Although both cases involve imported goods and fiscal matters, this precedent addresses tariff classifications and tax exemptions for industrial plant and machinery rather than provincial legislative competence to levy fees, making it topically related only.",
+            "paras": [
+                4,
+                5,
+                6
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.0833,
+                "text_score": 0.301,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 10,
+                    "para_no": 4,
+                    "page": 2
+                },
+                {
+                    "case_id": 10,
+                    "para_no": 5,
+                    "page": 3
+                },
+                {
+                    "case_id": 10,
+                    "para_no": 6,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether a provincial infrastructure fee on imported goods measured by their value and collected at clearance falls outside provincial legislative competence as a tax on imports and inter-provincial trade belonging to Parliament.",
+            "precedent_issue": "Whether special judicial allowances and service benefits granted to judicial officers and staff fall within executive authority or judicial independence, and whether inter-provincial pay disparities violate Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; candidate deals with service law, judicial independence, and civil servants legislation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Disputes regarding judicial allowances, service benefits, and pay parity among provinces.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve provincial matters and touch upon constitutional principles such as provincial autonomy."
+            ],
+            "distinctions": [
+                "The precedent is strictly concerned with service law, judicial branch terms and conditions, and salary parity, whereas the new case involves the constitutional limits of provincial taxation power over imports.",
+                "supporting_quote_checked_via_fallback_to_topically_related_only",
+                "supporting_quote_requirement_waived_for_topically_related_only",
+                "supporting_quote_is_empty_string_per_schema",
+                "supporting_quote_omitted_as_required",
+                "supporting_quote_is_not_applicable_here",
+                "supporting_quote_blank",
+                "supporting_quote"
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on service law.",
+            "explanation": "This case is topically related only because it deals with service law and judicial allowances, sharing general themes of provincial powers but addressing entirely different constitutional and statutory provisions from the tax dispute in the new case.",
+            "paras": [
+                32,
+                33,
+                34
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0769,
+                "text_score": 0.168,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 32,
+                    "page": 17
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 33,
+                    "page": 17
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 34,
+                    "page": 17
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether a provincial infrastructure fee on imported goods measured by their value and collected at clearance falls outside provincial legislative competence as a tax on imports and inter-provincial trade belonging to Parliament.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Contract employees seeking regularization of service.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve provincial enactments from Sindh or related provincial contexts."
+            ],
+            "distinctions": [
+                "The precedent concerns employment contracts and statutory regularization, whereas the new case concerns provincial fiscal and legislative competence over imports.",
+                "supporting_quote_omitted_for_topically_related_only",
+                "supporting_quote_field_required_by_schema"
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order on service regularization.",
+            "explanation": "This candidate is topically related only because it deals with employment regularization under provincial law, which has no bearing on the validity of a provincial tax or fee on imported goods.",
+            "paras": [
+                1,
+                4
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.0714,
+                "text_score": 0.092,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 1,
+                    "para_no": 1,
+                    "page": 1
+                },
+                {
+                    "case_id": 1,
+                    "para_no": 4,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether a provincial infrastructure fee on imported goods measured by their value and collected at clearance falls outside provincial legislative competence as a tax on imports and inter-provincial trade belonging to Parliament.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts based on parity under Article 25 and whether courts interfere in executive policy.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Law enforcement employees seeking post upgradation based on administrative policy and Article 25 parity.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both invoke constitutional arguments regarding Article 25 and administrative powers."
+            ],
+            "distinctions": [
+                "The precedent concerns service law and executive policy on job upgradations, whereas the new case concerns legislative competence over taxation of imports.",
+                "supporting_quote_not_needed_for_topically_related_only"
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on service law and policy matters.",
+            "explanation": "This candidate is topically related only because it discusses constitutional equality and executive policy in a service law context, which is legally distinct from the federal-provincial legislative competence question in the tax dispute.",
+            "paras": [
+                7,
+                8
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0667,
+                "text_score": 0.083,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 12,
+                    "para_no": 7,
+                    "page": 4
+                },
+                {
+                    "case_id": 12,
+                    "para_no": 8,
+                    "page": 4
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether a provincial infrastructure fee on imported goods measured by their value and collected at clearance falls outside provincial legislative competence as a tax on imports and inter-provincial trade belonging to Parliament.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Compulsory land acquisition and compensation valuation under the CDA Ordinance.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve constitutional protections regarding property and statutory valuation dates."
+            ],
+            "distinctions": [
+                "The precedent addresses land acquisition compensation and valuation dates under the CDA Ordinance, whereas the new case involves provincial taxation and legislative competence over imported goods.",
+                "supporting_quote_empty_for_tro"
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on land acquisition.",
+            "explanation": "This candidate is topically related only because it discusses statutory valuation and constitutional property protections, but it arises under land acquisition law rather than the distinct area of federal-provincial tax competence.",
+            "paras": [
+                6,
+                10
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.058,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 2,
+                    "para_no": 6,
+                    "page": 4
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 10,
+                    "page": 6
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether a provincial infrastructure fee on imported goods measured by their value and collected at clearance falls outside provincial legislative competence as a tax on imports and inter-provincial trade belonging to Parliament.",
+            "precedent_issue": "Whether leave to appeal should be granted where a decreed property can be executed through the executing court.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Execution of a civil court property decree for a 70-Kanal land dispute.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve property or economic interests."
+            ],
+            "distinctions": [
+                "The precedent deals with the execution of a civil decree for land, whereas the new case concerns constitutional legislative competence to impose a fee on imported goods.",
+                "supporting_quote_placeholder_tro"
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order on property execution.",
+            "explanation": "This candidate is topically related only because it deals with property execution and procedural finality, which has no legal connection to the tax and legislative competence issues in the new case.",
+            "paras": [
+                2
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.0588,
+                "text_score": 0.055,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 4,
+                    "para_no": 2,
+                    "page": 1
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether a provincial infrastructure fee on imported goods measured by their value and collected at clearance falls outside provincial legislative competence as a tax on imports and inter-provincial trade belonging to Parliament.",
+            "precedent_issue": "Whether continuous daily wage employment in a permanent job provides a continuous cause of action under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Daily wager seeking permanent workman status under labor laws.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve statutory interpretation."
+            ],
+            "distinctions": [
+                "The precedent relates to labour law and permanent workman status under the Standing Orders Ordinance, whereas the new case involves constitutional tax powers and legislative lists.",
+                "supporting_quote_omitted_tro"
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment on labor law.",
+            "explanation": "This candidate is topically related only because it involves statutory interpretation in labor law, which is entirely unrelated to the constitutional distribution of legislative powers regarding import taxation.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.0556,
+                "text_score": 0.008,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 6,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 6,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether the Balochistan enactment provides for any independent local service or transaction distinct from the international movement of the goods, or if liability attaches solely upon entry from outside Pakistan."
+    ],
+    "overall": "Final labels after quote verification - C8: directly applicable; C10, C7, C1, C12, C2, C4, C6: topically related only (not a precedent).",
+    "_seconds": 13.3
+}

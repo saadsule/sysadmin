@@ -1,0 +1,497 @@
+{
+    "new_case_brief": {
+        "parties": "Not stated",
+        "subject_area": "service law",
+        "procedural_posture": "Undecided",
+        "outcome": "Undecided",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The dispute is currently undecided.",
+        "summary_one_paragraph": "Contract employees hired in 2010 by the Sindh Board of Revenue for a land records computerisation project, whose posts were later converted into regular sanctioned posts, claim regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013, whereas the Board contends they are project employees and not covered.",
+        "key_facts": [
+            {
+                "fact": "In 2010 the Sindh Board of Revenue hired several contract employees (computer operators and drivers) after advertising the posts and holding tests and interviews for a land records computerisation project.",
+                "paras": [
+                    1
+                ]
+            },
+            {
+                "fact": "The project posts were later converted into regular sanctioned posts in the Board's budget, but the employees were kept on contract.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The employees claim regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013, which the Board opposes on the ground that they were project employees and not covered.",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether the contract employees hired for the project to computerise land records are covered for regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013, notwithstanding that their posts were later converted into regular sanctioned posts in the Board's budget.",
+                "issue_type": "service_law_entitlement",
+                "provisions": [
+                    "Sindh (Regularization of Adhoc and Contract Employees) Act, 2013"
+                ],
+                "material_facts": [
+                    "Employees were hired on contract in 2010 after advertising posts and holding tests and interviews for a land records computerisation project.",
+                    "The project posts were later converted into regular sanctioned posts in the Board's budget.",
+                    "The employees remain on contract."
+                ],
+                "arguments": [
+                    "The employees claim regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+                    "The Board contends that they were project employees and are not covered."
+                ],
+                "holding": "Undecided",
+                "reasoning": "No reasons given in the judgment",
+                "applies_when": [
+                    "Undecided"
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "principles": [],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.1709,
+            "text_score": 1,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.1388,
+            "text_score": 0.081,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.1356,
+            "text_score": 0.065,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.1233,
+            "text_score": 0.23,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.0769,
+            "text_score": 0.149,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.0714,
+            "text_score": 0.114,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.0667,
+            "text_score": 0.112,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.0625,
+            "text_score": 0.105,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 1,
+            "label": "directly_applicable",
+            "new_issue": "Whether the contract employees hired for the project to computerise land records are covered for regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013, notwithstanding that their posts were later converted into regular sanctioned posts in the Board's budget.",
+            "precedent_issue": "Whether contract employees who were appointed through a competitive process and whose positions were converted to sanctioned regular posts for running computerized land records are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "identical",
+            "provision_match": "Same provision: Sindh (Regularization of Adhoc and Contract Employees) Act 2013, Section 3.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Respondents were appointed on contract basis through a competitive process in April 2009.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "Their status was changed from Project Employee to a sanctioned regular post to run computerized land records.",
+                    "in_new_case": "present"
+                },
+                {
+                    "precedent_fact": "They were in employment at the time of the promulgation of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Under section 3 of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013, there is no requisite period of service prescribed for contractual employees, and those in employment at the time of the Act's promulgation on 25.03.2013 are deemed to have been validly appointed on a regular basis.",
+                    "paras": [
+                        4
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve contract employees hired by the Board of Revenue for a land records computerisation project.",
+                "Both cases concern the interpretation and application of the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+                "Both cases involve project posts that were later converted into regular sanctioned posts."
+            ],
+            "distinctions": [
+                "There are no material distinctions as the facts and legal provisions are directly aligned."
+            ],
+            "supporting_quote": "Obviously, under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013, there is no requisite period of service of a contractual employee prescribed and it was stipulated in section 3 of the Act ibid that at the time of promulgation of the Act i.e. on 25.03.2013 those who were in employment would be deemed to have been validly appointed on regular basis.",
+            "weight_note": "Reasoned judgment; ratio decidendi.",
+            "explanation": "This case is directly applicable because it addresses the exact same legal question regarding the regularisation of land records computerisation project contract employees under Section 3 of the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013, whose posts were subsequently converted to regular sanctioned posts.",
+            "paras": [
+                3,
+                4,
+                5
+            ],
+            "quote_verified": true,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.1709,
+                "text_score": 1,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 1,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 1,
+                    "para_no": 4,
+                    "page": 3
+                },
+                {
+                    "case_id": 1,
+                    "para_no": 5,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether project contract employees are entitled to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether recommendations of the NJPMC possess statutory binding force, whether pay disparities across provinces violate Article 25, and whether judicial staff are civil servants under the Sindh Civil Servants Act 1973.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; concerns civil servants, judicial allowances, and Article 25.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Employees sought special judicial allowances and pay parity based on inter-provincial comparisons.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both deal broadly with service law matters in the Province of Sindh."
+            ],
+            "distinctions": [
+                "Candidate 7 deals with judicial allowances, pay parity, and the civil servant status of judicial staff, whereas the new case deals with regularisation of project contract employees under a specific 2013 regularisation statute."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment; but topically related only.",
+            "explanation": "Although it deals with service law in Sindh, it addresses judicial allowances, pay parity, and civil servant status rather than the regularisation of project contract employees under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.1388,
+                "text_score": 0.081,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether project contract employees are entitled to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; concerns the Federal Investigation Agency Act 1974 and Article 25.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Employees sought upgradation of posts based on administrative policy and comparisons with other law enforcement agencies.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve government employees seeking enhanced service benefits."
+            ],
+            "distinctions": [
+                "Candidate 12 deals with the upgradation of posts in a federal agency based on policy guidelines and Article 25, whereas the new case involves statutory regularisation of contract employees under a provincial act."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment; but topically related only.",
+            "explanation": "This case relates to service law and executive policy on post upgradations in the FIA, which is legally distinct from the statutory regularisation of contract employees under the Sindh Act of 2013.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.1356,
+                "text_score": 0.065,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether project contract employees are entitled to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether a daily wager engaged for 14 years in work of a permanent nature is entitled to be declared a permanent workman under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; concerns the Standing Orders Ordinance 1968 and Industrial Relations Act.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A daily wager worked continuously for 14 years against a job of a permanent nature under labor laws.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve non-regular workers seeking secure employment status."
+            ],
+            "distinctions": [
+                "Candidate 6 is governed by labor legislation (Standing Orders Ordinance 1968) for industrial\/commercial daily wagers, whereas the new case involves statutory regularisation of provincial government contract employees under the Sindh Act of 2013."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment; but topically related only.",
+            "explanation": "Although it concerns securing permanent status for non-regular workers, it applies labor law principles under the Standing Orders Ordinance rather than government service law under the Sindh regularisation statute.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.1233,
+                "text_score": 0.23,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether project contract employees are entitled to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the Board of Revenue's order cancelling mutation No.422 and directing parties to the civil court.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; concerns land mutations and civil court jurisdiction.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A dispute arose over land mutation entries and rejected plaints under Order VII Rule 11 CPC.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve orders passed by revenue authorities or boards of revenue."
+            ],
+            "distinctions": [
+                "Candidate 3 deals with property mutation disputes and civil court jurisdiction, whereas the new case involves employment regularisation under a service statute."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment; but topically related only.",
+            "explanation": "This case concerns land revenue mutations and property rights rather than employment service law or regularisation of contract staff.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.0769,
+                "text_score": 0.149,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether project contract employees are entitled to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether delay in satisfying a land acquisition award under the CDA Ordinance 1960 warrants market reassessment of compensation.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; concerns the Capital Development Authority Ordinance 1960 and land acquisition.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land was compulsorily acquired under the CDA Ordinance with delayed compensation awards.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve statutory interpretation of specific public enactments."
+            ],
+            "distinctions": [
+                "Candidate 2 relates to land acquisition, compensation valuation dates, and CDA rehabilitation benefits, whereas the new case involves service law and employment regularisation."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment; but topically related only.",
+            "explanation": "This case deals with land acquisition compensation under the CDA Ordinance and has no legal or factual overlap with employment regularisation under provincial service law.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.0714,
+                "text_score": 0.114,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether project contract employees are entitled to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether leave should be granted against concurrent findings in protracted land consolidation litigation dating back to 1966.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; concerns land consolidation.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Litigation arose out of an old land consolidation order from 1966.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve administrative or revenue department matters."
+            ],
+            "distinctions": [
+                "Candidate 9 deals with land consolidation disputes, whereas the new case concerns service law and employee regularisation."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order; topically related only.",
+            "explanation": "This brief order addresses land consolidation litigation and is completely unrelated to employment service law or contract regularisation.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.0667,
+                "text_score": 0.112,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether project contract employees are entitled to regularisation under the Sindh (Regularization of Adhoc and Contract Employees) Act, 2013.",
+            "precedent_issue": "Whether leave should be granted against the dismissal in limine of a writ petition where a property decree can be executed.",
+            "same_legal_question": "different",
+            "provision_match": "No common provision; concerns property decree execution.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A property dispute involved executing an existing civil court decree for 70-Kanal land.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve petitions seeking leave to appeal under Article 185(3)."
+            ],
+            "distinctions": [
+                "Candidate 4 deals with the execution of property decrees and land ownership, whereas the new case involves service law regularisation."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order; topically related only.",
+            "explanation": "This brief order concerns the execution of property decrees and has no connection to service law or employee regularisation.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.0625,
+                "text_score": 0.105,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [],
+    "overall": "Final labels after quote verification - C1: directly applicable; C7, C12, C6, C3, C2, C9, C4: topically related only (not a precedent).",
+    "_seconds": 11.3
+}

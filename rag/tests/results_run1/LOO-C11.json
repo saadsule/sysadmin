@@ -1,0 +1,545 @@
+{
+    "new_case_brief": {
+        "parties": "Jamiat Ulema-e-Islam Pakistan (JUI-P) and Hina Bibi v. Sadaf Ihsan and Election Commission of Pakistan",
+        "subject_area": "election_law",
+        "procedural_posture": "Petitions filed under Article 175(F)(1)(C) of the Constitution challenging the order dated 09.06.2026 passed by the Division Bench of the Islamabad High Court in Writ Petitions No.904 and 903\/2026, whereby the writ petitions challenging the Election Commission's decision were dismissed.",
+        "outcome": "Petitions for leave to appeal are dismissed and leave to appeal is refused; the orders of the Islamabad High Court and the Election Commission of Pakistan are upheld subject to observations.",
+        "precedential_weight": "reasoned_judgment",
+        "weight_reason": "The court provided detailed legal analysis and reasoning regarding constitutional provisions, the Elections Act 2017, the scope of writ jurisdiction in election disputes, and the availability of remedies before the Election Tribunal.",
+        "summary_one_paragraph": "The petitioners challenged the Islamabad High Court's order dismissing their writ petitions against the Election Commission of Pakistan's decision to maintain Respondent No.1 Sadaf Ihsan's election to a women's reserved seat in the National Assembly from Khyber Pakhtunkhwa. The Supreme Court held that the dispute concerning the validity of the nomination and alleged substitution involves disputed questions of fact that must be resolved through an election petition before the Election Tribunal under Article 225 of the Constitution and section 139 of the Elections Act, 2017, rather than through constitutional writ jurisdiction. Accordingly, the Court refused leave to appeal and upheld the decisions of the High Court and the Election Commission.",
+        "key_facts": [
+            {
+                "fact": "Jamiat Ulema-e-Islam Pakistan (JUI-P) submitted its priority list for women's reserved seats in the National Assembly from Khyber Pakhtunkhwa for the General Elections, 2024, which named Sadaf Yasmin.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "On 04.03.2024, the Election Commission of Pakistan declared Respondent No.1, Sadaf Ihsan, elected against a seat allocated to JUI-P.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "JUI-P disputed Respondent No.1's nomination, asserting that its list named Sadaf Yasmin, a different person.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "On 24.12.2025, the Supreme Court by consent set aside the Peshawar High Court's judgment and remitted the matter to the Election Commission for reconsideration.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "Upon reconsideration, the Commission maintained Respondent No.1's election and left the aggrieved party to pursue its remedy before the Election Tribunal.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The Islamabad High Court dismissed the petitioners' challenges to the Commission's decision through an order dated 09.06.2026.",
+                "paras": [
+                    1,
+                    2
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+                "issue_type": "jurisdiction",
+                "provisions": [
+                    "Constitution 1973 Art. 51(6)(b)",
+                    "Constitution 1973 Art. 51(6)(d)",
+                    "Constitution 1973 Art. 225",
+                    "Elections Act 2017 s. 104",
+                    "Elections Act 2017 s. 139",
+                    "Elections Act 2017 s. 156(1)(a)"
+                ],
+                "material_facts": [
+                    "JUI-P submitted a priority list naming Sadaf Yasmin.",
+                    "Respondent No.1 Sadaf Ihsan was notified as elected to a women's reserved seat.",
+                    "Petitioners alleged unlawful substitution or improper nomination, which was disputed."
+                ],
+                "arguments": [
+                    "Petitioners argued that the alleged substitution was an administrative\/clerical error and an illegality correctable by the Commission or in writ jurisdiction.",
+                    "Respondents maintained that election disputes requiring evidentiary inquiry into nomination validity must be adjudicated by the Election Tribunal."
+                ],
+                "holding": "A dispute regarding the validity of a nomination and alleged substitution involves disputed questions of fact requiring evidentiary examination and must be challenged through an election petition before the Election Tribunal under Article 225 of the Constitution and section 139 of the Elections Act, 2017, rather than through constitutional writ jurisdiction.",
+                "reasoning": "Article 225 read with section 139 of the Elections Act, 2017 requires an election to be challenged through an election petition by a candidate. Invalid nomination is expressly recognized as a ground for declaring an election void under section 156(1)(a). The absence of direct polling for a reserved seat does not exclude the prescribed electoral remedy, and a party's inability to present an election petition does not justify enlarging constitutional jurisdiction to adjudicate a disputed electoral claim.",
+                "applies_when": [
+                    "When a party challenges the validity of a notified candidate's nomination or election to a reserved seat based on alleged improper substitution or clerical error requiring appraisal of evidence."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    12,
+                    14
+                ]
+            },
+            {
+                "question": "Whether the Election Commission's constitutional duty under Article 218(3) and statutory corrective powers under sections 4, 8, and 9 of the Elections Act, 2017 confer unrestricted jurisdiction to adjudicate every disputed election claim without proof.",
+                "issue_type": "interpretation_of_statute",
+                "provisions": [
+                    "Constitution 1973 Art. 218(3)",
+                    "Elections Act 2017 s. 4",
+                    "Elections Act 2017 s. 8",
+                    "Elections Act 2017 s. 9"
+                ],
+                "material_facts": [
+                    "Petitioners relied upon Article 218(3) and sections 4, 8, and 9 of the Act to urge the Commission to cancel the notification.",
+                    "The Commission refused relief, stating the factual basis was disputed and required an election tribunal."
+                ],
+                "arguments": [
+                    "Petitioners argued that the Commission was bound under its supervisory and corrective powers to annul the allegedly unlawful notification.",
+                    "Respondents contended that the Commission's corrective powers under section 9 are subject to conditions and do not extend to adjudicating every disputed election claim."
+                ],
+                "holding": "The Election Commission's constitutional duty to ensure fair elections and its statutory corrective powers under section 9 of the Elections Act, 2017 remain subject to the conditions governing their exercise and do not confer unrestricted jurisdiction to adjudicate every election dispute.",
+                "reasoning": "Section 9 addresses grave illegalities materially affecting a poll upon facts apparent from the record and contains a deeming provision in sub-section (4) that applies when exercising power under sub-section (1); it does not grant unrestricted jurisdiction. The Commission is under no obligation to accept a disputed allegation as proof of illegality.",
+                "applies_when": [
+                    "When a party invokes the Election Commission's general supervisory powers or section 9 powers to annul a completed notification based on disputed allegations of illegality."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    9
+                ]
+            }
+        ],
+        "principles": [
+            {
+                "principle": "An election to a reserved seat in the National Assembly is an election, and any challenge to its validity, including challenges based on invalid nomination or alleged substitution, must conform to the constitutional and statutory procedure governing election disputes via an election petition before the Election Tribunal under Article 225 of the Constitution.",
+                "paras": [
+                    5,
+                    8
+                ]
+            },
+            {
+                "principle": "Disputed questions of fact concerning the authenticity and legal effect of nomination documents, membership records, and alleged candidate substitution require evidentiary examination and cannot be resolved summarily in constitutional writ jurisdiction.",
+                "paras": [
+                    7,
+                    14
+                ]
+            },
+            {
+                "principle": "The Election Commission's corrective powers under section 9 of the Elections Act, 2017 are subject to specific conditions regarding facts apparent from the record and do not confer unrestricted jurisdiction to adjudicate every election dispute.",
+                "paras": [
+                    9
+                ]
+            }
+        ],
+        "authorities": []
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.1309,
+            "text_score": 0.078,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.1114,
+            "text_score": 0.058,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.1025,
+            "text_score": 0.052,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.0988,
+            "text_score": 0.038,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 12,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval_score": 0.0833,
+            "text_score": 0.077,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0.0769,
+            "text_score": 0.068,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.0667,
+            "text_score": 0.054,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.0556,
+            "text_score": 0.019,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "An employee was appointed as a daily wager on 01.01.1996 and worked continuously for more than 14 years.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both matters involve petitions reaching the apex court from the Islamabad High Court."
+            ],
+            "distinctions": [
+                "The new case deals with election law, reserved seats, and the Election Commission's jurisdiction, whereas the precedent deals with service law, labor rights, and the Standing Orders Ordinance."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment of the Supreme Court, but completely unrelated in subject area and legal issues.",
+            "explanation": "This case is only topically related as a decision by the same judge, but it addresses service law and labor rights rather than election disputes and the jurisdiction of election tribunals.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.1309,
+                "text_score": 0.078,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "precedent_issue": "Whether the recommendations of the National Judicial Policy Making Committee (NJPMC) possess statutory binding force and can be enforced through the writ jurisdiction of the High Court.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Litigants sought to enforce aspirational targets or pay parity recommendations issued by the NJPMC through judicial writ proceedings.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases discuss the limits of writ jurisdiction under Article 199 (now 175-F) of the Constitution."
+            ],
+            "distinctions": [
+                "The precedent addresses judicial allowances, service benefits, and inter-provincial pay discrimination, whereas the new case involves election disputes and reserved seat nominations.",
+                "The precedent interprets the Law and Justice Commission Ordinance and NJPMC rules, whereas the new case interprets the Elections Act, 2017 and Article 225 of the Constitution."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment by a larger bench, but concerns service law, judicial allowances, and constitutional interpretation of financial powers, not election law.",
+            "explanation": "Although both cases touch upon the boundaries of writ jurisdiction, the legal questions, statutory provisions, and factual backgrounds are entirely different.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.1114,
+                "text_score": 0.058,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein without lawful modification of the award.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land was acquired under an award dated 02.12.2008 and compensation remained unpaid over a long period.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both matters involve challenges to High Court judgments via petitions under Article 175(F)(1)(C) of the Constitution."
+            ],
+            "distinctions": [
+                "The precedent deals with land acquisition, compensation awards, and the Capital Development Authority Ordinance, 1960.",
+                "The new case deals exclusively with election disputes, reserved seats, and the exclusive remedy of election petitions under Article 225."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but deals with an entirely different field of law (land acquisition and urban development).",
+            "explanation": "This case is topically related only because it involves constitutional petitions, but it concerns land acquisition and compensation rather than election laws.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.1025,
+                "text_score": 0.052,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A land mutation No. 422 was executed in 2002 and later challenged before revenue authorities and civil courts.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both decisions involve the Supreme Court reviewing High Court judgments that directed parties to alternate forums."
+            ],
+            "distinctions": [
+                "The precedent concerns land mutations, revenue authorities, and civil court jurisdiction.",
+                "The new case concerns election nominations, reserved seats, and the exclusive jurisdiction of the Election Tribunal under Article 225."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but relates to land revenue and civil procedure rather than electoral disputes.",
+            "explanation": "This precedent is only topically related because it discusses alternative forums, but it arises from a land revenue dispute rather than an election challenge.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.0988,
+                "text_score": 0.038,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 12,
+            "label": "topically_related_only",
+            "new_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "precedent_issue": "Whether employees of the Federal Investigation Agency can claim upgradation of their posts on the basis of parity and non-discrimination under Article 25 of the Constitution when other police and security organizations have been granted such upgradations.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "FIA employees sought upgradation of their posts from BPS-5 to BPS-7 and above based on parity with other police organizations.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions originating from the Islamabad High Court and decided by the same judge."
+            ],
+            "distinctions": [
+                "The precedent deals with service law, post upgradation, and federal agency structures under Article 25.",
+                "The new case deals with election law, candidate nominations, and the bar under Article 225 against bypassing election petitions."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but pertains to service law and executive policy decisions rather than electoral jurisprudence.",
+            "explanation": "The candidate precedent is topically related only because it involves administrative law and writ petitions, but the legal issues and statutory frameworks are entirely distinct.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 4254 of 2025 etc.",
+            "retrieval": {
+                "case_id": 12,
+                "title": "C.P.L.A. No. 4254 of 2025 etc.",
+                "retrieval_score": 0.0833,
+                "text_score": 0.077,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A land consolidation scheme approved in 1975 faced protracted challenges resulting in concurrent findings of fact by revenue authorities.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both matters involve challenges to concurrent administrative or lower court determinations."
+            ],
+            "distinctions": [
+                "The precedent deals with land consolidation and revenue law maintainability.",
+                "The new case deals with election law and the specific statutory bar under Article 225 requiring an election petition."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order refusing leave in a land consolidation matter, carrying no relevance to election disputes.",
+            "explanation": "This case is topically related only as it involves revenue consolidation proceedings, which bear no legal or factual similarity to election disputes.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0.0769,
+                "text_score": 0.068,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Litigation arose from a land consolidation order passed on 29.09.1966.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both matters involve petitions under Article 175-F(1)(C) of the Constitution."
+            ],
+            "distinctions": [
+                "The precedent addresses land revenue consolidation and protracted property litigation.",
+                "The new case addresses electoral disputes regarding reserved seats and election petition exclusivity under Article 225."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief order dealing with land revenue consolidation, offering no precedent for election law.",
+            "explanation": "This case is topically related only, as it concerns land consolidation litigation rather than the electoral framework governing National Assembly reserved seats.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.0667,
+                "text_score": 0.054,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as 'plant', 'capital goods' or 'capital equipment' under S.R.O. 575(I)\/2006, the Special Economic Zones Act, 2012, and related fiscal notifications, and whether mechanical integration with production machinery can be required without statutory authority.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Prefabricated industrial structures were imported for industrial units under tariff concessions.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both matters involve appeals transferred or filed under Article 175-F(1)(c) of the Constitution."
+            ],
+            "distinctions": [
+                "The precedent addresses tax, fiscal, and customs law regarding industrial tariff exemptions.",
+                "The new case addresses election law, reserved seat nominations, and the exclusive jurisdiction of the Election Tribunal."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but completely outside the domain of election law and constitutional bar under Article 225.",
+            "explanation": "This precedent is topically related only because it involves fiscal and customs statutes, which have no bearing on election disputes or the interpretation of Article 225.",
+            "paras": [],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.0556,
+                "text_score": 0.019,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [],
+    "overall": "No verified precedent found in the corpus. Final labels after quote verification - C6, C7, C2, C3, C12, C5, C9, C10: topically related only (not a precedent).",
+    "_seconds": 10.6
+}

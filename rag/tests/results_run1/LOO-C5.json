@@ -1,0 +1,631 @@
+{
+    "new_case_brief": {
+        "parties": "Petitioners v. Respondents (C.P.L.A. No. 358-L of 2017)",
+        "subject_area": "land_revenue_property",
+        "procedural_posture": "Petition under Article 185(3) (now Article 175F(1)(C)) of the Constitution of Islamic Republic of Pakistan, 1973, assailing the order of the Lahore High Court dated 24.01.2017 which dismissed the writ petition and upheld the orders of the Executive District Officer (Revenue) Sialkot dated 17.11.2006 and Member (Consolidation) Board of Revenue dated 26.07.2012 regarding mutation No. 234 dated 27.01.2007.",
+        "outcome": "The petition is dismissed and leave to appeal is refused.",
+        "precedential_weight": "brief_order",
+        "weight_reason": "The court disposed of the petition via a short leave-refusal order relying on the non-maintainability of writ petitions against concurrent findings of fact in consolidation matters.",
+        "summary_one_paragraph": "The Supreme Court dismissed a petition seeking leave to appeal against the Lahore High Court's judgment, which had upheld concurrent revenue authorities' findings concerning a consolidation scheme originating in 1975, holding that writ petitions against such concurrent findings of fact in consolidation matters are not maintainable.",
+        "key_facts": [
+            {
+                "fact": "The Consolidation Scheme of Revenue Estate of Salhowal, Tehsil Pasrur District Sialkot was confirmed on 20.07.1975.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "Following various appeals, remands, and revisions over decades, the revision petitions (ROR Nos. 692\/2007 and 18\/2007) were dismissed by the Member (Consolidation) through a consolidated judgment dated 26.07.2012.",
+                "paras": [
+                    2
+                ]
+            },
+            {
+                "fact": "The High Court dismissed the writ petition assailing the concurrent revenue orders, upholding mutation No. 234 dated 27.01.2007.",
+                "paras": [
+                    1,
+                    2
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+                "issue_type": "maintainability",
+                "provisions": [
+                    "Constitution 1973 Art. 185(3)",
+                    "Constitution 1973 Art. 175F(1)(C)"
+                ],
+                "material_facts": [
+                    "The consolidation scheme was approved in 1975.",
+                    "Concurrent findings of fact were rendered by the revenue authorities and upheld by the High Court."
+                ],
+                "arguments": [],
+                "holding": "Writ petitions against concurrent findings of fact in consolidation matters are not maintainable.",
+                "reasoning": "It is trite law that writ petitions in such-like cases against consolidation are not maintainable when directed against concurrent findings of fact, and no illegality or material irregularity was pointed out.",
+                "applies_when": [
+                    "When challenging concurrent findings of fact in revenue consolidation proceedings through a writ petition."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    3,
+                    4
+                ]
+            }
+        ],
+        "principles": [
+            {
+                "principle": "Writ petitions against concurrent findings of fact in consolidation matters are not maintainable.",
+                "paras": [
+                    3
+                ]
+            }
+        ],
+        "authorities": [
+            {
+                "name_or_citation": "CPLA No. 5323 of 2024 titled \"Khaliq us Zaman and another Vs. Deputy District Officer (Consolidation) Tehsil Jhelum at Attock and others\"",
+                "treatment": "relied_on",
+                "paras": [
+                    3
+                ]
+            }
+        ]
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.1642,
+            "text_score": 0.327,
+            "provision_score": 0.396,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art185(3)"
+            ]
+        },
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.1526,
+            "text_score": 0.12,
+            "provision_score": 0.396,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art185(3)"
+            ]
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.1499,
+            "text_score": 0.088,
+            "provision_score": 0.396,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": [
+                "constitution1973art185(3)"
+            ]
+        },
+        {
+            "case_id": 2,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval_score": 0.1467,
+            "text_score": 0.088,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 1,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval_score": 0.0955,
+            "text_score": 0.039,
+            "provision_score": 1,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": [
+                "constitution1973art185(3)",
+                "constitution1973art175f(1)(c)"
+            ]
+        },
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.0943,
+            "text_score": 0.042,
+            "provision_score": 0.604,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": [
+                "constitution1973art175f(1)(c)"
+            ]
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0833,
+            "text_score": 0.131,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.0625,
+            "text_score": 0.086,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": false,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 9,
+            "label": "directly_applicable",
+            "new_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "same_legal_question": "identical",
+            "provision_match": "Same provisions: Constitution 1973 Art. 185(3) and Art. 175-F(1)(C).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The petition is directed against concurrent findings recorded by the courts below in a land consolidation matter.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Extended and protracted litigation challenging concurrent findings on old land consolidation matters is deprecated and meritless.",
+                    "paras": [
+                        2,
+                        3
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve challenges to concurrent findings of fact in land consolidation matters.",
+                "Both petitions invoke the jurisdiction under Article 185(3) (now 175-F(1)(C))."
+            ],
+            "distinctions": [
+                "The precedent deals with an old consolidation order from 1966, whereas the new case involves a consolidation scheme confirmed in 1975."
+            ],
+            "supporting_quote": "Even this petition is directed against the concurrent findings recorded by the courts below. Such type of litigation had been depreciated by this court in CPLA No.5323 of 2024 decided on 26.10.2026.",
+            "weight_note": "Brief leave-refusal order, persuasive as to the Supreme Court's view on challenging concurrent findings in consolidation cases.",
+            "explanation": "This case is directly applicable because it addresses the exact same legal question regarding challenges to concurrent findings of fact in land consolidation revenue matters under the same constitutional provisions.",
+            "paras": [
+                2,
+                3
+            ],
+            "quote_verified": true,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.1642,
+                "text_score": 0.327,
+                "provision_score": 0.396,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art185(3)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 9,
+                    "para_no": 2,
+                    "page": 1
+                },
+                {
+                    "case_id": 9,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "applicable_by_analogy",
+            "new_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement.",
+            "same_legal_question": "analogous",
+            "provision_match": "Same constitutional provisions (Art. 185(3) \/ 175-F(1)(c)), but addresses civil court jurisdiction versus revenue authority interference.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Revenue authorities interfered with property mutations after related civil matters had concluded.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "The civil court possesses the ultimate jurisdiction to determine matters of property entitlement.",
+                    "paras": [
+                        4
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve disputes over land mutations and revenue authority decisions in Pakistan.",
+                "Both examine the proper forum and scope of judicial intervention in property matters."
+            ],
+            "distinctions": [
+                "The precedent focuses on whether parties should be directed to the civil court after civil suit plaints were rejected, whereas the new case involves a writ petition challenging concurrent findings in consolidation proceedings.",
+                "The legal question in the precedent concerns civil court jurisdiction over property entitlement rather than the maintainability of writ petitions against concurrent findings of fact."
+            ],
+            "supporting_quote": "Obviously, the civil court had the ultimate jurisdiction to decide such matter. We also noticed the trick playing conduct of the petitioners, when they had approached the courts for five time without any result, which may have wasted the precious time of the court.",
+            "weight_note": "Reasoned judgment of the Supreme Court, persuasive on the limits of revenue interference and finality of property disputes.",
+            "explanation": "This precedent is applicable by analogy because it discusses the finality of property disputes and the discouragement of repeated, vexatious litigation in revenue and property matters, sharing a general theme of judicial finality.",
+            "paras": [
+                4
+            ],
+            "quote_verified": true,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.1499,
+                "text_score": 0.088,
+                "provision_score": 0.396,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art185(3)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 3,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "applicable_by_analogy",
+            "new_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat and alleged substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225.",
+            "same_legal_question": "analogous",
+            "provision_match": "Different specific provisions (Article 225 and Elections Act 2017 vs. Revenue Laws), but both examine the limits of constitutional writ jurisdiction when specialized alternative forums or factual disputes exist.",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "The case involved disputed questions of fact requiring evidentiary examination which parties attempted to bring in writ jurisdiction.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Disputed questions of fact concerning authenticity and records require proper examination and cannot be resolved summarily in constitutional writ jurisdiction.",
+                    "paras": [
+                        7,
+                        14
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases address whether constitutional writ jurisdiction under Article 199 can be invoked to bypass specialized fact-finding forums or concurrent factual findings.",
+                "Both emphasize that disputed questions of fact cannot be summarily resolved in writ petitions."
+            ],
+            "distinctions": [
+                "The precedent deals with election law and the bar under Article 225 of the Constitution, whereas the new case deals with land revenue consolidation and concurrent factual findings.",
+                "The specific statutory regimes and remedies differ completely."
+            ],
+            "supporting_quote": "The learned High Court rightly declined to resolve disputed electoral claims in constitutional jurisdiction. Our concurrence is confined to that conclusion and the refusal of relief.",
+            "weight_note": "Reasoned judgment of the Supreme Court, persuasive on the limits of constitutional writ jurisdiction over disputed factual matters.",
+            "explanation": "This precedent is applicable by analogy because it establishes the general principle that constitutional writ jurisdiction should not be used to resolve disputed questions of fact that belong to specialized forums, which supports the rule against maintaining writ petitions against concurrent findings of fact in revenue consolidation.",
+            "paras": [
+                7,
+                14
+            ],
+            "quote_verified": true,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0833,
+                "text_score": 0.131,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 11,
+                    "para_no": 7,
+                    "page": 3
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 14,
+                    "page": 6
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of the petitioners' writ petition where a 70-Kanal property decree can be executed.",
+            "same_legal_question": "different",
+            "provision_match": "Same constitutional provisions (Art. 185(3) \/ 175-F(1)(c)), but different subject matter (execution of existing civil decree vs. challenge to concurrent revenue findings).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A civil court decree already existed in favor of the petitioner regarding 70 kanals of property.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve petitions for leave to appeal arising from dismissed writ petitions."
+            ],
+            "distinctions": [
+                "The precedent addresses the availability of execution proceedings for a pre-existing decree, whereas the new case concerns the maintainability of a writ petition against concurrent findings in revenue consolidation.",
+                "The legal question in the precedent is about executing a decree rather than reviewing concurrent factual findings of revenue authorities."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order with low precedential weight.",
+            "explanation": "Although topically related as a petition under Article 185(3), this case deals with the execution of a civil decree rather than the maintainability of a writ petition against concurrent findings in consolidation matters.",
+            "paras": [
+                2,
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.1526,
+                "text_score": 0.12,
+                "provision_score": 0.396,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": [
+                    "constitution1973art185(3)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 4,
+                    "para_no": 2,
+                    "page": 1
+                },
+                {
+                    "case_id": 4,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 2,
+            "label": "topically_related_only",
+            "new_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "precedent_issue": "Whether delay in satisfying an acquisition award under the CDA Ordinance, 1960 warrants substitution of prevailing market value.",
+            "same_legal_question": "different",
+            "provision_match": "Different statutory framework (Capital Development Authority Ordinance, 1960 vs. Revenue Laws \/ Consolidation).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Land was acquired under the Capital Development Authority Ordinance, 1960.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases touch upon land and property disputes and the scope of writ jurisdiction."
+            ],
+            "distinctions": [
+                "The precedent specifically interprets the CDA Ordinance, 1960 regarding land acquisition compensation and valuation dates.",
+                "The new case is strictly about land revenue consolidation and the maintainability of writ petitions against concurrent findings of fact."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment of the Supreme Court, but on an entirely different legal topic.",
+            "explanation": "This case is topically related only because it deals with land acquisition under a special federal statute (CDA Ordinance) and compensation rules, whereas the new case concerns revenue consolidation and concurrent findings of fact.",
+            "paras": [
+                6,
+                10
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+            "retrieval": {
+                "case_id": 2,
+                "title": "F.C.P.L.A. No. 624 of 2026 etc.",
+                "retrieval_score": 0.1467,
+                "text_score": 0.088,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 2,
+                    "para_no": 6,
+                    "page": 4
+                },
+                {
+                    "case_id": 2,
+                    "para_no": 10,
+                    "page": 6
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 1,
+            "label": "topically_related_only",
+            "new_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "precedent_issue": "Whether contract employees appointed through a competitive process are entitled to regularization under the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+            "same_legal_question": "different",
+            "provision_match": "Different subject matter (service law and employee regularization vs. land revenue consolidation).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Employees sought regularization of their services under a specific provincial regularization act.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both originate from petitions under Article 185(3) (now 175F(1)(C))."
+            ],
+            "distinctions": [
+                "The precedent is entirely about service law and the interpretation of the Sindh (Regularization of Adhoc and Contract Employees) Act 2013.",
+                "The new case is about land revenue consolidation and concurrent findings of fact."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in an unrelated area of law.",
+            "explanation": "This case is topically related only because it involves a petition under the same constitutional article, but the legal issue is entirely confined to service law and employee regularization.",
+            "paras": [
+                4
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+            "retrieval": {
+                "case_id": 1,
+                "title": "F.C.P.L.A. No. 977-K of 2025 etc.",
+                "retrieval_score": 0.0955,
+                "text_score": 0.039,
+                "provision_score": 1,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": [
+                    "constitution1973art185(3)",
+                    "constitution1973art175f(1)(c)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 1,
+                    "para_no": 4,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 10,
+            "label": "topically_related_only",
+            "new_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as 'plant', 'capital goods' or 'capital equipment' under S.R.O. 575(I)\/2006 and the Special Economic Zones Act, 2012.",
+            "same_legal_question": "different",
+            "provision_match": "Different legal framework (tax, fiscal, and customs laws vs. land revenue consolidation).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Import of prefabricated industrial structures for industrial units with tax exemption claims.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both involve petitions before the Supreme Court challenging High Court judgments."
+            ],
+            "distinctions": [
+                "The precedent deals with customs tariffs, tax exemptions, and fiscal statutes.",
+                "The new case deals with land revenue consolidation and concurrent findings of fact."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but irrelevant to revenue consolidation issues.",
+            "explanation": "This case is topically related only because it involves property or industrial assets in a broad sense, but the actual legal questions concern tax exemptions and customs classifications.",
+            "paras": [
+                4,
+                5
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.0943,
+                "text_score": 0.042,
+                "provision_score": 0.604,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": [
+                    "constitution1973art175f(1)(c)"
+                ]
+            },
+            "citations": [
+                {
+                    "case_id": 10,
+                    "para_no": 4,
+                    "page": 2
+                },
+                {
+                    "case_id": 10,
+                    "para_no": 5,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "precedent_issue": "Whether the recommendations of the National Judicial Policy Making Committee (NJPMC) possess statutory binding force and whether judicial allowances and pay disparities constitute unconstitutional discrimination.",
+            "same_legal_question": "different",
+            "provision_match": "Different subject area (service law, judicial allowances, and judicial independence vs. land revenue consolidation).",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Judicial officers and staff claimed special judicial allowances and salary parity across provinces.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve judgments by Justice Ali Baqar Najafi addressing the scope of legal remedies and institutional jurisdiction."
+            ],
+            "distinctions": [
+                "The precedent deals with service law, judicial allowances, and provincial financial autonomy.",
+                "The new case deals with land revenue consolidation and the maintainability of writ petitions against concurrent findings of fact."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment, but in an entirely different area of law.",
+            "explanation": "This case is topically related only because it is a prominent judgment by the same authoring judge, but the legal issues concern judicial service pay scales, allowances, and federalism.",
+            "paras": [
+                29,
+                34
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.0625,
+                "text_score": 0.086,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 29,
+                    "page": 16
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 34,
+                    "page": 17
+                }
+            ],
+            "invalid_paras": []
+        }
+    ],
+    "facts_needed": [
+        "Whether any illegality, jurisdictional defect, or material irregularity was committed by the revenue authorities in reaching their concurrent findings of fact."
+    ],
+    "overall": "Final labels after quote verification - C9: directly applicable; C3, C11: applicable by analogy; C4, C2, C1, C10, C7: topically related only (not a precedent).",
+    "_seconds": 10
+}

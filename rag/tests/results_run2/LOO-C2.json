@@ -1,0 +1,724 @@
+{
+    "new_case_brief": {
+        "parties": "Capital Development Authority v. Respondents (Writ Petitioners)",
+        "subject_area": "land acquisition and development",
+        "procedural_posture": "Petitions filed under Article 175(F)(1)(C) of the Constitution challenging the judgment of the Islamabad High Court dated 18.11.2025 in twenty-five connected writ petitions and one contempt petition.",
+        "outcome": "Leave to appeal is granted, petitions are converted into appeals and allowed. The impugned judgment dated 18.11.2025 is set aside to the extent challenged. Awards dated 02.12.2008 and 17.08.2023 remain operative subject to lawful variation.",
+        "precedential_weight": "reasoned_judgment",
+        "weight_reason": "The Court granted leave, converted petitions into appeals, and provided detailed legal analysis and holdings on multiple issues concerning statutory land acquisition, valuation dates, evidentiary weight of surveys and commissions, and additional compensation.",
+        "summary_one_paragraph": "The Supreme Court of Pakistan addressed petitions filed by the Capital Development Authority (CDA) against a consolidated judgment of the Islamabad High Court concerning compensation and rehabilitation claims arising from land acquisition for Sectors C-13 to C-16, Islamabad. The Supreme Court held that administrative delay in satisfying an acquisition award does not permit revaluation of property at prevailing market rates or displace the statutorily fixed valuation date. Furthermore, subsequent surveys and commission reports serve as evidentiary aids rather than conclusive determinations of statutory eligibility, and disputed claims must be adjudicated through the competent statutory machinery rather than through uniform judicial reassessment or broad civil suit directions.",
+        "key_facts": [
+            {
+                "fact": "Land measuring 14,944 kanals and 9 marlas in four revenue estates for Sectors C-13 to C-16, Islamabad, was acquired pursuant to Directive No. 1337 dated 25.02.2008.",
+                "paras": [
+                    4
+                ]
+            },
+            {
+                "fact": "A land award was issued on 02.12.2008, providing monetary compensation and developed plots under land-sharing arrangements.",
+                "paras": [
+                    2,
+                    4
+                ]
+            },
+            {
+                "fact": "A separate award for built-up properties (BUPs) was issued on 17.08.2023.",
+                "paras": [
+                    2,
+                    4
+                ]
+            },
+            {
+                "fact": "The Islamabad High Court disposed of twenty-five connected writ petitions and one contempt petition through a consolidated judgment dated 18.11.2025.",
+                "paras": [
+                    1,
+                    2,
+                    4
+                ]
+            }
+        ],
+        "issues": [
+            {
+                "question": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein without lawful modification of the award.",
+                "issue_type": "tax_fiscal",
+                "provisions": [
+                    "Constitution 1973 Art. 4",
+                    "Constitution 1973 Art. 10-A",
+                    "Constitution 1973 Art. 23",
+                    "Constitution 1973 Art. 24",
+                    "Capital Development Authority Ordinance 1960 s. 2(k)(iii)",
+                    "Capital Development Authority Ordinance 1960 s. 30(1)"
+                ],
+                "material_facts": [
+                    "Land was acquired under an award dated 02.12.2008.",
+                    "Compensation remained unpaid or undeposited over a long period, leading the High Court to direct market reassessment based on delay."
+                ],
+                "arguments": [
+                    "Claimants argued that prolonged delay and uncompensated dispossession justify compensation at prevailing market rates.",
+                    "CDA argued that directions for reassessment exceeded the governing statutory framework and that post-acquisition structures or delayed payments do not alter the statutory valuation date."
+                ],
+                "holding": "No, delay in satisfying an acquisition award does not alter the applicable valuation date nor justify revaluation of a subsisting award at prevailing market rates.",
+                "reasoning": "The power of compulsory acquisition requires compensation in accordance with law, and the Court cannot substitute a compensation mechanism of its own. Section 30(1) read with section 2(k)(iii) fixes the legally relevant valuation date. Administrative delay neither alters that date nor permits reopening an operative award at prevailing market rates.",
+                "applies_when": [
+                    "When an acquisition award has been made under the Capital Development Authority Ordinance, 1960 and compensation remains unpaid or delayed."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    6,
+                    8,
+                    10,
+                    11
+                ]
+            },
+            {
+                "question": "Whether the inclusion of a structure in a subsequent survey, by itself, establishes entitlement to compensation or rehabilitation benefits under the Capital Development Authority Ordinance, 1960.",
+                "issue_type": "interpretation_of_statute",
+                "provisions": [
+                    "Capital Development Authority Ordinance 1960"
+                ],
+                "material_facts": [
+                    "Surveys were conducted subsequent to the acquisition, including a 2021 survey, followed by a BUP award dated 17.08.2023.",
+                    "Claimants sought inclusion of structures in the BUP award based on subsequent surveys."
+                ],
+                "arguments": [
+                    "Claimants asserted that survey listings or physical presence established entitlement to BUP benefits.",
+                    "CDA maintained that post-acquisition structures were ineligible for compensation."
+                ],
+                "holding": "No, a subsequent survey cannot by itself create entitlement arising from later construction, expansion, or subdivision.",
+                "reasoning": "Eligibility for BUP benefits must be established at the date prescribed by the governing award and rehabilitation scheme. A subsequent survey may assist in reconstructing earlier conditions but cannot create independent eligibility without proof from contemporaneous records, utility records, or revenue entries.",
+                "applies_when": [
+                    "When claimants rely on post-award surveys to claim built-up property (BUP) compensation or rehabilitation benefits."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    14
+                ]
+            },
+            {
+                "question": "Whether a court-appointed commission’s report can conclusively determine statutory eligibility under the Capital Development Authority Ordinance, 1960.",
+                "issue_type": "procedure",
+                "provisions": [
+                    "Civil Procedure Code 1908 s. 75",
+                    "Civil Procedure Code 1908 Ord. XXVI r. 9",
+                    "Civil Procedure Code 1908 Ord. XXVI r. 10",
+                    "Capital Development Authority Ordinance 1960"
+                ],
+                "material_facts": [
+                    "The High Court appointed a commission whose report was utilized to adjudicate claims.",
+                    "Satellite imagery and commission reports were used to evaluate physical changes and structures."
+                ],
+                "arguments": [
+                    "Claimants relied on commission findings and satellite imagery to prove ownership and structure existence.",
+                    "CDA contested treating commission reports and technical material as binding determinations of title and entitlement."
+                ],
+                "holding": "No, a court-appointed commission's report and satellite imagery are evidentiary aids and cannot by themselves determine title or statutory eligibility.",
+                "reasoning": "Under section 75 and Order XXVI, rules 9 and 10 CPC, a commission's report informs adjudication but cannot replace the competent forum's requirement to assess material, record reasoned findings, and apply governing law.",
+                "applies_when": [
+                    "When court-appointed commissions or technical aids such as satellite imagery are introduced to prove claims in land acquisition matters."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    15
+                ]
+            },
+            {
+                "question": "Whether the alternative remedies and general recourse to civil suits directed by the High Court conform to the scheme of the Capital Development Authority Ordinance, 1960.",
+                "issue_type": "maintainability",
+                "provisions": [
+                    "Civil Procedure Code 1908 s. 9",
+                    "Capital Development Authority Ordinance 1960 s. 36",
+                    "Capital Development Authority Ordinance 1960 s. 36-A",
+                    "Capital Development Authority Ordinance 1960 s. 49-E"
+                ],
+                "material_facts": [
+                    "The High Court disposed of twenty-five writ petitions with general directions, including recourse to civil suits.",
+                    "Statutory remedies such as appeals against the BUP award and review applications had been invoked by numerous claimants."
+                ],
+                "arguments": [
+                    "Respondents defended the High Court's directions for relief and civil suits as appropriate remedies.",
+                    "CDA argued that statutory remedies were bypassed and that directions for general civil suits and uniform relief exceeded the statutory scheme."
+                ],
+                "holding": "No, civil suits cannot be prescribed as a general appellate remedy, and statutory exclusion principles under sections 49-E and 36 of the Ordinance must be considered.",
+                "reasoning": "Civil jurisdiction under section 9 CPC is subject to statutory exclusion. Section 36 provides an appeal and limited review before acquisition authorities, and section 36-A empowers authorities to conduct local investigations and summon witnesses. Blanket relief or prescribing civil suits without regard to specific causes of action and statutory bars is impermissible.",
+                "applies_when": [
+                    "When courts issue general directions for civil suits or bypass specialized statutory forums provided under the CDA Ordinance."
+                ],
+                "ratio_or_obiter": "ratio",
+                "paras": [
+                    9,
+                    10,
+                    16
+                ]
+            }
+        ],
+        "principles": [
+            {
+                "principle": "The power of compulsory acquisition carries a corresponding duty to compensate in accordance with law, but courts cannot substitute a compensation mechanism of their own or reassess compensation adequacy outside the statutory framework.",
+                "paras": [
+                    6
+                ]
+            },
+            {
+                "principle": "An acquisition award is binding on both the acquiring authority and the claimant; failure to pay warrants lawful payment and statutory additional compensation, but mere delay does not alter the applicable valuation date or enlarge the entitlement.",
+                "paras": [
+                    8
+                ]
+            },
+            {
+                "principle": "Subsequent surveys, satellite imagery, and court-appointed commission reports serve as evidentiary aids to inform adjudication, but they cannot independently create statutory eligibility, title, or replace individual adjudication by a competent forum.",
+                "paras": [
+                    14,
+                    15
+                ]
+            },
+            {
+                "principle": "Civil suits cannot be prescribed as a general appellate remedy, and civil court jurisdiction remains subject to statutory bars such as sections 49-E and 36 of the Capital Development Authority Ordinance, 1960.",
+                "paras": [
+                    16
+                ]
+            }
+        ],
+        "authorities": [
+            {
+                "name_or_citation": "Capital Development Authority v. Sub. Faqir Shah and others (PLD 2002 SC 243)",
+                "treatment": "distinguished",
+                "paras": [
+                    11
+                ]
+            }
+        ]
+    },
+    "brief_warnings": [],
+    "candidates": [
+        {
+            "case_id": 4,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval_score": 0.1309,
+            "text_score": 0.135,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 5,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval_score": 0.1276,
+            "text_score": 0.015,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 10,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval_score": 0.1233,
+            "text_score": 0.099,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 7,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval_score": 0.1169,
+            "text_score": 0.086,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 9,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval_score": 0.1114,
+            "text_score": 0.082,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 6,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval_score": 0.1025,
+            "text_score": 0.044,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 11,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval_score": 0.0956,
+            "text_score": 0.039,
+            "provision_score": 0,
+            "same_issue_type": true,
+            "same_area": false,
+            "shared_provisions": []
+        },
+        {
+            "case_id": 3,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval_score": 0.0926,
+            "text_score": 0.038,
+            "provision_score": 0,
+            "same_issue_type": false,
+            "same_area": true,
+            "shared_provisions": []
+        }
+    ],
+    "assessments": [
+        {
+            "candidate_id": 10,
+            "label": "distinguishable",
+            "new_issue": "Whether the inclusion of a structure in a subsequent survey, by itself, establishes entitlement to compensation or rehabilitation benefits under the Capital Development Authority Ordinance, 1960.",
+            "precedent_issue": "Whether imported prefabricated industrial structures qualify as 'plant', 'capital goods' or 'capital equipment' under S.R.O. 575(I)\/2006, the Special Economic Zones Act, 2012, and related fiscal notifications, and whether mechanical integration with production machinery can be required without statutory authority.",
+            "same_legal_question": "analogous",
+            "provision_match": "related provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Prefabricated structures were imported and claimed as capital goods or plant under fiscal frameworks.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "The determinative inquiry for whether an asset qualifies for statutory concessions is functional, requiring proof of active participation rather than mere presence or housing.",
+                    "paras": [
+                        6,
+                        14
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases involve determining whether specific physical structures qualify for statutory concessions or benefits based on their functional role."
+            ],
+            "distinctions": [
+                "C10 interprets fiscal and customs notifications for industrial imports, whereas the new case interprets built-up property entitlements under the CDA Ordinance, 1960."
+            ],
+            "supporting_quote": "The determinative inquiry is functional. A building does not become plant merely because it houses manufacturing operations; nor is a structure performing a substantive industrial function excluded merely because it also provides shelter.",
+            "weight_note": "Reasoned judgment of the Supreme Court.",
+            "explanation": "C10 provides an analogous legal rule establishing that mere physical presence or housing operations (such as a building housing manufacturing) is insufficient to grant statutory benefits without proving the required functional integration, which helps answer whether subsequent surveys of structures create entitlement.",
+            "paras": [
+                6,
+                14
+            ],
+            "quote_verified": true,
+            "title": "C.A. No. 567 of 2011 etc.",
+            "retrieval": {
+                "case_id": 10,
+                "title": "C.A. No. 567 of 2011 etc.",
+                "retrieval_score": 0.1233,
+                "text_score": 0.099,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 10,
+                    "para_no": 6,
+                    "page": 3
+                },
+                {
+                    "case_id": 10,
+                    "para_no": 14,
+                    "page": 7
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 10,
+                "quote_is": "legal_rule_or_holding",
+                "rule_would_decide_new_question": "partly",
+                "shared_only_a_theme": false,
+                "verdict": "distinguishable",
+                "reason": "The earlier case talks about tax rules for factory buildings, while your case is about whether a building survey gives you the right to land compensation."
+            },
+            "original_label": "applicable_by_analogy",
+            "adjusted_reason": "Changed by a second, independent check: The earlier case talks about tax rules for factory buildings, while your case is about whether a building survey gives you the right to land compensation."
+        },
+        {
+            "candidate_id": 4,
+            "label": "topically_related_only",
+            "new_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for the compensation determined therein without lawful modification of the award.",
+            "precedent_issue": "Whether leave to appeal should be granted against the dismissal in limine of the petitioners' writ petition where the 70-Kanal property decree can be executed and the remaining property has been dealt with in accordance with law.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A 70-Kanal property decree was already upheld in favor of the petitioners and available for execution.",
+                    "in_new_case": "unknown"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve real estate and property disputes."
+            ],
+            "distinctions": [
+                "C4 deals with the execution of a pre-existing civil decree, whereas the new case concerns land acquisition compensation under the CDA Ordinance, 1960."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order with low precedential weight.",
+            "explanation": "This case shares a general land context but addresses an entirely different legal question regarding decree execution rather than land acquisition valuation, making it topically related only.",
+            "paras": [
+                2
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 2148 of 2024",
+            "retrieval": {
+                "case_id": 4,
+                "title": "C.P.L.A. No. 2148 of 2024",
+                "retrieval_score": 0.1309,
+                "text_score": 0.135,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 4,
+                    "para_no": 2,
+                    "page": 1
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 5,
+            "label": "topically_related_only",
+            "new_issue": "Whether the alternative remedies and general recourse to civil suits directed by the High Court conform to the scheme of the Capital Development Authority Ordinance, 1960.",
+            "precedent_issue": "Whether a writ petition is maintainable against concurrent findings of fact rendered in consolidation matters under revenue laws.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A consolidation scheme approved in 1975 was challenged through revenue authorities resulting in concurrent findings of fact.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases discuss the maintainability of writ petitions in property matters."
+            ],
+            "distinctions": [
+                "C5 concerns revenue consolidation proceedings, whereas the new case involves urban land acquisition and built-up property awards under the CDA Ordinance, 1960."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order.",
+            "explanation": "Although both cases touch upon the maintainability of writ petitions, C5 deals specifically with revenue consolidation findings, which is distinct from the statutory acquisition scheme of the Capital Development Authority.",
+            "paras": [
+                3
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 358-L of 2017",
+            "retrieval": {
+                "case_id": 5,
+                "title": "C.P.L.A. No. 358-L of 2017",
+                "retrieval_score": 0.1276,
+                "text_score": 0.015,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 5,
+                    "para_no": 3,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 7,
+            "label": "topically_related_only",
+            "new_issue": "Whether delay in satisfying an acquisition award under the Capital Development Authority Ordinance, 1960 warrants substitution of prevailing market value for compensation.",
+            "precedent_issue": "Whether the recommendations of the National Judicial Policy Making Committee (NJPMC) possess statutory binding force and can be enforced through the writ jurisdiction of the High Court.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Judicial officers and staff claimed special judicial allowances based on policy recommendations and inter-provincial pay parity.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases evaluate the limits of High Court writ jurisdiction in granting financial reliefs."
+            ],
+            "distinctions": [
+                "C7 addresses service law, judicial pay allowances, and inter-provincial discrimination under Article 25, whereas the new case concerns land acquisition compensation and statutory valuation dates under the CDA Ordinance, 1960."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment.",
+            "explanation": "C7 belongs entirely to service law and judicial administrative benefits, making it topically unrelated to the land acquisition and valuation issues in the new case.",
+            "paras": [
+                32,
+                33
+            ],
+            "quote_verified": null,
+            "title": "C.A. No. 35 of 2015 etc.",
+            "retrieval": {
+                "case_id": 7,
+                "title": "C.A. No. 35 of 2015 etc.",
+                "retrieval_score": 0.1169,
+                "text_score": 0.086,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 7,
+                    "para_no": 32,
+                    "page": 17
+                },
+                {
+                    "case_id": 7,
+                    "para_no": 33,
+                    "page": 17
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 9,
+            "label": "topically_related_only",
+            "new_issue": "Whether the alternative remedies and general recourse to civil suits directed by the High Court conform to the scheme of the Capital Development Authority Ordinance, 1960.",
+            "precedent_issue": "Whether leave to appeal should be granted against concurrent findings of lower courts and administrative authorities in a long-standing land consolidation dispute dating back to 1966.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A land consolidation order from 1966 was challenged through decades of litigation resulting in concurrent findings.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases involve long-standing property disputes."
+            ],
+            "distinctions": [
+                "C9 deals with revenue land consolidation disputes and concurrent findings, whereas the new case involves urban land acquisition and statutory appeal bars under the CDA Ordinance, 1960."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Brief leave-refusal order.",
+            "explanation": "C9 focuses on deprecating protracted litigation over ancient revenue consolidation matters, which does not address the specific statutory interpretation and maintainability questions under the CDA Ordinance, 1960.",
+            "paras": [
+                2
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 1807-L of 2021",
+            "retrieval": {
+                "case_id": 9,
+                "title": "C.P.L.A. No. 1807-L of 2021",
+                "retrieval_score": 0.1114,
+                "text_score": 0.082,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 9,
+                    "para_no": 2,
+                    "page": 1
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 6,
+            "label": "topically_related_only",
+            "new_issue": "Whether the inclusion of a structure in a subsequent survey, by itself, establishes entitlement to compensation or rehabilitation benefits under the Capital Development Authority Ordinance, 1960.",
+            "precedent_issue": "Whether the filing of a grievance petition after 14 years bars an employee from seeking a declaration of permanent status or if non-recognition provides a continuous cause of action under the Standing Orders Ordinance, 1968.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A daily-wage worker performed duties of a permanent nature for over 14 years without formal regularization.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases examine whether prolonged factual situations create legal rights."
+            ],
+            "distinctions": [
+                "C6 concerns labor and employment rights under the Standing Orders Ordinance, 1968, whereas the new case deals with property surveys and built-up property awards under the CDA Ordinance, 1960."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment.",
+            "explanation": "C6 addresses employment regularization and continuous cause of action in labor law, which has no direct legal or statutory overlap with land acquisition and property survey entitlements.",
+            "paras": [
+                3,
+                4
+            ],
+            "quote_verified": null,
+            "title": "C.P.L.A. No. 5070 of 2023",
+            "retrieval": {
+                "case_id": 6,
+                "title": "C.P.L.A. No. 5070 of 2023",
+                "retrieval_score": 0.1025,
+                "text_score": 0.044,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 6,
+                    "para_no": 3,
+                    "page": 2
+                },
+                {
+                    "case_id": 6,
+                    "para_no": 4,
+                    "page": 2
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 11,
+            "label": "topically_related_only",
+            "new_issue": "Whether the alternative remedies and general recourse to civil suits directed by the High Court conform to the scheme of the Capital Development Authority Ordinance, 1960.",
+            "precedent_issue": "Whether a dispute concerning the validity of a candidate's nomination for a reserved seat in the National Assembly and allegations of substitution can be resolved in constitutional writ jurisdiction or must be pursued through an election petition under Article 225 of the Constitution and section 139 of the Elections Act, 2017.",
+            "same_legal_question": "different",
+            "provision_match": "no common provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "A political party disputed the notification of a candidate for a women's reserved seat in the National Assembly.",
+                    "in_new_case": "absent"
+                }
+            ],
+            "applicable_principles": [],
+            "similarities": [
+                "Both cases discuss the proper forum and limitations of constitutional writ jurisdiction when special statutory remedies are available."
+            ],
+            "distinctions": [
+                "C11 governs electoral disputes and reserved seats under the Elections Act, 2017, whereas the new case concerns land acquisition and statutory bars under the CDA Ordinance, 1960."
+            ],
+            "supporting_quote": "",
+            "weight_note": "Reasoned judgment of the Supreme Court.",
+            "explanation": "Although C11 discusses the impropriety of bypassing statutory tribunals in writ jurisdiction, it is anchored strictly in election law and Article 225, making it topically unrelated to the CDA land acquisition framework.",
+            "paras": [
+                8,
+                14
+            ],
+            "quote_verified": null,
+            "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+            "retrieval": {
+                "case_id": 11,
+                "title": "F.C.P.L.A. No. 1712 of 2026 etc.",
+                "retrieval_score": 0.0956,
+                "text_score": 0.039,
+                "provision_score": 0,
+                "same_issue_type": true,
+                "same_area": false,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 11,
+                    "para_no": 8,
+                    "page": 4
+                },
+                {
+                    "case_id": 11,
+                    "para_no": 14,
+                    "page": 6
+                }
+            ],
+            "invalid_paras": []
+        },
+        {
+            "candidate_id": 3,
+            "label": "topically_related_only",
+            "new_issue": "Whether the alternative remedies and general recourse to civil suits directed by the High Court conform to the scheme of the Capital Development Authority Ordinance, 1960.",
+            "precedent_issue": "Whether the High Court legally erred in setting aside the order of the Member Board of Revenue that had cancelled mutation No.422 and directing the parties to the civil court for determination of their entitlement?",
+            "same_legal_question": "analogous",
+            "provision_match": "related provision",
+            "material_facts_check": [
+                {
+                    "precedent_fact": "Litigants approached revenue authorities and courts multiple times, and plaints were rejected under Order VII Rule 11 CPC.",
+                    "in_new_case": "present"
+                }
+            ],
+            "applicable_principles": [
+                {
+                    "principle": "Courts should not issue blanket directives or encourage endless litigation by bypassing final past and closed transactions and established statutory remedies.",
+                    "paras": [
+                        4,
+                        5
+                    ]
+                }
+            ],
+            "similarities": [
+                "Both cases examine the impropriety of courts issuing generalized directions for civil litigation or bypassing established finality in property matters."
+            ],
+            "distinctions": [
+                "C3 deals with revenue mutations and civil court plaint rejections under the CPC, whereas the new case involves specialized land acquisition and built-up property claims under the CDA Ordinance, 1960."
+            ],
+            "supporting_quote": "We also noticed the trick playing conduct of the petitioners, when they had approached the courts for five time without any result, which may have wasted the precious time of the court.",
+            "weight_note": "Reasoned judgment.",
+            "explanation": "C3 provides an analogous principle against encouraging repeated litigation and bypassing final records through blanket court directions, which supports the CDA's objection to generalized civil suit directions in land acquisition matters.",
+            "paras": [
+                4,
+                5
+            ],
+            "quote_verified": true,
+            "title": "C.P.L.A. No. 244 of 2025",
+            "retrieval": {
+                "case_id": 3,
+                "title": "C.P.L.A. No. 244 of 2025",
+                "retrieval_score": 0.0926,
+                "text_score": 0.038,
+                "provision_score": 0,
+                "same_issue_type": false,
+                "same_area": true,
+                "shared_provisions": []
+            },
+            "citations": [
+                {
+                    "case_id": 3,
+                    "para_no": 4,
+                    "page": 2
+                },
+                {
+                    "case_id": 3,
+                    "para_no": 5,
+                    "page": 3
+                }
+            ],
+            "invalid_paras": [],
+            "review": {
+                "candidate_id": 3,
+                "quote_is": "remark_on_conduct",
+                "rule_would_decide_new_question": "no",
+                "shared_only_a_theme": true,
+                "verdict": "topically_related_only",
+                "reason": "The earlier quote only criticizes people for wasting court time, which does not help decide if civil lawsuits are allowed under the land acquisition law."
+            },
+            "original_label": "applicable_by_analogy",
+            "adjusted_reason": "Changed by a second, independent check: The earlier quote only criticizes people for wasting court time, which does not help decide if civil lawsuits are allowed under the land acquisition law."
+        }
+    ],
+    "facts_needed": [
+        "Whether the claimants challenging the built-up property awards had invoked the specific statutory appeals under section 36 of the CDA Ordinance, 1960 before filing writ petitions.",
+        "Whether contemporaneous revenue and utility records exist to verify the physical existence of structures prior to the acquisition date."
+    ],
+    "overall": "Final labels after quote verification - C10: distinguishable; C4, C5, C7, C9, C6, C11, C3: topically related only (not a precedent).",
+    "_seconds": 12.4
+}
