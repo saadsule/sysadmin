@@ -1,0 +1,78 @@
+name: Deploy FCCP Transport
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fccp-transport-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: [self-hosted, linux, x64]
+
+    defaults:
+      run:
+        working-directory: fccp-transport
+
+    env:
+      DEPLOY_DIR: /var/www/fccp-transport/fccp-transport
+      BACKUP_DIR: /home/sami/fccp-transport-backups
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install PHP dependencies
+        run: |
+          composer install \
+            --no-dev \
+            --prefer-dist \
+            --no-interaction \
+            --optimize-autoloader
+
+      - name: Build frontend
+        run: |
+          npm ci
+          npm run build
+
+      - name: Backup production database
+        run: |
+          mkdir -p "$BACKUP_DIR"
+          if [ -f "$DEPLOY_DIR/database/database.sqlite" ]; then
+            cp -a "$DEPLOY_DIR/database/database.sqlite" \
+              "$BACKUP_DIR/database-$(date +%Y%m%d-%H%M%S).sqlite"
+          fi
+
+      - name: Deploy application files
+        run: |
+          rsync -a --delete \
+            --exclude='.env' \
+            --exclude='database/database.sqlite' \
+            --exclude='storage/' \
+            --exclude='bootstrap/cache/' \
+            --exclude='node_modules/' \
+            --exclude='public/storage' \
+            ./ "$DEPLOY_DIR/"
+
+      - name: Run database migrations
+        run: |
+          cd "$DEPLOY_DIR"
+          php8.5 artisan migrate --force
+
+      - name: Refresh Laravel caches
+        run: |
+          cd "$DEPLOY_DIR"
+          php8.5 artisan optimize:clear
+          php8.5 artisan config:cache
+          php8.5 artisan view:cache
+
+      - name: Verify deployment
+        run: |
+          cd "$DEPLOY_DIR"
+          php8.5 artisan about --only=environment
